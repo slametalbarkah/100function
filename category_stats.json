@@ -1,14 +1,29 @@
 {
-  "generated_at": "2026-12-25T21:54:47+07:00",
-  "total_articles": 27,
+  "generated_at": "2026-12-25T23:31:59+07:00",
+  "total_articles": 979,
   "by_category": {
-    "General": 18,
-    "AI & Tech": 8,
-    "EV & Auto": 1
+    "General": 786,
+    "AI & Tech": 76,
+    "Business & Policy": 66,
+    "EV & Auto": 8,
+    "Hardware & Chips": 8,
+    "Gadgets": 35
   },
   "top_sources": {
-    "TechCrunch": 13,
-    "Dw": 8,
-    "CNN": 6
+    "Co": 70,
+    "Cbssports": 22,
+    "Cbc": 22,
+    "Moneycrashers": 15,
+    "Fool": 15,
+    "Eonline": 15,
+    "Cinemablend": 15,
+    "Tomshardware": 15,
+    "Gamesradar": 15,
+    "Psychologytoday": 15,
+    "Tomsguide": 15,
+    "Zerohedge": 14,
+    "Usmagazine": 14,
+    "Pcgamer": 13,
+    "Globalnews": 12
   }
 }

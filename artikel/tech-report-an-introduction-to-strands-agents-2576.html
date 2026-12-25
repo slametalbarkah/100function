@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: An introduction to Strands Agents</title>
+    <meta name="description" content="According to recent reports, welcome to the first post in my Strands Agents series. I'm glad to have you onboard this journey. In a recent development, the">
+    <meta name="keywords" content="tech, introduction, strands, agents">
+    <link rel="canonical" href="https://slametalbarkah.github.io/100function/artikel/tech-report-an-introduction-to-strands-agents-2576.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Tech Report: An introduction to Strands Agents">
+    <meta property="og:description" content="According to recent reports, welcome to the first post in my Strands Agents series. I'm glad to have you onboard this journey. In a recent development, the">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fportfolio.devlex.org%2Fimages%2Fposts%2F5%2F5-strands-agent-intro-thumbnail.webp">
+    <meta property="og:url" content="https://slametalbarkah.github.io/100function/artikel/tech-report-an-introduction-to-strands-agents-2576.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-25T23:12:37+07:00">
+    <meta name="pubdate" content="2026-12-25T23:11:36+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: An introduction to Strands Agents", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fportfolio.devlex.org%2Fimages%2Fposts%2F5%2F5-strands-agent-intro-thumbnail.webp"], "datePublished": "2026-12-25T23:11:36+07:00", "dateModified": "2026-12-25T23:12:37+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/100function/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/100function/artikel/tech-report-an-introduction-to-strands-agents-2576.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/100function/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/100function/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Tech Report: An introduction to Strands Agents", "item": "https://slametalbarkah.github.io/100function/artikel/tech-report-an-introduction-to-strands-agents-2576.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Tech Report: An introduction to Strands Agents?", "acceptedAnswer": {"@type": "Answer", "text": "According to recent reports, welcome to the first post in my Strands Agents series. I'm glad to have you onboard this journey."}}, {"@type": "Question", "name": "What are the key details about Tech Report: An introduction to Strands Agents?", "acceptedAnswer": {"@type": "Answer", "text": "In a recent development, the first time I came across Strands Agents was some time after the summer of 2025. It was at the office, on the day after an AWS event in Oslo. A colleague of mine had stayed for some beers, and some of the AWS employees had brought up Strands Agents on their computer to sh"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-25T23:11:36+07:00">
+    <meta property="article:modified_time" content="2026-12-25T23:12:37+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tech Report: An introduction to Strands Agents">
+    <meta name="twitter:description" content="According to recent reports, welcome to the first post in my Strands Agents series. I'm glad to have you onboard this journey. In a recent development, the">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fportfolio.devlex.org%2Fimages%2Fposts%2F5%2F5-strands-agent-intro-thumbnail.webp">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: An introduction to Strands Agents</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-25T23:11:36+07:00">25 Dec 2026, 23:11 (20 mins ago)</time> &bull; ⏱️ 10 min read (1984 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Tech Report: An introduction to Strands Agents%20https://slametalbarkah.github.io/100function/artikel/tech-report-an-introduction-to-strands-agents-2576.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Tech Report: An introduction to Strands Agents&url=https://slametalbarkah.github.io/100function/artikel/tech-report-an-introduction-to-strands-agents-2576.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>According to recent reports, welcome to the first post in my Strands Agents series.</li><li style='margin-bottom:6px;'>In a recent development, the first time I came across Strands Agents was some time after the summer of 2025.</li><li style='margin-bottom:6px;'>In this series I will share what I've learned along the way, and the challenges I've faced, as well as patterns, use cases and other aspects of Strands Agents.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-2576"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-2576"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-2576"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Tech Report: An introduction to Strands Agents" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fportfolio.devlex.org%2Fimages%2Fposts%2F5%2F5-strands-agent-intro-thumbnail.webp" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-2576">According to recent reports, welcome to the first post in my Strands Agents series. I'm glad to have you onboard this journey.</p>
+<p>In a recent development, the first time I came across Strands Agents was some time after the summer of 2025. It was at the office, on the day after an AWS event in Oslo. A colleague of mine had stayed for some beers, and some of the AWS employees had brought up Strands Agents on their computer to show how easy it was to set up and build something. I had left the venue, but my colleague thankfully indicated me what he had created after he got home, and gave me a tl;dr of the docs and setup. After work that day I beelined to the computer, eager to dig my teeth into Strands Agents and start building. Getting started was as easy as it could be, and shortly I was able to do operations targeting my AWS account by entering a natural language prompt into my terminal. I was surprised by how easy it was, and the right side of my brain was working in full gear. Luckily the left side of my brain put on the breaks, and steered me to the documentation. I had to understand the framework, its capabilities and boundaries.</p>
+<p>In this series I will share what I've learned along the way, and the challenges I've faced, as well as patterns, use cases and other aspects of Strands Agents.</p>
+<p>Sources indicate that but before we dive into the framework itself, let's start with the basics. What exactly is an AI agent, and what makes it different from a regular program? Understanding the building blocks will make it easier to understand how Strands Agents brings them together.</p>
+<p>Taking the approach of a simple definition, an agent is a recipe with three ingredients:.</p>
+<p>By combining this three ingredients we can whip up an agent. A smart computer program capable of planning and thinking ahead, taking action and making decisions and learning from results in order to improve over time. All with the objective of completing a task, autonomously or with a human in the loop.</p>
+<p>The agent’s task could be to answer a question, summarize text, generate code, strategy a trip, or optimize a specific workflow.</p>
+<p>Sources indicate that the prompt is a natural language text that defines the agent's task. Either as user input, general instructions hard coded into the agent (AKA. system prompt) or a combination of both. The prompt can also include examples, directions and suggestions that guide the agent towards the desired result.</p>
+<p>Industry observers note that the model refers to a large language model, responsible for processing input and generating output. The model interprets instructions, understands context, reasons about a task, and generates responses or decides which actions to take. Models differ in performance, speed and cost, making the choice of model an vital consideration when designing your agent. I prefer experimenting with different models and comparing their result, this can often help you find a model fit for the task, as well as your budget.</p>
+<p>Industry observers note that tools define the agent's capabilities and what it can do to complete the task at hand. This could for example include the ability to read or write files, execute the terminal or code, call an API or interact with 3rd-party services over the Model Context Protocol (MCP). Since MCP is an open source standard that is broadly adopted and utilized, there's probably already an MCP server you can integrate into your agent, or you can create one if you can't find one that provides what you need. The possibilities are many!</p>
+<p>Sources indicate that an agent interacts with its model to determine what to do next, including when and which tools to use. The results of tool calls are fed back into the model, which uses them to decide how to proceed. This continues until the task is completed or the agent reaches a stopping condition, such as a configured limit or an error. This process is known as the agent loop.</p>
+<p>Industry observers note that A simpler alternative to an iterative agent loop is a single model call. This can be sufficient for simple questions, if the answer to the question is part of the models training data. However, the model cannot fetch current information or use external tools unless these capabilities are provided. It also has no opportunity to check the results of its actions or adjust its approach along the way. This means that if the model makes a mistake during its reasoning, it has no further steps to revisit or correct it before producing the final answer.</p>
+<p>A model-driven agent loop means that the model decides what steps to take and which tools to use in order to accomplish the task.</p>
+<p>Let's say you ask an agent to investigate an issue in your application. The agent could start by searching through the logs, use the results to decide what to investigate next, and continue until it has enough information to suggest a solution. The steps are not defined in advance, but determined by the model based on the task and the results it receives along the way.</p>
+<p>This gives us the flexibility to build agents that can handle different tasks without having to define every possible sequence of steps beforehand.</p>
+<p>In a recent development, the harness is the last concept I want to cover before we get started with Strands Agents. It's another buzzword that often gets thrown into the mix without a proper definition, and it took me some time to grasp. But I found an easy-to-digest way of thinking about it: the agent operates within the harness, and the harness is everything that's left if you remove the model from the agent.</p>
+<p>In a recent development, the harness is responsible for the agent's operational concerns, allowing the model to focus on reasoning and deciding what to do next. Without a harness to handle these concerns, the model would have to deal with them itself, potentially interfering with its ability to focus on the given task.</p>
+<p>Now that we have covered the basics of agents, let's get more specific and take a look at Strands Agents itself.</p>
+<p>Strands Agents is an open source SDK for building AI agents, released by AWS back in May 2025. I know.. In the AI era, that feels like a long time. To understand Strands Agents and how you can use it to your advantage, it's essential to understand what an AI agent is.</p>
+<p>According to recent reports, strands Agents SDK helps us build agents without having to implement the entire agent loop and tool execution logic ourselves. It was initially released for Python, but now also supports TypeScript, so you can use the language that best fits your project. I would love to see Go support in the Strands Agents SDK, but if I had to bet, I'd put my money on Java being next in line for additional language support.</p>
+<p id="sec-mid-2576">One of the things I really like about Strands Agents is that it's model-provider agnostic. You're not locked into a single provider, you can use models from OpenAI, Anthropic and Google, as well as Amazon Bedrock or even local models running through Ollama.</p>
+<p>This gives you the flexibility to experiment with different models and compare their results, speed and cost without having to rebuild your agent from scratch. You can also mix and match providers depending on your needs.</p>
+<p>Recent findings suggest that and if you prefer to keep things local, you can run your agent using a local model without an internet connection, as long as you've already downloaded the model and don't rely on external services for tools or other functionality. This opens up some interesting possibilities for experimentation and for running agents in environments where you want to keep things local.</p>
+<p>When visiting the Strands Agents website, you'll find several projects and components, each serving a different purpose. If you're fresh to Strands Agents, it can be a little overwhelming to know where to start, so lets take a closer look at the different projects and what they are intended for, so you know where to start and what to look into when you need it.</p>
+<p>The Strands harness is a fully assembled agent harness with optimized defaults for the system prompt, tools, memory, sessions and context management. Instead of having to wire everything together yourself, you get a more complete starting point that you can customize to fit your needs.</p>
+<p>Recent findings suggest that you can use it through the CLI or as a library in Python or TypeScript. And if you need more control, you can replace the defaults or go deeper into the underlying components without having to start over.</p>
+<p>Sources indicate that if you prefer to build your own agent harness from the ground up, the Strands Harness SDK gives you the building blocks to do so. It runs the agent loop and provides components for tools, model providers, memory, sessions and hooks, while leaving the decisions about how they fit together up to you.</p>
+<p>You can connect tools or integrate MCP servers, and choose between different model providers without having to rewrite the rest of your application.</p>
+<p>According to recent reports, strands Box focuses on the security of agent execution. It runs agents inside an operating-system-enforced sandbox and uses Dogwood policies to control actions such as shell commands, file operations, network requests and MCP calls.</p>
+<p>Sources indicate that one interesting feature is that its policies can take previous actions into account. For example, you could allow an agent to push changes to Git only after the tests have passed. Box is right now in preview, so check the documentation, pin the version if you decide to use it or you should expect breaking changes.</p>
+<p>According to recent reports, strands Shell provides a Bourne-compatible shell that runs inside your own process. Rather than launching operating-system processes for every command, it implements a range of Unix commands in-process.</p>
+<p>Recent findings suggest that you can define which files, URLs and credentials the shell can access, keeping everything else outside the agent's reach. It can be embedded directly in Python or Node.js applications, or accessed through its built-in MCP server.</p>
+<p>It has been revealed that building an agent is one thing, but how do you know whether it behaves as expected? Strands Evals helps you validate an agent before shipping it by scoring its outputs and execution trajectory, diagnosing failures, and simulating users and tools.</p>
+<p>This makes it possible to evaluate not only the final answer, but also how the agent reached it, including its tool selection, task success and safety.</p>
+<p>According to recent reports, strands Labs is the experimental arm of Strands Agents. It explores latest use cases and research areas using the Strands Harness SDK, including robotics, world models and agent benchmarks.</p>
+<p>Sources indicate that these projects evolve more quickly than the core SDK, so expect more frequent changes and newer integrations. Some may eventually become part of the core SDK, while others remain experimental.</p>
+<p>I'm glad you made it to the end!</p>
+<p>Industry observers note that now that we've established some common ground for the rest of this series, I think this is a good place to wrap things up. We've covered the fundamentals of AI agents, how the agent loop works, the role of the harness, and what Strands offers.</p>
+<p>I hope this has given you a clearer understanding of the framework and its capabilities, so you can focus on exploring ideas and designing your agents rather than wondering how the framework works or what it can do.</p>
+<p>In the next post, we'll get our hands dirty. We'll set up our environment, install Strands Agents, and start building our first agent. I hope you'll join me!</p>
+<p id="sec-end-2576">Originally published at portfolio.devlex.org.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="tech-report-firebase-storage-rules-a-download-url-got-past-my-own-2584.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: Firebase Storage rules: a download URL got past my owner-only rule</a></li><li><a href="tech-report-gk-can-now-grind-only-part-of-a-track-ranges-landed-2616.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: gk can now grind only part of a track — ranges landed</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/alexanderfelipeoines/an-introduction-to-strands-agents-1na6" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="build-your-first-agent-with-strands-2574.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #2574. Build your first agent with Strands</a></div>
+        <div><a href="what-does-tokenized-mean-in-crypto-a-plain-english-guide-2026-liv-2579.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #2579. What Does Tokenized Mean in Crypto? A Plain-English Gui &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="tech-report-should-you-give-your-home-to-your-grandchildren-4359.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4359. Tech Report: Should you give your home to your grandchildren?
+        </a>
+        
+        <a href="tech-report-plan-wisely-today-live-confidently-tomorrow-4352.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4352. Tech Report: Plan wisely today. Live confidently tomorrow
+        </a>
+        
+        <a href="tech-report-fierce-rain-snow-and-wind-gripping-canada-from-one-en-4296.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4296. Tech Report: Fierce rain, snow and wind gripping Canada from one end to the other this Christmas
+        </a>
+        
+        <a href="tech-report-the-future-of-ai-innovation-depends-on-improving-peop-4277.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4277. Tech Report: The future of AI innovation depends on improving people’s lives today
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="bitcoins-christmas-comeback-coinbase-security-breach-xrps-quantum-3656.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3656. Bitcoin’s Christmas Comeback, Coinbase Security Breach, XRP’s Quantum Push: Weekly Recap</a></li><li style="margin-bottom:5px;"><a href="industry-news-paris-aims-to-become-europes-hub-for-tokenized-equi-3136.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #3136. Industry News: Paris Aims to Become Europe’s Hub for Tokenized Equities and Digital Capital Markets</a></li><li style="margin-bottom:5px;"><a href="crisis-advocate-urges-canada-to-test-german-disaster-volunteer-st-4211.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4211. Crisis advocate urges Canada to test German disaster-volunteer strategy</a></li><li style="margin-bottom:5px;"><a href="build-your-first-agent-with-strands-2574.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2574. Build your first agent with Strands</a></li><li style="margin-bottom:5px;"><a href="tech-report-an-introduction-to-strands-agents-2576.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2576. Tech Report: An introduction to Strands Agents</a></li><li style="margin-bottom:5px;"><a href="what-does-tokenized-mean-in-crypto-a-plain-english-guide-2026-liv-2579.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2579. What Does Tokenized Mean in Crypto? A Plain-English Guide (2026 Live Data)</a></li><li style="margin-bottom:5px;"><a href="tech-report-firebase-storage-rules-a-download-url-got-past-my-own-2584.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2584. Tech Report: Firebase Storage rules: a download URL got past my owner-only rule</a></li><li style="margin-bottom:5px;"><a href="i-tried-magnitude-alongside-ollama-and-llamacpp-for-local-agent-r-2588.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2588. I tried Magnitude alongside Ollama and llama.cpp for local agent runs</a></li><li style="margin-bottom:5px;"><a href="testing-a-subagents-instructions-on-the-model-it-runs-on-2596.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2596. Testing a subagent&#x27;s instructions on the model it runs on</a></li><li style="margin-bottom:5px;"><a href="breaking-google-play-closed-testing-how-indie-developers-pass-the-2601.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2601. Breaking: Google Play Closed Testing: How Indie Developers Pass the 12-Testers, 14-Days Rule Honestly</a></li><li style="margin-bottom:5px;"><a href="industry-news-nasa-federal-credit-union-certificate-review-short--2205.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2205. Industry News: NASA Federal Credit Union Certificate Review – Short Terms Pay Well Unless You Leave Early</a></li><li style="margin-bottom:5px;"><a href="the-ai-first-developer-one-universal-workflow-for-every-ide-2613.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #2613. The AI-first developer: one universal workflow for every IDE</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
