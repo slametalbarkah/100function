@@ -5,363 +5,363 @@
   "feed_url": "https://slametalbarkah.github.io/100function/feed.json",
   "items": [
     {
-      "id": "3656",
-      "url": "https://slametalbarkah.github.io/100function/artikel/bitcoins-christmas-comeback-coinbase-security-breach-xrps-quantum-3656.html",
-      "title": "Bitcoin’s Christmas Comeback, Coinbase Security Breach, XRP’s Quantum Push: Weekly Recap",
-      "content_text": "Industry observers note that it almost feels like a Christmas miracle given the price declines over the past few months, but BTC briefly exceeded $50,000 earlier today. Going deeper, though, we can see that the move wasn’t as unexpected as it might sound at first glance. Sources indicate that but first, let’s take a step back and explore the developments from last week when bitcoin had pulled back to $45,000 after another rejection and fresh rate hikes from the ECB and the BOJ. It showed some st",
-      "image": "https://cryptopotato.com/wp-content/uploads/2024/12/market_update_cover_new.jpg",
-      "date_published": "2026-12-25T23:23:00+07:00",
+      "id": "6405",
+      "url": "https://slametalbarkah.github.io/100function/artikel/check-a-model-grant-payload-before-the-editor-defaults-it-6405.html",
+      "title": "Check a Model Grant Payload Before the Editor Defaults It",
+      "content_text": "A hand-edited model authorization payload can pass validation even when one of its list keys never arrives. If the consumer then replaces missing lists with [], an intentional empty list and a misspelled key become impossible to tell apart from the loaded fields alone. The workable takeaway is narrow: treat the payload as an object with required list properties, close that object to unexpected property names, and verify the expected editor state by hand before sending anything. MonkeyAI's admin ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ft6zjtf5aactddi6xn3uu.png",
+      "date_published": "2026-12-26T05:24:22+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3136",
-      "url": "https://slametalbarkah.github.io/100function/artikel/industry-news-paris-aims-to-become-europes-hub-for-tokenized-equi-3136.html",
-      "title": "Industry News: Paris Aims to Become Europe’s Hub for Tokenized Equities and Digital Capital Markets",
-      "content_text": "France is moving decisively to position its capital at the forefront of Europe’s evolving digital finance landscape. On December 22, 2026, a high-level strategic working group—jointly convened by the nation’s securities regulator (Autorité des Marchés Financiers, or AMF), the central bank (Banque de France), and the French Treasury—published a landmark set of 17 recommendations calling for Paris to establish itself as a leading European center for tokenized equities by 2030. Rather than viewing ",
-      "image": "https://www.crowdfundinsider.com/wp-content/uploads/2024/01/Paris-France-Christmas-Balloon.jpeg",
-      "date_published": "2026-12-25T23:22:45+07:00",
+      "id": "6407",
+      "url": "https://slametalbarkah.github.io/100function/artikel/industry-news-neutrino-2-local-reasoning-engines-and-apple-silico-6407.html",
+      "title": "Industry News: Neutrino-2: Local Reasoning Engines and Apple Silicon Optimization Shake Up Developer Workflows",
+      "content_text": "TL;DR Fermion Research released Neutrino-2, packing a compressed reasoning model into 4.8 GB for local execution. Inferrax launched an open inference engine for Apple Silicon, dramatically cutting memory footprints for Mixture-of-Experts architectures. Meanwhile, new research demonstrates Claude formalizing advanced quantum topology in Lean. It has been revealed that local inference has shifted from a theoretical exercise into an everyday developer utility. With fresh engines explicitly designed",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fi.ibb.co%2FnNwGGdtj%2Fproject-news-cover-e0024ff1781a.png",
+      "date_published": "2026-12-26T05:23:51+07:00",
+      "language": "en",
+      "tags": [
+        "Gadgets"
+      ]
+    },
+    {
+      "id": "6412",
+      "url": "https://slametalbarkah.github.io/100function/artikel/breaking-moving-a-member-across-groups-check-memberids-before-clo-6412.html",
+      "title": "Breaking: Moving a Member Across Groups? Check memberIds Before Closing",
+      "content_text": "An admin moves a member from one group to another and closes the change as a model-access cleanup. That conclusion is not supported by the model editor alone. In MonkeyAI’s model editor, authorization.group_ids maps to groupIds and authorization.user_ids maps to memberIds; a missing list becomes [], while enabled is read separately. The source explicitly says these fields describe editor state, not the server’s access-control decision (model editor source). The takeaway is narrow but useful: a g",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzjq4zhckxcjzdxukh8i5.png",
+      "date_published": "2026-12-26T05:22:27+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4211",
-      "url": "https://slametalbarkah.github.io/100function/artikel/crisis-advocate-urges-canada-to-test-german-disaster-volunteer-st-4211.html",
-      "title": "Crisis advocate urges Canada to test German disaster-volunteer strategy",
-      "content_text": "At her sprawling property a short drive north of Ottawa, Eva Cohen explains how she uses a “tornado forest” of fallen trees to teach youth how to navigate a natural disaster. The nearby creek helps her explain erosion and the power of water currents, while an area with boulders helps her simulate how to rescue people in a landslide. “Changing the culture of preparedness requires more capabilities — knowing what to do and how to act — and how to work together,” says Cohen, the founder of Civil Pr",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/CP177500561-e1798215484637.jpg?quality=65&strip=all&w=720&h=379&crop=1",
-      "date_published": "2026-12-25T23:20:38+07:00",
+      "id": "6410",
+      "url": "https://slametalbarkah.github.io/100function/artikel/an-explanation-that-uses-the-word-inside-the-definition-is-not-an-6410.html",
+      "title": "An explanation that uses the word inside the definition is not an explanation",
+      "content_text": "In a recent development, you ask an AI to explain something, and you get four paragraphs that use the word you asked about inside the definition of that word. You read it twice. You understand the sentences and still cannot do the thing. That is not the wrong tool. It is what happens when a model is asked for an explanation with no idea who is asking. Sources indicate that A model answering \"explain compound interest\" has to guess its reader. With nothing to go on it aims at a general adult, hed",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F69h8j61capvoo0x5eou2.png",
+      "date_published": "2026-12-26T05:22:27+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "2574",
-      "url": "https://slametalbarkah.github.io/100function/artikel/build-your-first-agent-with-strands-2574.html",
-      "title": "Build your first agent with Strands",
-      "content_text": "Recent findings suggest that welcome back, and glad to see you here in the second post of my Strands Agents series! In the first post we kept things at a conceptual level, and covered what an AI agent is and what Strands Agents brings to the table. Now it's time to get our hands dirty. We'll install Strands Agents, build our first agent, and give it tools so it can fetch live data. We'll use the Strands Agents harness so we can see results quickly. In a recent development, I've created a GitHub ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fportfolio.devlex.org%2Fimages%2Fposts%2F6%2F6-first-agent-with-strands-thumbnail-20261026-091744.png",
-      "date_published": "2026-12-25T23:11:37+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2576",
-      "url": "https://slametalbarkah.github.io/100function/artikel/tech-report-an-introduction-to-strands-agents-2576.html",
-      "title": "Tech Report: An introduction to Strands Agents",
-      "content_text": "According to recent reports, welcome to the first post in my Strands Agents series. I'm glad to have you onboard this journey. In a recent development, the first time I came across Strands Agents was some time after the summer of 2025. It was at the office, on the day after an AWS event in Oslo. A colleague of mine had stayed for some beers, and some of the AWS employees had brought up Strands Agents on their computer to show how easy it was to set up and build something. I had left the venue, b",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fportfolio.devlex.org%2Fimages%2Fposts%2F5%2F5-strands-agent-intro-thumbnail.webp",
-      "date_published": "2026-12-25T23:11:36+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2579",
-      "url": "https://slametalbarkah.github.io/100function/artikel/what-does-tokenized-mean-in-crypto-a-plain-english-guide-2026-liv-2579.html",
-      "title": "What Does Tokenized Mean in Crypto? A Plain-English Guide (2026 Live Data)",
-      "content_text": "A plain-English field guide by Alpha Hub · Updated Dec 25, 2026. If you have been reading crypto headlines in 2026, you have seen words like tokenized Treasury bills, tokenized ETFs, and tokenized real-world assets (RWAs) everywhere. Here is what tokenized actually means in plain language—without marketing jargon—plus live on-chain numbers and the real risks most explainers skip. To tokenize something means taking a claim on an asset that already exists in the real world—like a U.S. Treasury bil",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fapi.grove.storage%2F1692cfc722c189e2ecb9255eb0801e156146ef160fe9600f856d571ed3380d59",
-      "date_published": "2026-12-25T23:11:22+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2584",
-      "url": "https://slametalbarkah.github.io/100function/artikel/tech-report-firebase-storage-rules-a-download-url-got-past-my-own-2584.html",
-      "title": "Tech Report: Firebase Storage rules: a download URL got past my owner-only rule",
-      "content_text": "TL;DR. An owner-only rule on users/{uid}/... stopped other users from reading, listing and writing. It didn't stop a guest holding the file's download URL. That request returned 200, and it still did after I fixed the rules. A contentType check accepted an HTML script uploaded as image/png. And a size check on write blocked users from deleting their own files. Sources indicate that storage rules look like Firestore rules, and most guides stop at \"check the uid in the path\". So I uploaded placeho",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fmadsalt.tech%2Fog%2Fen%2Fblog-firebase-storage-rules.png",
-      "date_published": "2026-12-25T23:10:47+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2588",
-      "url": "https://slametalbarkah.github.io/100function/artikel/i-tried-magnitude-alongside-ollama-and-llamacpp-for-local-agent-r-2588.html",
-      "title": "I tried Magnitude alongside Ollama and llama.cpp for local agent runs",
-      "content_text": "When you run local coding agents on a laptop or a mid-range workstation, you hit the VRAM wall pretty fast. Most of my day-to-day setup is a mix of Ollama for quick model checks and llama.cpp when I want to squeeze every megabyte out of a quantized file. Both work fine until you want a large Mixture-of-Experts model and multiple agent loops hitting the same local endpoint at once. I recently evaluated magnitudedev/magnitude to see where it actually fits next to Ollama, llama.cpp, and vLLM. It's ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fopengraph.githubassets.com%2F1%2Fmagnitudedev%2Fmagnitude",
-      "date_published": "2026-12-25T23:10:33+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2596",
-      "url": "https://slametalbarkah.github.io/100function/artikel/testing-a-subagents-instructions-on-the-model-it-runs-on-2596.html",
-      "title": "Testing a subagent's instructions on the model it runs on",
-      "content_text": "Claude Code lets you pin a subagent to its own model with one line in its definition, which is handy for small jobs like searching through notes, since those rarely need the model you're talking to in the main session. The line is also easy to forget when you change the subagent's instructions and want to see if they still work, because the usual ways of trying out a fresh version don't look at it. I forgot it while fixing one of mine, so my first tests stated there was nothing to fix. The subag",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F98prf1oiti7c3lq4lpfn.png",
-      "date_published": "2026-12-25T23:10:16+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "2601",
-      "url": "https://slametalbarkah.github.io/100function/artikel/breaking-google-play-closed-testing-how-indie-developers-pass-the-2601.html",
-      "title": "Breaking: Google Play Closed Testing: How Indie Developers Pass the 12-Testers, 14-Days Rule Honestly",
-      "content_text": "According to recent reports, new personal Google Play developer accounts hit a gate before production: run a closed test with at least 12 testers opted in for 14 continuous days, then apply for production access. Here is the honest, zero-budget way through it — no buying testers, no fake installs. Industry observers note that set up the closed track properly. Upload a signed AAB to a closed testing track, complete the declarations (ads, advertising ID, data safety, target audience, app access) b",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ff6efvk5nsoeply16d05d.png",
-      "date_published": "2026-12-25T23:10:00+07:00",
+      "id": "6415",
+      "url": "https://slametalbarkah.github.io/100function/artikel/polling-uk-government-tenders-in-python-with-zero-api-keys-and-ze-6415.html",
+      "title": "Polling UK Government Tenders in Python with Zero API Keys and Zero LLM Calls (OCDS 1.1)",
+      "content_text": "It has been revealed that UK public procurement publishes two free JSON APIs under the Open Government Licence v3.0: Find a Tender Service (FTS) and Contracts Finder. Neither requires an API key, an account, or a scraping proxy. Both implement the Open Contracting Data Standard (OCDS 1.1). Sources indicate that if you build software for B2B service firms or public-sector contractors, polling both feeds takes under 250 lines of standard-library Python. Yet most teams hit four schema differences o",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgjzxhchjabzij02zjcfx.png",
+      "date_published": "2026-12-26T05:22:06+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "2205",
-      "url": "https://slametalbarkah.github.io/100function/artikel/industry-news-nasa-federal-credit-union-certificate-review-short--2205.html",
-      "title": "Industry News: NASA Federal Credit Union Certificate Review – Short Terms Pay Well Unless You Leave Early",
-      "content_text": "Open a NASA Federal Credit Union certificate, its version of a certificate of deposit (CD), only with money you can leave alone. Anyone can join, and the six-month one pays close to the best rate nationwide, but leaving it early costs you all its interest. For a year or longer, a lump sum can earn more elsewhere. You don’t need a tie to NASA to join NASA Federal Credit Union and lock in a rate on a certificate, which works like a bank’s certificate of deposit (CD). Match the term to the day you’",
-      "image": "https://www.moneycrashers.com/wp-content/uploads/2025/09/MCLogo-color-800.png",
-      "date_published": "2026-12-25T23:10:00+07:00",
+      "id": "4780",
+      "url": "https://slametalbarkah.github.io/100function/artikel/nfl-injury-report-week-16-latest-news-fantasy-football-implicatio-4780.html",
+      "title": "NFL Injury Report, Week 16: Latest news, fantasy football implications as Trevor Lawrence cleared, Bengals 'feel good' about Chase Brown; Joe Mixon to start for Seahawks as Zach Charbonnet ruled out with concussion",
+      "content_text": "Week 16 is underway, and we're tracking all of this week's injuries. AFC East: Bills | Dolphins | Patriots | Jets AFC North: Ravens | Bengals | Browns | Steelers AFC South: Texans | Colts | Jaguars | Titans AFC West: Broncos | Chiefs | Raiders | Chargers NFC East: Cowboys | Giants | Eagles | Commanders NFC North: Bears | Lions | Packers | Vikings NFC South: Falcons | Panthers | Saints | Buccaneers NFC West: Cardinals | Rams | 49ers | Seahawks. There are plenty of injuries to monitor for Week 16,",
+      "image": "https://s.yimg.com/lo/mysterio/api/713d8a076d381c0cf9c674c49f97f3adc87aa0aaf3d726afc0d84eee62e0dd4d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fa3fff917-0ba3-424d-a4b3-77657e3bb138",
+      "date_published": "2026-12-26T05:21:26+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "2613",
-      "url": "https://slametalbarkah.github.io/100function/artikel/the-ai-first-developer-one-universal-workflow-for-every-ide-2613.html",
-      "title": "The AI-first developer: one universal workflow for every IDE",
-      "content_text": "In September 2026, AI agents wrote the first draft of more than 40 percent of the pull requests on GitHub, up from 17 percent in March (GitHub). For a growing part of the work, a developer now describes the task, sets the limits and judges the result. In a recent development, the tools for this change all the time. Latest models arrive, menus move and products get new names. A team that keeps its way of working inside one tool has to rebuild it each time. A team that keeps its way of working ins",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F32jawgaug5x73lhol06l.jpg",
-      "date_published": "2026-12-25T23:09:59+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "2616",
-      "url": "https://slametalbarkah.github.io/100function/artikel/tech-report-gk-can-now-grind-only-part-of-a-track-ranges-landed-2616.html",
-      "title": "Tech Report: gk can now grind only part of a track — ranges landed",
-      "content_text": "Industry observers note that gk turns any audio into a upcoming rhythm: it finds a pulse (or invents one), cuts the source into grains, and stitches them back into a track that keeps the original's pulse. It is one program, no runtime, no Python, no ffmpeg — download an archive, run gk. Today's shipped change is worth a reader's attention because it changes what gk can say about a track: ranges. In a recent development, @ A..B limits a statement to part of the track. Without a unit the edges are",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyhy4jqytjkdaxlrc6lvg.png",
-      "date_published": "2026-12-25T23:09:55+07:00",
+      "id": "6418",
+      "url": "https://slametalbarkah.github.io/100function/artikel/audit-a-grant-snapshot-for-keys-the-editor-normalizes-away-6418.html",
+      "title": "Audit a Grant Snapshot for Keys the Editor Normalizes Away",
+      "content_text": "In a recent development, A hypothetical access reviewer is asked to approve an archived model-grant snapshot whose rendered memberIds list is empty. The question is not whether the model is enabled; it is whether [] means an explicit empty grant list or a key that was absent before the editor filled in a default. The checkable takeaway: validate the raw authorization payload for required keys and closed objects before normalization, because a schema applied after the editor's defaulting cannot d",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftxvl5pu5gqazt9q1z4bs.png",
+      "date_published": "2026-12-26T05:21:14+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "2620",
-      "url": "https://slametalbarkah.github.io/100function/artikel/fixing-cant-find-crate-for-rust-proc-macros-on-macos-27-2620.html",
-      "title": "Fixing \"can't find crate\" for Rust proc macros on macOS 27",
-      "content_text": "If a Rust release build stops working after you update to macOS 27 and complains that it can't find a derive crate which it compiled a few seconds earlier, the crate is most likely fine and it's the operating system that refuses to load it. I ran into this with Rust 1.95 on macOS 27.3, while building the Rust part of an iOS app, and the error pointed at a dependency that I hadn't touched:. The Mac was under heavy load at the time, so I blamed a race and ran it again, which only got me the same e",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F76e6x2ek2legtnsoefhv.png",
-      "date_published": "2026-12-25T23:09:35+07:00",
+      "id": "6421",
+      "url": "https://slametalbarkah.github.io/100function/artikel/breaking-a-misspelled-grant-key-passes-your-schema-and-normalizes-6421.html",
+      "title": "Breaking: A Misspelled Grant Key Passes Your Schema and Normalizes to Zero",
+      "content_text": "A tool call that grants one team model to one group can come back valid from your own schema and still grant it to nobody. The cause is usually a single misspelled key, not a malicious payload. Two JSON Schema defaults do the damage, and one front-end convention finishes the job: a declared property is not required, unmatched properties pass by default, and a missing list can be mapped to an empty array. After that, the typo is indistinguishable from a deliberate \"no groups, no members\" decision",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5wtzt2l45lagj4k29jsq.png",
+      "date_published": "2026-12-26T05:20:26+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "2627",
-      "url": "https://slametalbarkah.github.io/100function/artikel/industry-news-recovering-facts-from-0-db-noise-how-i-built-kaankh-2627.html",
-      "title": "Industry News: Recovering Facts from 0 dB Noise: How I Built KaanKhol for Indian Railway Announcements",
-      "content_text": "In a recent development, if you have ever waited on a platform at a busy Indian railway station, you know how hard it is to hear the announcements. The speaker crackles, a train rolls by, and you end up asking the person next to you: \"Did it say Platform 4 or Platform 7? Is the train late or cancelled?\". That problem is why Sufiya Shariff and I built KaanKhol for the Gnani.ai Great Indian AI Internship Challenge in November. Railway audio is hard for AI. People switch between languages, numbers ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4mj48s6u93m55drkmc1r.png",
-      "date_published": "2026-12-25T23:08:59+07:00",
+      "id": "4589",
+      "url": "https://slametalbarkah.github.io/100function/artikel/industry-news-french-team-a-premier-league-striker-sends-his-appl-4589.html",
+      "title": "Industry News: French team: a Premier League striker sends his application to Zinedine Zidane",
+      "content_text": "Sources indicate that since the arrival of Zinedine Zidane on the bench, the tide has clearly turned at Clairefontaine. Rapidly upset by a series of injuries within his group, the new coach did not try to tinker with the same names: he took advantage of these hard knocks to open the doors of the France team to many new faces. Thus, players like Esteban Lepaul, Andy Diouf, Pablo Pagis, Lucas Da Cunha and Saël Kumbedi were propelled into the blue jersey even though he was not necessarily intended ",
+      "image": "https://frenchfootballweekly.com/wp-content/uploads/2023/07/French-Football-Weekly.jpg",
+      "date_published": "2026-12-26T05:20:21+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1604",
-      "url": "https://slametalbarkah.github.io/100function/artikel/breaking-sea-turtle-mothers-pass-microplastics-to-their-eggs-befo-1604.html",
-      "title": "Breaking: Sea turtle mothers pass microplastics to their eggs before laying them",
-      "content_text": "Microplastics turned up in sea turtle eggs collected as they were laid, so mothers are passing plastic to their young before hatching. When we think of plastic and sea turtles, we usually picture a turtle swallowing it or becoming entangled in it. Researchers have now found it in turtle eggs, collected as the mother was laying them, prior to the eggs even coming into contact with the sand. The particles reached the eggs inside the mother. That’s the first direct evidence that sea turtles are pas",
-      "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/25110704/turtle-eggs.jpg",
-      "date_published": "2026-12-25T23:07:31+07:00",
+      "id": "4906",
+      "url": "https://slametalbarkah.github.io/100function/artikel/quentin-tarantino-explains-why-cliff-booths-dog-isnt-in-once-upon-4906.html",
+      "title": "Quentin Tarantino Explains Why Cliff Booth's Dog Isn't In Once Upon A Time In Hollywood Sequel",
+      "content_text": "Katrina joined ScreenRant as a news writer in 2024, covering box office, expert interviews, exclusives, and new releases. Her work has appeared in CBR, All About Jazz, Rising Artists, and numerous other publications. She has an MFA in Creative Writing and has published more than 20 books. She presently writes for ScreenRant’s movie features team. Industry observers note that brad Pitt returns as the titular stuntman in the sequel of Quentin Tarantino's Once Upon a Time... in Hollywood. Directed ",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/brad-pitt-as-cliff-sitting-with-a-beer-in-the-further-mis-adventures-of-cliff-booth.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T05:20:18+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "786",
-      "url": "https://slametalbarkah.github.io/100function/artikel/todays-wordle-hints-answer-december-25-2026-puzzle-2015-786.html",
-      "title": "Today's Wordle Hints & Answer - December 25, 2026 (Puzzle #2015)",
-      "content_text": "The many ways to solve today's Wordle are not obvious, as almost every piece of the puzzle isn't quite clear. This can lead to plenty of shots in the dark, causing your streak to fail before it really gets started. Careful guesses are the best way forward, with certain clues giving players just the tools they need to figure out the right answer. It has been revealed that many veterans prefer to use Wordle’s hard mode as it prevents them from using random guesses and is a bit more strategic. This",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/today-s-wordle-answer-december-25.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T23:02:26+07:00",
+      "id": "6065",
+      "url": "https://slametalbarkah.github.io/100function/artikel/build-or-buy-a-house-the-builders-quote-leaves-out-the-land-overr-6065.html",
+      "title": "Build or Buy a House? The Builder’s Quote Leaves Out the Land & Overruns",
+      "content_text": "Before you build a house, add up what the lot, site work, builder’s contract, and construction loan interest will cost, plus a 10% to 20% cushion for overruns. Build only if the total comes in below the price of a similar home nearby and you can cover two housing payments for about a year. Otherwise, buy. The median contract price to build a house on your own land was $404,000 for homes started in 2025, Census Bureau figures show. That price leaves out the land, which a home’s listing price incl",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/build-or-buy-house-seesaw-frame-outweighs-home.webp",
+      "date_published": "2026-12-26T05:20:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "782",
-      "url": "https://slametalbarkah.github.io/100function/artikel/latest-update-marvel-is-giving-the-fantastic-four-a-wild-new-make-782.html",
-      "title": "Latest Update: Marvel Is Giving the Fantastic Four a Wild New Makeover",
-      "content_text": "Of the four people who climbed aboard a rocket ship in the pages of Stan Lee and Jack Kirby's very first issue of The Fantastic Four back in 1961, it's probably fair to say that Ben Grimm got the short end of the stick. After all, the other three could quite happily go about their daily business without anybody being any the wiser as to what had happened to them in outer space. Poor old Ben came home looking like a particularly angry pile of bricks. Well, it's taken 65 years, but Marvel has fina",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/fantastic-four-logo.png?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T23:01:12+07:00",
+      "id": "4789",
+      "url": "https://slametalbarkah.github.io/100function/artikel/bills-vs-broncos-live-updates-inactives-where-to-watch-josh-allen-4789.html",
+      "title": "Bills vs. Broncos live updates, inactives, where to watch: Josh Allen, Bo Nix face off in divisional-round playoff rematch",
+      "content_text": "In a recent development, the battle for the AFC's top seed and first-round bye will take place on Christmas Day between the Buffalo Bills and Denver Broncos at Empower Field at Mile High Stadium in Denver. Kickoff is set for 4:30 p.m. ET on Netflix. Denver (11-3) is coming off yet another comeback win — Denver's 18th straight single-possession victory — against the Las Vegas Raiders in Week 15, after Bo Nix connected on a late touchdown to Troy Franklin for the 31-30 victory. Fantasy football ju",
+      "image": "https://s.yimg.com/lo/mysterio/api/7bc12dfa30aa1f6a7c4706789938422d637e9dae3ce713390fb2ca3505f73ed8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F7c2d1a10-782c-43c7-9c92-1d9adad59d17",
+      "date_published": "2026-12-26T05:19:48+07:00",
+      "language": "en",
+      "tags": [
+        "Gadgets"
+      ]
+    },
+    {
+      "id": "4450",
+      "url": "https://slametalbarkah.github.io/100function/artikel/industry-news-jk-rowling-claims-her-family-gave-hbos-fresh-harry--4450.html",
+      "title": "Industry News: J.K. Rowling Claims Her Family Gave HBO’s ‘Fresh Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’",
+      "content_text": "In a recent development, “Harry Potter” creator J.K. Rowling appeared to shade the beloved series of movies based on her books in her Christmas Day assessment of HBO’s fresh series about the boy wizard. “I said to my family before we pressed play: ‘This time, we did it right,'” she wrote in an X reply to a viewer who had called it a “masterpiece.”. I said to my family before we pressed play: ‘this time, we did it right.’. Recent findings suggest that rowling also wrote, “Merry Christmas! Just wa",
+      "image": "https://variety.com/wp-content/uploads/2026/12/The-World-Premiere-of-Fantastic-Beasts-The-Secrets-of-Dumbledore-1000.jpg?w=1000&h=563&crop=1",
+      "date_published": "2026-12-26T05:18:41+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "2171",
-      "url": "https://slametalbarkah.github.io/100function/artikel/tech-report-the-warmest-gloves-and-mittens-for-people-who-get-col-2171.html",
-      "title": "Tech Report: The Warmest Gloves and Mittens for People Who Get Cold Easily",
-      "content_text": "Recent findings suggest that if you buy through our links, we may earn an affiliate commission. This supports our mission to get more people active and outside.Learn about Outside Online's affiliate link policy. (Photo: Courtesy of Columbia, Gordini, and Swany). According to recent reports, if you’re anything like me, winter is a catch-22. On the one hand, it’s the season for skiing, so I love it dearly. On the other hand, I live in a perpetual state of cold hands. In a recent development, I hav",
-      "image": "https://cdn.skimag.com/wp-content/uploads/2026/12/OOL-Heated-glove.jpg",
-      "date_published": "2026-12-25T23:00:56+07:00",
+      "id": "6429",
+      "url": "https://slametalbarkah.github.io/100function/artikel/architecting-clean-portfolio-website-templates-with-base44-6429.html",
+      "title": "Architecting Clean Portfolio Website Templates with Base44",
+      "content_text": "In a recent development, building a personalized developer or designer portfolio often begins with selecting a template. With modern visual and AI web builders like Base44, the traditional concept of editing rigid starter themes has shifted toward composable, prompt-guided component architecture. Instead of untangling monolithic HTML files or wrestling with intricate build configurations, you can guide the generation of modular, reactive layouts by providing clear architectural boundaries, clean",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fpromptedsite.com%2Fsonar-media%2Fbe468d76802ace42b602d8b5e0bf51f6dd03611b5b63e5bc452fe043d17a2f5d.png",
+      "date_published": "2026-12-26T05:18:20+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "334",
-      "url": "https://slametalbarkah.github.io/100function/artikel/latest-update-transfer-news-live-arsenal-get-nusa-boost-vinicius--334.html",
-      "title": "Latest Update: Transfer news LIVE: Arsenal get Nusa boost; Vinicius Jr loan; £60m Man Utd bid; Chelsea, Liverpool latest",
-      "content_text": "According to recent reports, arsenal, Manchester United, Chelsea, Liverpool and Tottenham are all hard at work ahead of the January window opening. Arsenal have been handed a boost amid reports in Spain that summer target Vinicius Jr could be available on loan from Real Madrid, while RB Leipzig are stated to have lowered their asking price for Antonio Nusa. It has been revealed that manchester United have turned to Ivan Toney after missing out on Ollie Watkins, with Donyell Malen, Roberto Fernan",
-      "image": "https://static.standard.co.uk/2026/12/25/9/09/FotoJet.jpg?width=1200&auto=webp&quality=75",
-      "date_published": "2026-12-25T23:00:40+07:00",
+      "id": "7343",
+      "url": "https://slametalbarkah.github.io/100function/artikel/curve-attacker-loses-63000-as-price-manipulation-attempt-backfire-7343.html",
+      "title": "Curve Attacker Loses $63,000 as Price Manipulation Attempt Backfires",
+      "content_text": "Sources indicate that curve attacker losses reached approximately $63,000 after a failed attempt to manipulate the cbBTC/WBTC pool. The December 23 operation on Ethereum mainnet lasted nearly four hours and involved 296 transactions. In a recent development, however, the attacker borrowed no crvUSD and made no profit. Instead, arbitrageurs capitalized on the price dislocations, leaving a net loss of about 41.67 ETH. Meanwhile, Curve’s Emergency DAO moved to protect its markets through three defe",
+      "image": "https://blockonomi.com/wp-content/uploads/2023/07/curve.jpg",
+      "date_published": "2026-12-26T05:18:19+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1546",
-      "url": "https://slametalbarkah.github.io/100function/artikel/why-50-seat-jets-made-a-comeback-at-us-airlines-1546.html",
-      "title": "Why 50-Seat Jets Made A Comeback At US Airlines",
-      "content_text": "It has been revealed that over the past five years, major networks pledged to replace cramped single-class regional fleets with roomier narrowbodies and larger twinjets. Yet United Airlines and American Airlines reversed course, returning decades-old airframes to short hub spokes to defend daily flight frequencies into smaller business markets. Pilot scope clauses sit at the heart of this sudden 50-seat jet comeback. Labor caps limit major carriers from 70-seat to 76-seat aircraft while leaving ",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796995938485.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T23:00:18+07:00",
+      "id": "4915",
+      "url": "https://slametalbarkah.github.io/100function/artikel/succession-meets-bridgerton-in-david-tennants-20-episode-series-4915.html",
+      "title": "Succession Meets Bridgerton In David Tennant's 20-Episode Series",
+      "content_text": "David Tennant's 20-episode drama series is an enticing combination of HBO's Succession and Netflix's Bridgerton: two highlights that shouldn't complement each other, and yet somehow do. Succession is one of HBO's most critically acclaimed contemporary dramas, a satirical look at the entertainment industry and how greed festers and poisons people's relationships. Bridgerton, meanwhile, is a sexy romantic period drama, a family saga driven by gossip, wealth, and romance. In a recent development, b",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/david-tennant-sitting-down-as-lord-tony-baddingham-in-rivals-season-2.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T05:15:18+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "828",
-      "url": "https://slametalbarkah.github.io/100function/artikel/tech-report-pokmon-heart-gold-soulsilver-return-in-february-2027--828.html",
-      "title": "Tech Report: Pokémon Heart Gold & SoulSilver Return In February 2027 Merch Line",
-      "content_text": "Released back in 2009 as remakes of 1999's Pokémon Gold and Silver, Pokémon Heart Gold & SoulSilver were one of the first examples of the remakes that would become a standard part of Nintendo practice over the next two decades. As part of Gen 4 of the Pokémon franchise, Heart Gold & SoulSilver released on the Nintendo DS, and tasked players with heading to the Johto and Kanto Regions in order to become the best Pokémon Trainer by battling fellow Trainers and raising their Pokémon to fighting sta",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2016/11/Pokemon-Heart-Gold-and-Soul-Silver-Poster.jpg?w=1200&h=675&fit=crop",
-      "date_published": "2026-12-25T23:00:18+07:00",
+      "id": "4825",
+      "url": "https://slametalbarkah.github.io/100function/artikel/sixers-vs-lakers-score-live-updates-lebron-james-heads-back-to-la-4825.html",
+      "title": "Sixers vs. Lakers score, live updates: LeBron James heads back to L.A., Luka Dončić to miss Christmas showdown",
+      "content_text": "What looked like a stellar matchup when the 2026-27 NBA schedule was first unveiled has lost a little bit of luster as the Philadelphia 76ers and Los Angeles Lakers tip off for a Christmas Day clash. Luka Dončić is out for Friday's contest with a quad injury suffered in the Lakers' loss to the Denver Nuggets on Wednesday. He suffered the injury on a collision with former teammate Rui Hachimura during the third quarter. LeBron James will likely play against his former team in his return to Los An",
+      "image": "https://s.yimg.com/lo/mysterio/api/52229c4e744dabf9bd804587567c07239308db0791fac943aac2b319237d45cd/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fab109c10-147d-4358-be45-25f0ef805c90",
+      "date_published": "2026-12-26T05:15:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "823",
-      "url": "https://slametalbarkah.github.io/100function/artikel/latest-update-batmans-canon-hulk-form-is-so-much-weirder-than-bru-823.html",
-      "title": "Latest Update: Batman's Canon Hulk Form Is So Much Weirder Than Bruce Banner's",
-      "content_text": "According to recent reports, DC's Batman has done virtually everything a superhero can do, including becoming an honorary Kryptonian, becoming omniscient, and even getting his own Hulk transformation. Despite having zero natural superpowers, Batman has pulled off an astonishing list of near-impossible feats in DC Comics that stretch the limits of a street-level detective. He has survived an unprotected fall from orbital space down to Earth, gained infinite knowledge from the Mobius Chair, abando",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/dan-mora-art-of-batman.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T23:00:18+07:00",
+      "id": "4907",
+      "url": "https://slametalbarkah.github.io/100function/artikel/10-classic-books-perfect-to-read-more-than-once-4907.html",
+      "title": "10 Classic Books Perfect To Read More Than Once",
+      "content_text": "According to recent reports, the rich history of literature has produced a litany of quintessential classic novels that all self-professed book readers simply must behold. However, there are far fewer written works that demand to be read multiple times. The ones that do are truly special, not only delivering enrapturing and meaningful stories loaded with drama, but also tackling interesting themes with nuance, exploring characters and settings with psychological and cultural depth, and presentin",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/pride-and-prejudice-book.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T05:05:12+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "814",
-      "url": "https://slametalbarkah.github.io/100function/artikel/5-best-sci-fi-demonstrates-about-the-multiverse-parallel-realitie-814.html",
-      "title": "5 Best Sci-Fi Demonstrates About The Multiverse & Parallel Realities",
-      "content_text": "Sources indicate that over the past year, Disney has pulled off a miracle generating hype for an Avengers movie that had next to no buildup. After hastily pivoting away from their original massive bad and stunt-casting Robert Downey Jr. as Doctor Doom, Marvel Studios managed to claw back some goodwill with Thunderbolts* and Spider-Man: Brand Newly introduced Day, and actually got people so excited for Avengers: Doomsday that it was on track to become the first $400 million opener in the U.S. and",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/tcdloki_g5019.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T23:00:18+07:00",
+      "id": "4821",
+      "url": "https://slametalbarkah.github.io/100function/artikel/if-you-invest-300-a-month-in-the-vanguard-morningstar-growth-etf--4821.html",
+      "title": "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Notes You Could Have in 25 Years",
+      "content_text": "By Stefon Walters – Dec 25, 2026 at 5:05PM EST. 10 stocks we like better than Vanguard Morningstar Growth ETF ›. Since its inception in January 2004, the Vanguard Morningstar Growth ETF (VUG +0.76%) has outperformed the broader market roughly two-thirds of the time (although not this year). Over the 21 full years it has traded, it has outperformed the S&P 500 (^GSPC +0.71%) 14 times and averaged 11.7% annual total returns. Investors should always remember that past results don't guarantee future",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F741f61c2a902db43b0c0afbf80972bc5bfb2ffd6-2309x1299.jpg&w=1200&op=resize",
+      "date_published": "2026-12-26T05:05:01+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "805",
-      "url": "https://slametalbarkah.github.io/100function/artikel/x-men-debuts-its-twisted-latest-sentinels-with-unbelievable-twist-805.html",
-      "title": "X-Men Debuts Its Twisted Latest Sentinels With Unbelievable Twist",
-      "content_text": "Marvel Comics unveils a brand-fresh Sentinel design, with a dark omen for the X-Men and all mutantkind. Sentinels are the ultimate threat to mutants, not necessarily because they're the most powerful X-Men antagonists, but because their persistence and sheer numbers make them impossible to defeat. Individual X-Men can tear apart dozens of towering robots rather easily, but humans, or even the robots themselves, always rebuild more. Sentinels advance tirelessly, wearing mutants down through attri",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/the-sentinels-activate-to-fight-mutants-in-x-men-art-by-alex-ross.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T23:00:18+07:00",
+      "id": "4818",
+      "url": "https://slametalbarkah.github.io/100function/artikel/prediction-this-will-be-the-top-performing-magnificent-seven-stoc-4818.html",
+      "title": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia)",
+      "content_text": "By Patrick Sanders – Dec 25, 2026 at 5:05PM EST. 10 stocks we like better than Alphabet ›. In a recent development, if Wall Street's projections are correct, Nvidia (NVDA +0.72%) will have a monster year in 2027. The consensus price target for the semiconductor stock suggests upside of nearly 67% over the next 12 months, considerably more than for any other \"Magnificent Seven\" stock. But I'm not convinced that Nvidia will be able to put its regulatory concerns behind it in 2027. In fact, I think",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F3ffc8014c49beb6262daed823785fc54b75639e7-1290x860.jpg&w=1200&op=resize",
+      "date_published": "2026-12-26T05:05:01+07:00",
+      "language": "en",
+      "tags": [
+        "Hardware & Chips"
+      ]
+    },
+    {
+      "id": "5460",
+      "url": "https://slametalbarkah.github.io/100function/artikel/iraqi-airways-fired-its-travel-agent-after-25-days-they-never-sol-5460.html",
+      "title": "Iraqi Airways Fired Its Travel Agent After 25 Days — They Never Sold A Ticket But Want $1 Billion In U.S. Court",
+      "content_text": "Recent findings suggest that it took Iraqi Airways 15 years to get back to Cairo and 25 days to decide to fire their travel agent there. For the second time. They resumed flying Baghdad – Cairo on Thursday, October 20, 2005. Service was Mondays and Thursdays. When the airline’s Director General signed the termination letter with their Egyptian agent, they were up to their eighth scheduled flight. Iraqi Airways noted the agency couldn’t point to a single ticket they’d issued that earned a commiss",
+      "image": "https://viewfromthewing.com/wp-content/uploads/2026/12/MAL2845a-1200x675.jpg",
+      "date_published": "2026-12-26T05:04:34+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "4769",
+      "url": "https://slametalbarkah.github.io/100function/artikel/industry-news-winners-and-losers-of-nbas-christmas-slate-victor-w-4769.html",
+      "title": "Industry News: Winners and losers of NBA's Christmas slate: Victor Wembanyama leads Spurs over Knicks; Celtics blow out Heat",
+      "content_text": "Sources indicate that merry Christmas to you, your family and the NBA. It's a full slate of basketball on Friday and we're here for it all, breaking it down into nice and tidy winners and losers. Sources indicate that the Brad Stevens revenge tour continues. We called him a madman for trading Jaylen Brown for Paul George, but when Boston first faced Philadelphia, the Celtics won by 20. He was widely criticized for refusing to go all in for Giannis Antetokounmpo, and today, Boston's blowout over ",
+      "image": "https://sportshub.cbsistatic.com/i/r/2026/12/25/503d7709-caea-43a1-ad54-5e93285ce802/thumbnail/1200x675/4627177fb5d94181d06dda2c9f1d9b34/wemby-getty.png",
+      "date_published": "2026-12-26T05:04:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "795",
-      "url": "https://slametalbarkah.github.io/100function/artikel/tech-report-avengers-doomsdays-2-missing-x-men-members-addressed--795.html",
-      "title": "Tech Report: Avengers: Doomsday’s 2 Missing X-Men Members Addressed By The Russo Brothers",
-      "content_text": "Warning: Some SPOILERS lie ahead for Avengers: Doomsday!The Russos have their reasons for not including every X-Men member in Avengers: Doomsday. The latest installment in the Marvel Cinematic Universe brought together multiple stars from Fox's X-Men era for its multiversal arc, including James Marsden as Cyclops, Patrick Stewart as Professor X, Ian McKellen as Magneto, Kelsey Grammer as Beast, Alan Cumming as Nightcrawler, Rebecca Romijn as Mystique, Ryan Reynolds as Deadpool, Hugh Jackman as W",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/james-marsden-as-cyclops-holding-his-hand-to-his-visor-in-avengers-doomsday.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T23:00:18+07:00",
+      "id": "4451",
+      "url": "https://slametalbarkah.github.io/100function/artikel/russell-brands-manufacturer-could-be-dissolved-within-weeks-4451.html",
+      "title": "Russell Brand’s Manufacturer Could Be Dissolved Within Weeks",
+      "content_text": "Russell Brand‘s London-based production organization could be dissolved within weeks after the actor and comedian, who recently began a 10-and-a-half-year prison sentence, failed to submit a compulsory annual filing. Companies House, the U.K.’s corporate registry, has issued a strike-off notice to Brand’s 20-year-old private company, Pablo Diablo’s Legitimate Business Firm Limited, which handles income from his live performances, online content and merchandise. The strike-off notice is essential",
+      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/FotoJet-2026-11-02T115057.348.jpg?w=1440&h=810&crop=1",
+      "date_published": "2026-12-26T05:03:32+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "780",
-      "url": "https://slametalbarkah.github.io/100function/artikel/the-witcher-3-creators-reveal-why-their-biggest-games-wont-ever-b-780.html",
-      "title": "The Witcher 3 Creators Reveal Why Their Biggest Games Won't Ever Be Truly Finished",
-      "content_text": "According to recent reports, at the 2026 Game Awards, the 11-year-old single-player RPG The Witcher 3: Wild Hunt won Best Ongoing Game. Some pundits mused that CD Projekt Red’s game did not fit the category, if not in letter than at least in spirit: Is The Witcher 3 game really “ongoing”? When I spoke to a pair of chief Witcher creatives following the awards, they did not explicitly use the word “ongoing,” but it’s clear the team at CD Projekt Red views The Witcher 3 — views all of its games, re",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/tw3re_launch_character_close_up_geralt_pc_16x9_clean.png?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T23:00:17+07:00",
+      "id": "4771",
+      "url": "https://slametalbarkah.github.io/100function/artikel/gary-trent-jr-expected-to-be-released-by-bucks-after-nba-punishme-4771.html",
+      "title": "Gary Trent Jr. expected to be released by Bucks after NBA punishment, will sign with Blazers, per report",
+      "content_text": "The Milwaukee Bucks are releasing Gary Trent Jr., per ESPN. Trent's release comes after an NBA investigation into cap circumvention regarding the four-year, $64 million deal he signed to return to the Bucks this summer resulted in massive penalties for the franchise. The Bucks were fined $15 million, lost their 2031 and 2032 first-round draft picks and will be forced to keep Trent's full contract amount on their cap sheet as dead money for the next four years. Longtime general manager Jon Horst ",
+      "image": "https://sportshub.cbsistatic.com/i/r/2026/12/25/cca6f501-0c32-4eba-b3f0-c15fa27f38b7/thumbnail/1200x675/20b82f3401123260c9c53ca324cabbe9/trent-getty-2.png",
+      "date_published": "2026-12-26T05:02:35+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "441",
-      "url": "https://slametalbarkah.github.io/100function/artikel/ex-aston-villa-ace-should-be-top-of-birmingham-citys-three-man-tr-441.html",
-      "title": "Ex-Aston Villa ace should be top of Birmingham City's three-man transfer shortlist",
-      "content_text": "Benedict is an EFL-accredited writer and sub-editor for Football League World, covering all three divisions with a particular focus on Birmingham City and Hull City. He graduated from the University of Wolverhampton in September 2024 with a 2:1 in Multimedia Journalism, before completing an MA in Sports Journalism at Coventry University in 2025, achieving a Merit. He has been part of the FLW team since May 2023, publishing more than 3,500 articles, and has held EFL accreditation since the 2024/2",
-      "image": "https://static0.footballleagueworldimages.com/wordpress/wp-content/uploads/2026/11/birmingham-city-s-chris-davies.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-25T23:00:12+07:00",
+      "id": "4951",
+      "url": "https://slametalbarkah.github.io/100function/artikel/latest-update-star-trek-mtg-crossover-officially-unveils-seven-of-4951.html",
+      "title": "Latest Update: Star Trek MTG Crossover Officially Unveils Seven Of Nine Human Redesign",
+      "content_text": "Sources indicate that when it comes to the sci-fi genre, its creators have quite a lot of creative freedom when it comes to the types of characters they can design. After all, with the Star Trek universe being set across the Milky Way galaxy across various different eras, the multiple television shows and movies introduce us to some truly unique characters, both human or otherwise. One such example of an iconic character in the Star Trek universe is none other than Seven of Nine, Tertiary Adjunc",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/captain-seven-of-nine.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T05:00:18+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "1421",
-      "url": "https://slametalbarkah.github.io/100function/artikel/christians-face-threat-this-christmas-in-african-nation-amid-gop--1421.html",
-      "title": "Christians face threat this Christmas in African nation amid GOP push to restrict US aid, defense chief warns",
-      "content_text": "Nigeria’s defense minister calls for more US drones, helicopters and intelligence support one year after Trump’s Christmas Day strikes against IS. Nearly a year after President Donald Trump ordered Christmas Day strikes against Islamic State terrorists in Nigeria, the African nation is asking for more American military support as it grapples with renewed violence against Christian communities. It has been revealed that nigerian Defense Minister Gen. Christopher Musa told Fox News Digital his cou",
-      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/musa-nigeria-1.jpg",
-      "date_published": "2026-12-25T23:00:09+07:00",
+      "id": "4939",
+      "url": "https://slametalbarkah.github.io/100function/artikel/netflixs-upcoming-epic-fantasy-movie-officially-rewrites-the-rule-4939.html",
+      "title": "Netflix's Upcoming Epic Fantasy Movie Officially Rewrites The Rules After 76 Years",
+      "content_text": "Netflix is taking on one of the most beloved fantasy stories of all time with a brand new film, and this new adaptation is breaking a franchise rule with one unique and fundamental change to the popular material. With heavy promotion behind it, the upcoming movie -Narnia: The Magician's Nephew -could be one of the most-watched on Netflix and in theaters. Unlike previous Netflix theatrical releases, their next major project is set for a full IMAX theatrical run. Considering the staggered and limi",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/beatrice-campbell-s-polly-looking-curiously-with-galactic-swirls-behind-her-in-narnia-the-magician-s-nephew.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T05:00:18+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "953",
-      "url": "https://slametalbarkah.github.io/100function/artikel/these-are-the-new-cars-were-most-excited-to-drive-in-2027-953.html",
-      "title": "These Are the New Cars We’re Most Excited to Drive in 2027",
-      "content_text": "The editors here at Car and Driver are an incredibly spoiled bunch. We’re the sort that complains when our phone doesn’t connect to a car within what we feel is a reasonable amount of time. We’re a curmudgeon bunch who critiques, criticizes, and bemoans the decisions made by automakers week in and week out. Dig a little past our complaints, though, and you’ll find that our gripes often come from a place of love. We’re genuinely overjoyed that we get to spend time with every car that comes throug",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/13e9f7ab-d982-4973-b503-90c21c5d93dc.jpg?crop=1xw:0.5xh;0xw,0.309xh&resize=1200:*",
-      "date_published": "2026-12-25T23:00:05+07:00",
+      "id": "4935",
+      "url": "https://slametalbarkah.github.io/100function/artikel/11-most-anticipated-sci-fi-releases-of-2027-4935.html",
+      "title": "11 Most Anticipated Sci-Fi Releases of 2027",
+      "content_text": "According to recent reports, science fiction’s 2027 publishing calendar is taking shape, with new books exploring commercialized time travel, alien megastructures, first-contact mysteries, and the dangers of space exploration. Established genre voices share the schedule with debut authors, while several books use familiar speculative ideas to ask unsettling questions about identity, survival, and the limits of human knowledge. The ten releases below are arranged by their right now listed U.S. pu",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/tom-hermans-9boqxzeeqqm-unsplash.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T05:00:18+07:00",
       "language": "en",
       "tags": [
         "General"
+      ]
+    },
+    {
+      "id": "4923",
+      "url": "https://slametalbarkah.github.io/100function/artikel/why-theres-no-fresh-boston-blue-tonight-december-26-when-season-2-4923.html",
+      "title": "Why There's No Fresh Boston Blue Tonight (December 26) & When Season 2, Episode 9 Releases",
+      "content_text": "In a recent development, it's certainly disappointing to wait for a fresh episode of a favorite TV show all week, only to find that there isn't going to be one. Boston Blue ended its previous episode with a major cliffhanger, and now all eyes are on what's to come next. The season has been off to a strong start during the CBS fall 2026 schedule, even with the month-long break around Thanksgiving, and the good news is this break won't be as long as many of the others on the network. Industry obse",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/untitled-design-2026-12-24t092506-852.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T05:00:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4924",
+      "url": "https://slametalbarkah.github.io/100function/artikel/10-fresh-movies-to-watch-this-weekend-on-netflix-prime-video-and--4924.html",
+      "title": "10 Fresh Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (December 25 – 27)",
+      "content_text": "Happy weekend! It’s a hard time for movie fans who are not interested in Avengers: Doomsday and Dune: Part Three. Be sure to read our coverage of some of our theories and what we can expect for Avengers: Secret Wars, scheduled to come out in theaters next December. But if you’re looking for movies to watch from home, we’ve got you covered. There are all sorts of movies made available on streaming this week, from sci-fi movies like Nicolas Winding Refn’s Her Private Hell, following a group of wom",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/her-private-hell-1.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T05:00:17+07:00",
+      "language": "en",
+      "tags": [
+        "Gadgets"
+      ]
+    },
+    {
+      "id": "5179",
+      "url": "https://slametalbarkah.github.io/100function/artikel/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ri-5179.html",
+      "title": "XRP’s brutal year ends with a proposal to destroy $25 billion of Ripple’s holdings",
+      "content_text": "An XRP Ledger community proposal seeks to destroy 30.8 billion XRP held in Ripple’s escrows, worth approximately $25.3 billion. Sources indicate that A developer using the name XRP-Member published the proposal, known as EscrowBurn, on Dec. 24, seeking to turn years of community debate over Ripple’s token holdings into a protocol change that network validators could formally approve or reject. If adopted, the amendment would permanently eliminate the largest block of XRP held outside circulation",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/xrp-escrow-closed-gate.webp",
+      "date_published": "2026-12-26T05:00:12+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
       ]
     }
   ]

@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-25T23:31:59+07:00",
-  "total_articles": 979,
+  "generated_at": "2026-12-26T05:44:19+07:00",
+  "total_articles": 1058,
   "by_category": {
-    "General": 786,
-    "AI & Tech": 76,
-    "Business & Policy": 66,
-    "EV & Auto": 8,
-    "Hardware & Chips": 8,
-    "Gadgets": 35
+    "General": 862,
+    "Gadgets": 40,
+    "AI & Tech": 64,
+    "Hardware & Chips": 12,
+    "Business & Policy": 73,
+    "EV & Auto": 7
   },
   "top_sources": {
-    "Co": 70,
-    "Cbssports": 22,
-    "Cbc": 22,
-    "Moneycrashers": 15,
-    "Fool": 15,
-    "Eonline": 15,
-    "Cinemablend": 15,
-    "Tomshardware": 15,
-    "Gamesradar": 15,
-    "Psychologytoday": 15,
-    "Tomsguide": 15,
-    "Zerohedge": 14,
-    "Usmagazine": 14,
-    "Pcgamer": 13,
-    "Globalnews": 12
+    "Co": 79,
+    "Fool": 30,
+    "Cbssports": 30,
+    "Moneycrashers": 29,
+    "Zerohedge": 27,
+    "Cbc": 21,
+    "Usmagazine": 21,
+    "Dev": 19,
+    "Screenrant": 19,
+    "Collider": 19,
+    "Polygon": 19,
+    "Givemesport": 19,
+    "Simpleflying": 18,
+    "Tomsguide": 18,
+    "Cinemablend": 18
   }
 }

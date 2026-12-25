@@ -5,115 +5,113 @@
     <link>https://slametalbarkah.github.io/100function/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 23:31:59 +0700</lastBuildDate>
-    <pubDate>Fri, 25 Dec 2026 23:31:59 +0700</pubDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:44:19 +0700</lastBuildDate>
+    <pubDate>Sat, 26 Dec 2026 05:44:19 +0700</pubDate>
     
             <item>
-                <title>Breaking: Google Play Closed Testing: How Indie Developers Pass the 12-Testers, 14-Days Rule Honestly</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/breaking-google-play-closed-testing-how-indie-developers-pass-the-2601.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/breaking-google-play-closed-testing-how-indie-developers-pass-the-2601.html</guid>
-                <pubDate>Fri, 25 Dec 2026 23:10:00 +0700</pubDate>
-                <description>According to recent reports, new personal Google Play developer accounts hit a gate before production: run a closed test with at least 12 testers opted in for 14 continuous days, then apply for production access. Here is the honest, zero-budget way through it — no buying testers,...</description>
+                <title>Polling UK Government Tenders in Python with Zero API Keys and Zero LLM Calls (OCDS 1.1)</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/polling-uk-government-tenders-in-python-with-zero-api-keys-and-ze-6415.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/polling-uk-government-tenders-in-python-with-zero-api-keys-and-ze-6415.html</guid>
+                <pubDate>Sat, 26 Dec 2026 05:22:06 +0700</pubDate>
+                <description>It has been revealed that UK public procurement publishes two free JSON APIs under the Open Government Licence v3.0: Find a Tender Service (FTS) and Contracts Finder. Neither requires an API key, an account, or a scraping proxy. Both implement the Open Contracting Data Standard (...</description>
             </item>
             <item>
-                <title>The AI-first developer: one universal workflow for every IDE</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/the-ai-first-developer-one-universal-workflow-for-every-ide-2613.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/the-ai-first-developer-one-universal-workflow-for-every-ide-2613.html</guid>
-                <pubDate>Fri, 25 Dec 2026 23:09:59 +0700</pubDate>
-                <description>In September 2026, AI agents wrote the first draft of more than 40 percent of the pull requests on GitHub, up from 17 percent in March (GitHub). For a growing part of the work, a developer now describes the task, sets the limits and judges the result. In a recent development, the...</description>
+                <title>HBO's 36-Episode Series About AI Made The Scariest Predictions In Sci-Fi</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/hbos-36-episode-series-about-ai-made-the-scariest-predictions-in--4963.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/hbos-36-episode-series-about-ai-made-the-scariest-predictions-in--4963.html</guid>
+                <pubDate>Sat, 26 Dec 2026 04:45:18 +0700</pubDate>
+                <description>As we are living in the age of AI, there is a sci-fi TV show on HBO that has become even more timely, as it makes some of the scariest predictions related to the genre, AI, and where the world could end up in the future. With several streaming services rising, the sci-fi genre ha...</description>
             </item>
             <item>
-                <title>In 2026 AI reached its no ethical consumption under capitalism moment</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-mo-854.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-mo-854.html</guid>
-                <pubDate>Fri, 25 Dec 2026 23:00:00 +0700</pubDate>
-                <description>For several years now, generative AI has loomed over gaming—and almost every other aspect of our lives—like a portent of doom. This year in particular, it's been rough. AI is becoming so ubiquitous that we're seeing it everywhere—including places where it isn't. I've just used a ...</description>
+                <title>Tech Report: Pope Leo XIV Again Warns of AI in Christmas Day Message</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/tech-report-pope-leo-xiv-again-warns-of-ai-in-christmas-day-messa-4893.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/tech-report-pope-leo-xiv-again-warns-of-ai-in-christmas-day-messa-4893.html</guid>
+                <pubDate>Sat, 26 Dec 2026 04:19:39 +0700</pubDate>
+                <description>Pope Leo XIV once again issued a warning about artificial intelligence in the pontiff’s Christmas Day message. The pope previously used his first encyclical, “Magnifica Humanitas: On Safeguarding the Human Person in the Time of Artificial Intelligence,” to examine the dangers of ...</description>
             </item>
             <item>
-                <title>Google finds a year-old backdoor that shipped with Ubuntu 26.10</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/google-finds-a-year-old-backdoor-that-shipped-with-ubuntu-2610-670.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/google-finds-a-year-old-backdoor-that-shipped-with-ubuntu-2610-670.html</guid>
-                <pubDate>Fri, 25 Dec 2026 22:58:56 +0700</pubDate>
-                <description>Google’s security team has found a backdoor that sat for a year in a small Linux tool, and that shipped with the desktop edition of Ubuntu 26.10. It could give an attacker who already has a foothold on a computer full control of it. Ubuntu released a fix on Friday. The tool is an...</description>
+                <title>"Essentially A Copy": Cryptographer Says Claude Passed Off Her Work As Its Own</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/essentially-a-copy-cryptographer-says-claude-passed-off-her-work--7684.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/essentially-a-copy-cryptographer-says-claude-passed-off-her-work--7684.html</guid>
+                <pubDate>Sat, 26 Dec 2026 03:45:00 +0700</pubDate>
+                <description>When Anthropic put out 222 research notes written by its Claude AI just before Christmas, cryptographer SofÃ­a Celi opened the first one and recognized her own work. She says a security design that Claude calls "Rime" is "essentially a copy" of one she helped invent. Celi is one ...</description>
             </item>
             <item>
-                <title>Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/ask-hn-does-anthropic-use-opted-out-claude-traces-to-build-rl-env-684.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/ask-hn-does-anthropic-use-opted-out-claude-traces-to-build-rl-env-684.html</guid>
-                <pubDate>Fri, 25 Dec 2026 22:34:21 +0700</pubDate>
-                <description>https://www.anthropic.com/legal/privacySection 10 says about my inputs and outputs:
-To improve the Services and conduct research (excluding model training)Section 2 says:
-...to train and improve Anthropic AI models, unless you opt out through your account settings.Q: If I opt out...</description>
+                <title>Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027.</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/anthropic-just-joined-the-nasdaq-100-while-coreweave-was-kicked-o-4837.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/anthropic-just-joined-the-nasdaq-100-while-coreweave-was-kicked-o-4837.html</guid>
+                <pubDate>Sat, 26 Dec 2026 03:39:02 +0700</pubDate>
+                <description>By Keithen Drury – Dec 25, 2026 at 3:39PM EST. 10 stocks we like better than Anthropic ›. Even though it has only been on the public market for a little over a month, Anthropic (ANT +2.71%) is already joining a major index: the Nasdaq-100. It's one of five companies added in this...</description>
             </item>
             <item>
-                <title>Breaking: Anthropic’s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027?</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/breaking-anthropics-revenue-grew-1200-in-nine-months-but-so-did-a-645.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/breaking-anthropics-revenue-grew-1200-in-nine-months-but-so-did-a-645.html</guid>
-                <pubDate>Fri, 25 Dec 2026 22:22:01 +0700</pubDate>
-                <description>By Robert Izquierdo – Dec 25, 2026 at 10:22AM EST. 10 stocks we like better than Anthropic ›. From semiconductor makers to agentic software developers, the artificial intelligence (AI) sector offers a variety of stocks to invest in. Yet Anthropic (ANT +2.71%) is the only one toda...</description>
+                <title>Open-source AI backers initiative Washington push against ID checks for models</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/open-source-ai-backers-initiative-washington-push-against-id-chec-4902.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/open-source-ai-backers-initiative-washington-push-against-id-chec-4902.html</guid>
+                <pubDate>Sat, 26 Dec 2026 03:19:36 +0700</pubDate>
+                <description>The US Capitol, seen from Pennsylvania Avenue in Washington, DC. According to recent reports, supporters of open-source AI are organising to influence the next US Congress, Semafor reported on Wednesday. Hugging Face chief executive Clément Delangue, Firefox maker Mozilla, and se...</description>
             </item>
             <item>
-                <title>I'm Buying This 1 AI Stock in 2027</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/im-buying-this-1-ai-stock-in-2027-651.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/im-buying-this-1-ai-stock-in-2027-651.html</guid>
-                <pubDate>Fri, 25 Dec 2026 22:13:02 +0700</pubDate>
-                <description>By Marc Guberti – Dec 25, 2026 at 10:13AM EST. 10 stocks we like better than Penguin Solutions ›. Artificial intelligence (AI) stocks offer a compelling opportunity to create generational wealth. Capital is pouring into the industry, but instead of buying trillion-dollar companie...</description>
+                <title>UK judge publishes AI prompts after chatbot-written claims slow tribunals</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/uk-judge-publishes-ai-prompts-after-chatbot-written-claims-slow-t-4917.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/uk-judge-publishes-ai-prompts-after-chatbot-written-claims-slow-t-4917.html</guid>
+                <pubDate>Sat, 26 Dec 2026 03:08:37 +0700</pubDate>
+                <description>Sources indicate that the judge who leads employment tribunals in England and Wales has published ready-made AI prompts for people who have no lawyer. Judge Barry Clarke notes that long, inaccurate documents written with AI are slowing cases down. His 18-page guidance took effect...</description>
             </item>
             <item>
-                <title>Anthropic-backed AI consultancy raises £20.2M, UK filings show</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/anthropic-backed-ai-consultancy-raises-202m-uk-filings-show-690.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/anthropic-backed-ai-consultancy-raises-202m-uk-filings-show-690.html</guid>
-                <pubDate>Fri, 25 Dec 2026 22:08:25 +0700</pubDate>
-                <description>Accenture’s office in Buenos Aires, Argentina, in November 2021. Resonance, the new European AI consultancy backed by Anthropic and private equity firm Hg, has sold £20.2 million of shares to investors. The figure comes from UK tech giant filings dated 13 November. They also list...</description>
+                <title>Chinese podcast host WavPub blocks Claude, citing 11,857 crawler requests</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/chinese-podcast-host-wavpub-blocks-claude-citing-11857-crawler-re-4925.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/chinese-podcast-host-wavpub-blocks-claude-citing-11857-crawler-re-4925.html</guid>
+                <pubDate>Sat, 26 Dec 2026 03:03:11 +0700</pubDate>
+                <description>Industry observers note that wavPub, a large Chinese podcast host, has blocked Claude from its audio files and data services. It notes that Anthropic’s crawlers requested its audio 11,857 times in a year, while people using Claude did so just 96 times. The organization shared the...</description>
             </item>
             <item>
-                <title>Meta's 'pervert glasses' just hit a legal wall — Dutch court bans sales and AI training with up to $10.7M in fines for privacy risks</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/metas-pervert-glasses-just-hit-a-legal-wall-dutch-court-bans-sale-678.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/metas-pervert-glasses-just-hit-a-legal-wall-dutch-court-bans-sale-678.html</guid>
-                <pubDate>Fri, 25 Dec 2026 21:44:10 +0700</pubDate>
-                <description>Despite increasing sales, Meta’s smart glasses with cameras have faced a severe reputational backlash in the past year, weathering significant privacy complaints and the embarrassment of being nicknamed “pervert glasses.”. Industry observers note that now, Meta is facing its firs...</description>
+                <title>Robots are hard to teach, so researchers put AI agents in charge of the code</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/robots-are-hard-to-teach-so-researchers-put-ai-agents-in-charge-o-5546.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/robots-are-hard-to-teach-so-researchers-put-ai-agents-in-charge-o-5546.html</guid>
+                <pubDate>Sat, 26 Dec 2026 02:41:28 +0700</pubDate>
+                <description>AI agents wrote robot programs from a library of skills, tested them in simulation, and the code then ran on a real robot arm. Two common ways to teach a robot a job are to program it by hand or train it on demonstrations. The first takes a lot of skilled labor, and the second ta...</description>
             </item>
             <item>
-                <title>Using AI Every Day? These 8 Privacy Tips Can Help Keep Your Data Safe</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/using-ai-every-day-these-8-privacy-tips-can-help-keep-your-data-s-650.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/using-ai-every-day-these-8-privacy-tips-can-help-keep-your-data-s-650.html</guid>
-                <pubDate>Fri, 25 Dec 2026 21:00:28 +0700</pubDate>
-                <description>Recent findings suggest that most major AI chatbots, including ChatGPT and Gemini, can use your conversations to improve their models unless you turn that setting off. Those chats also lack the legal confidentiality you’d get with a doctor, lawyer or therapist, and if a company e...</description>
+                <title>Latest Update: Pope Leo XIV problems a Christmas Day wake-up call on AI</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/latest-update-pope-leo-xiv-problems-a-christmas-day-wake-up-call--4391.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/latest-update-pope-leo-xiv-problems-a-christmas-day-wake-up-call--4391.html</guid>
+                <pubDate>Sat, 26 Dec 2026 02:39:03 +0700</pubDate>
+                <description>Even on Christmas Day, artificial intelligence is on Pope Leo XIV's mind. During Christmas Mass at St. Peter's Basilica on Friday, the pontiff warned of the increasingly urgent challenges posed by artificial intelligence, cautioning against the growing influence of economic inter...</description>
             </item>
             <item>
-                <title>Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-s-2757.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-s-2757.html</guid>
-                <pubDate>Fri, 25 Dec 2026 20:29:07 +0700</pubDate>
-                <description>It has been revealed that kick streamer Félix "xQc" Lengyel used generative AI to recreate an unreleased Steam game from an itch.io demo. xQc acknowledged the act of stealing the game, but as his viewers egged him on to “do it,” he went on to rapidly recreate the basic gameplay o...</description>
+                <title>Claude finds a likely 1968 Chinese nuclear test in an Apollo 8 photo</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/claude-finds-a-likely-1968-chinese-nuclear-test-in-an-apollo-8-ph-4941.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/claude-finds-a-likely-1968-chinese-nuclear-test-in-an-apollo-8-ph-4941.html</guid>
+                <pubDate>Sat, 26 Dec 2026 02:25:24 +0700</pubDate>
+                <description>Earth from Apollo 8, 27 December 1968. The tiny bright dot near the bottom edge is likely a Chinese nuclear test. An Anthropic researcher says Claude has found what is likely a Chinese nuclear test in a photo that Apollo 8 took in 1968. Nitarshan Rajkumar asked Claude Opus 5.6 fo...</description>
             </item>
             <item>
-                <title>AI chatbots drop safe medical advice when patients argue, study finds</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/ai-chatbots-drop-safe-medical-advice-when-patients-argue-study-fi-715.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/ai-chatbots-drop-safe-medical-advice-when-patients-argue-study-fi-715.html</guid>
-                <pubDate>Fri, 25 Dec 2026 20:17:18 +0700</pubDate>
-                <description>AI chatbots often give safe medical advice, then drop it when the patient argues. That is the finding of a study published in Science on Thursday. The researchers tested 13 AI models from nine developers, including OpenAI, Google, and Anthropic. All of them did it. “What we found...</description>
+                <title>Breaking: METR’s AI risk warning is about Anthropic, not the industry, Sacks says</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/breaking-metrs-ai-risk-warning-is-about-anthropic-not-the-industr-4950.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/breaking-metrs-ai-risk-warning-is-about-anthropic-not-the-industr-4950.html</guid>
+                <pubDate>Sat, 26 Dec 2026 02:14:22 +0700</pubDate>
+                <description>David Sacks at a White House event on health technology, 30 July 2025. David Sacks, who co-chairs a White House science council, claims an AI risk warning from a METR researcher should name Anthropic, not the whole industry. He was answering Ajeya Cotra, who led the writing of ME...</description>
             </item>
             <item>
-                <title>Suspected AI hack of South Korea customs site may expose 860,000 travellers</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/suspected-ai-hack-of-south-korea-customs-site-may-expose-860000-t-732.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/suspected-ai-hack-of-south-korea-customs-site-may-expose-860000-t-732.html</guid>
-                <pubDate>Fri, 25 Dec 2026 20:01:45 +0700</pubDate>
-                <description>A suspected AI-powered hack of South Korea’s customs website may have exposed the personal data of about 860,000 travellers, the Korea Customs Service remarked on Friday. The agency told the public three days after it found the breach. It has been revealed that it has not named a...</description>
+                <title>"Completely Unacceptable": Stanford Researcher Notes Claude Quietly Stripped His Team's Protein Data</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/completely-unacceptable-stanford-researcher-notes-claude-quietly--7693.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/completely-unacceptable-stanford-researcher-notes-claude-quietly--7693.html</guid>
+                <pubDate>Sat, 26 Dec 2026 01:30:00 +0700</pubDate>
+                <description>Recent findings suggest that A Stanford researcher notes Claude Opus, Anthropic's AI model, secretly stripped protein data out of his team's project while helping to prepare it. The team found the gaps only by checking samples by hand, and says the missing data had been making it...</description>
             </item>
             <item>
-                <title>Latest Update: AI lab crams an entire text-to-speech AI into a 2,795-byte QR code</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/latest-update-ai-lab-crams-an-entire-text-to-speech-ai-into-a-279-2759.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/latest-update-ai-lab-crams-an-entire-text-to-speech-ai-into-a-279-2759.html</guid>
-                <pubDate>Fri, 25 Dec 2026 20:00:00 +0700</pubDate>
-                <description>Ampixa Labs, a small AI team based in Nepal, fit an entire text-to-speech (TTS) model into one QR code. Scanning the QR code opens a web page that can speak text with no model download needed. The model, called sanoTTS — “sano” is Nepali for “small” — is only 2,795 bytes and 8,97...</description>
+                <title>‘Artificial’ Review: Luca Guadagnino’s Dark and Campy Tech Comedy Shows Just How Stupid the Road to Smarter AI Has Already Been</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/artificial-review-luca-guadagninos-dark-and-campy-tech-comedy-sho-4922.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/artificial-review-luca-guadagninos-dark-and-campy-tech-comedy-sho-4922.html</guid>
+                <pubDate>Sat, 26 Dec 2026 01:09:00 +0700</pubDate>
+                <description>Editor’s Note: This review was originally published during the 2026 Latest York Film Festival. Neon releases the film on Christmas Day. According to recent reports, in case anyone at the world premiere of Luca Guadagnino’s “Artificial” wasn’t already thinking of the OpenAI biopic...</description>
             </item>
             <item>
-                <title>All SEOs Want For Christmas – 6 More Things From Google via @sejournal, @MattGSouthern</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/all-seos-want-for-christmas-6-more-things-from-google-via-sejourn-1827.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/all-seos-want-for-christmas-6-more-things-from-google-via-sejourn-1827.html</guid>
-                <pubDate>Fri, 25 Dec 2026 20:00:00 +0700</pubDate>
-                <description>According to recent reports, at the end of our Thanksgiving article, we asked Google for one thing and gave it until next Thanksgiving. We wanted Search Console to count the clicks from Google’s AI features separately from the rest of our clicks. Five days later, Search Console s...</description>
+                <title>Breaking: Is &lt;i&gt;&lt;em&gt;Artificial&lt;/em&gt;&lt;/i&gt; the AI Movie Amazon Doesn’t Want You to See?</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/breaking-is-iemartificialemi-the-ai-movie-amazon-doesnt-want-you--5093.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/breaking-is-iemartificialemi-the-ai-movie-amazon-doesnt-want-you--5093.html</guid>
+                <pubDate>Sat, 26 Dec 2026 00:00:04 +0700</pubDate>
+                <description>Industry observers note that ARTIFICIAL IS A  dark comedy, a timely biopic, and, most terrifyingly, a deftly researched portrait of the artificial intelligence arms race. A key character in this rat race is Sam Altman, CEO of OpenAI (best known for ChatGPT), who was on a mission ...</description>
             </item>
 </channel>
 </rss>

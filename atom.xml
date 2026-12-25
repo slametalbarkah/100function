@@ -3,216 +3,216 @@
   <title>Global News Desk - Atom Feed</title>
   <link href="https://slametalbarkah.github.io/100function/atom.xml" rel="self"/>
   <link href="https://slametalbarkah.github.io/100function/"/>
-  <updated>2026-12-25T16:32:02Z</updated>
+  <updated>2026-12-25T22:44:21Z</updated>
   <id>https://slametalbarkah.github.io/100function/</id>
   <entry>
-    <title>Bitcoin’s Christmas Comeback, Coinbase Security Breach, XRP’s Quantum Push: Weekly Recap</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/bitcoins-christmas-comeback-coinbase-security-breach-xrps-quantum-3656.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/bitcoins-christmas-comeback-coinbase-security-breach-xrps-quantum-3656.html</id>
-    <updated>2026-12-25T16:29:02Z</updated>
-    <summary>Industry observers note that it almost feels like a Christmas miracle given the price declines over the past few months, but BTC briefly exceeded $50,000 earlier today. Going deeper, though, we can see that the move wasn’t as unexpected as it might sound at first glance. Sources ...</summary>
+    <title>Check a Model Grant Payload Before the Editor Defaults It</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/check-a-model-grant-payload-before-the-editor-defaults-it-6405.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/check-a-model-grant-payload-before-the-editor-defaults-it-6405.html</id>
+    <updated>2026-12-25T22:27:01Z</updated>
+    <summary>A hand-edited model authorization payload can pass validation even when one of its list keys never arrives. If the consumer then replaces missing lists with [], an intentional empty list and a misspelled key become impossible to tell apart from the loaded fields alone. The workab...</summary>
   </entry>
   <entry>
-    <title>Industry News: Paris Aims to Become Europe’s Hub for Tokenized Equities and Digital Capital Markets</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/industry-news-paris-aims-to-become-europes-hub-for-tokenized-equi-3136.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/industry-news-paris-aims-to-become-europes-hub-for-tokenized-equi-3136.html</id>
-    <updated>2026-12-25T16:24:44Z</updated>
-    <summary>France is moving decisively to position its capital at the forefront of Europe’s evolving digital finance landscape. On December 22, 2026, a high-level strategic working group—jointly convened by the nation’s securities regulator (Autorité des Marchés Financiers, or AMF), the cen...</summary>
+    <title>Industry News: Neutrino-2: Local Reasoning Engines and Apple Silicon Optimization Shake Up Developer Workflows</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/industry-news-neutrino-2-local-reasoning-engines-and-apple-silico-6407.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/industry-news-neutrino-2-local-reasoning-engines-and-apple-silico-6407.html</id>
+    <updated>2026-12-25T22:27:01Z</updated>
+    <summary>TL;DR Fermion Research released Neutrino-2, packing a compressed reasoning model into 4.8 GB for local execution. Inferrax launched an open inference engine for Apple Silicon, dramatically cutting memory footprints for Mixture-of-Experts architectures. Meanwhile, new research dem...</summary>
   </entry>
   <entry>
-    <title>Crisis advocate urges Canada to test German disaster-volunteer strategy</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/crisis-advocate-urges-canada-to-test-german-disaster-volunteer-st-4211.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/crisis-advocate-urges-canada-to-test-german-disaster-volunteer-st-4211.html</id>
-    <updated>2026-12-25T16:31:11Z</updated>
-    <summary>At her sprawling property a short drive north of Ottawa, Eva Cohen explains how she uses a “tornado forest” of fallen trees to teach youth how to navigate a natural disaster. The nearby creek helps her explain erosion and the power of water currents, while an area with boulders h...</summary>
+    <title>Breaking: Moving a Member Across Groups? Check memberIds Before Closing</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/breaking-moving-a-member-across-groups-check-memberids-before-clo-6412.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/breaking-moving-a-member-across-groups-check-memberids-before-clo-6412.html</id>
+    <updated>2026-12-25T22:27:02Z</updated>
+    <summary>An admin moves a member from one group to another and closes the change as a model-access cleanup. That conclusion is not supported by the model editor alone. In MonkeyAI’s model editor, authorization.group_ids maps to groupIds and authorization.user_ids maps to memberIds; a miss...</summary>
   </entry>
   <entry>
-    <title>Build your first agent with Strands</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/build-your-first-agent-with-strands-2574.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/build-your-first-agent-with-strands-2574.html</id>
-    <updated>2026-12-25T16:12:36Z</updated>
-    <summary>Recent findings suggest that welcome back, and glad to see you here in the second post of my Strands Agents series! In the first post we kept things at a conceptual level, and covered what an AI agent is and what Strands Agents brings to the table. Now it's time to get our hands ...</summary>
+    <title>An explanation that uses the word inside the definition is not an explanation</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/an-explanation-that-uses-the-word-inside-the-definition-is-not-an-6410.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/an-explanation-that-uses-the-word-inside-the-definition-is-not-an-6410.html</id>
+    <updated>2026-12-25T22:27:01Z</updated>
+    <summary>In a recent development, you ask an AI to explain something, and you get four paragraphs that use the word you asked about inside the definition of that word. You read it twice. You understand the sentences and still cannot do the thing. That is not the wrong tool. It is what hap...</summary>
   </entry>
   <entry>
-    <title>Tech Report: An introduction to Strands Agents</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/tech-report-an-introduction-to-strands-agents-2576.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/tech-report-an-introduction-to-strands-agents-2576.html</id>
-    <updated>2026-12-25T16:12:37Z</updated>
-    <summary>According to recent reports, welcome to the first post in my Strands Agents series. I'm glad to have you onboard this journey. In a recent development, the first time I came across Strands Agents was some time after the summer of 2025. It was at the office, on the day after an AW...</summary>
+    <title>Polling UK Government Tenders in Python with Zero API Keys and Zero LLM Calls (OCDS 1.1)</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/polling-uk-government-tenders-in-python-with-zero-api-keys-and-ze-6415.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/polling-uk-government-tenders-in-python-with-zero-api-keys-and-ze-6415.html</id>
+    <updated>2026-12-25T22:27:02Z</updated>
+    <summary>It has been revealed that UK public procurement publishes two free JSON APIs under the Open Government Licence v3.0: Find a Tender Service (FTS) and Contracts Finder. Neither requires an API key, an account, or a scraping proxy. Both implement the Open Contracting Data Standard (...</summary>
   </entry>
   <entry>
-    <title>What Does Tokenized Mean in Crypto? A Plain-English Guide (2026 Live Data)</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/what-does-tokenized-mean-in-crypto-a-plain-english-guide-2026-liv-2579.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/what-does-tokenized-mean-in-crypto-a-plain-english-guide-2026-liv-2579.html</id>
-    <updated>2026-12-25T16:12:37Z</updated>
-    <summary>A plain-English field guide by Alpha Hub · Updated Dec 25, 2026. If you have been reading crypto headlines in 2026, you have seen words like tokenized Treasury bills, tokenized ETFs, and tokenized real-world assets (RWAs) everywhere. Here is what tokenized actually means in plain...</summary>
+    <title>NFL Injury Report, Week 16: Latest news, fantasy football implications as Trevor Lawrence cleared, Bengals 'feel good' about Chase Brown; Joe Mixon to start for Seahawks as Zach Charbonnet ruled out with concussion</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/nfl-injury-report-week-16-latest-news-fantasy-football-implicatio-4780.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/nfl-injury-report-week-16-latest-news-fantasy-football-implicatio-4780.html</id>
+    <updated>2026-12-25T22:22:04Z</updated>
+    <summary>Week 16 is underway, and we're tracking all of this week's injuries. AFC East: Bills | Dolphins | Patriots | Jets AFC North: Ravens | Bengals | Browns | Steelers AFC South: Texans | Colts | Jaguars | Titans AFC West: Broncos | Chiefs | Raiders | Chargers NFC East: Cowboys | Giant...</summary>
   </entry>
   <entry>
-    <title>Tech Report: Firebase Storage rules: a download URL got past my owner-only rule</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/tech-report-firebase-storage-rules-a-download-url-got-past-my-own-2584.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/tech-report-firebase-storage-rules-a-download-url-got-past-my-own-2584.html</id>
-    <updated>2026-12-25T16:12:38Z</updated>
-    <summary>TL;DR. An owner-only rule on users/{uid}/... stopped other users from reading, listing and writing. It didn't stop a guest holding the file's download URL. That request returned 200, and it still did after I fixed the rules. A contentType check accepted an HTML script uploaded as...</summary>
+    <title>Audit a Grant Snapshot for Keys the Editor Normalizes Away</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/audit-a-grant-snapshot-for-keys-the-editor-normalizes-away-6418.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/audit-a-grant-snapshot-for-keys-the-editor-normalizes-away-6418.html</id>
+    <updated>2026-12-25T22:27:03Z</updated>
+    <summary>In a recent development, A hypothetical access reviewer is asked to approve an archived model-grant snapshot whose rendered memberIds list is empty. The question is not whether the model is enabled; it is whether [] means an explicit empty grant list or a key that was absent befo...</summary>
   </entry>
   <entry>
-    <title>I tried Magnitude alongside Ollama and llama.cpp for local agent runs</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/i-tried-magnitude-alongside-ollama-and-llamacpp-for-local-agent-r-2588.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/i-tried-magnitude-alongside-ollama-and-llamacpp-for-local-agent-r-2588.html</id>
-    <updated>2026-12-25T16:12:39Z</updated>
-    <summary>When you run local coding agents on a laptop or a mid-range workstation, you hit the VRAM wall pretty fast. Most of my day-to-day setup is a mix of Ollama for quick model checks and llama.cpp when I want to squeeze every megabyte out of a quantized file. Both work fine until you ...</summary>
+    <title>Breaking: A Misspelled Grant Key Passes Your Schema and Normalizes to Zero</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/breaking-a-misspelled-grant-key-passes-your-schema-and-normalizes-6421.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/breaking-a-misspelled-grant-key-passes-your-schema-and-normalizes-6421.html</id>
+    <updated>2026-12-25T22:27:03Z</updated>
+    <summary>A tool call that grants one team model to one group can come back valid from your own schema and still grant it to nobody. The cause is usually a single misspelled key, not a malicious payload. Two JSON Schema defaults do the damage, and one front-end convention finishes the job:...</summary>
   </entry>
   <entry>
-    <title>Testing a subagent's instructions on the model it runs on</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/testing-a-subagents-instructions-on-the-model-it-runs-on-2596.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/testing-a-subagents-instructions-on-the-model-it-runs-on-2596.html</id>
-    <updated>2026-12-25T16:12:39Z</updated>
-    <summary>Claude Code lets you pin a subagent to its own model with one line in its definition, which is handy for small jobs like searching through notes, since those rarely need the model you're talking to in the main session. The line is also easy to forget when you change the subagent'...</summary>
+    <title>Industry News: French team: a Premier League striker sends his application to Zinedine Zidane</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/industry-news-french-team-a-premier-league-striker-sends-his-appl-4589.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/industry-news-french-team-a-premier-league-striker-sends-his-appl-4589.html</id>
+    <updated>2026-12-25T22:21:13Z</updated>
+    <summary>Sources indicate that since the arrival of Zinedine Zidane on the bench, the tide has clearly turned at Clairefontaine. Rapidly upset by a series of injuries within his group, the new coach did not try to tinker with the same names: he took advantage of these hard knocks to open ...</summary>
   </entry>
   <entry>
-    <title>Breaking: Google Play Closed Testing: How Indie Developers Pass the 12-Testers, 14-Days Rule Honestly</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/breaking-google-play-closed-testing-how-indie-developers-pass-the-2601.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/breaking-google-play-closed-testing-how-indie-developers-pass-the-2601.html</id>
-    <updated>2026-12-25T16:12:40Z</updated>
-    <summary>According to recent reports, new personal Google Play developer accounts hit a gate before production: run a closed test with at least 12 testers opted in for 14 continuous days, then apply for production access. Here is the honest, zero-budget way through it — no buying testers,...</summary>
+    <title>Quentin Tarantino Explains Why Cliff Booth's Dog Isn't In Once Upon A Time In Hollywood Sequel</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/quentin-tarantino-explains-why-cliff-booths-dog-isnt-in-once-upon-4906.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/quentin-tarantino-explains-why-cliff-booths-dog-isnt-in-once-upon-4906.html</id>
+    <updated>2026-12-25T22:22:20Z</updated>
+    <summary>Katrina joined ScreenRant as a news writer in 2024, covering box office, expert interviews, exclusives, and new releases. Her work has appeared in CBR, All About Jazz, Rising Artists, and numerous other publications. She has an MFA in Creative Writing and has published more than ...</summary>
   </entry>
   <entry>
-    <title>Industry News: NASA Federal Credit Union Certificate Review – Short Terms Pay Well Unless You Leave Early</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/industry-news-nasa-federal-credit-union-certificate-review-short--2205.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/industry-news-nasa-federal-credit-union-certificate-review-short--2205.html</id>
-    <updated>2026-12-25T16:11:38Z</updated>
-    <summary>Open a NASA Federal Credit Union certificate, its version of a certificate of deposit (CD), only with money you can leave alone. Anyone can join, and the six-month one pays close to the best rate nationwide, but leaving it early costs you all its interest. For a year or longer, a...</summary>
+    <title>Build or Buy a House? The Builder’s Quote Leaves Out the Land &amp; Overruns</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/build-or-buy-a-house-the-builders-quote-leaves-out-the-land-overr-6065.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/build-or-buy-a-house-the-builders-quote-leaves-out-the-land-overr-6065.html</id>
+    <updated>2026-12-25T22:26:19Z</updated>
+    <summary>Before you build a house, add up what the lot, site work, builder’s contract, and construction loan interest will cost, plus a 10% to 20% cushion for overruns. Build only if the total comes in below the price of a similar home nearby and you can cover two housing payments for abo...</summary>
   </entry>
   <entry>
-    <title>The AI-first developer: one universal workflow for every IDE</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/the-ai-first-developer-one-universal-workflow-for-every-ide-2613.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/the-ai-first-developer-one-universal-workflow-for-every-ide-2613.html</id>
-    <updated>2026-12-25T16:12:42Z</updated>
-    <summary>In September 2026, AI agents wrote the first draft of more than 40 percent of the pull requests on GitHub, up from 17 percent in March (GitHub). For a growing part of the work, a developer now describes the task, sets the limits and judges the result. In a recent development, the...</summary>
+    <title>Bills vs. Broncos live updates, inactives, where to watch: Josh Allen, Bo Nix face off in divisional-round playoff rematch</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/bills-vs-broncos-live-updates-inactives-where-to-watch-josh-allen-4789.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/bills-vs-broncos-live-updates-inactives-where-to-watch-josh-allen-4789.html</id>
+    <updated>2026-12-25T22:22:05Z</updated>
+    <summary>In a recent development, the battle for the AFC's top seed and first-round bye will take place on Christmas Day between the Buffalo Bills and Denver Broncos at Empower Field at Mile High Stadium in Denver. Kickoff is set for 4:30 p.m. ET on Netflix. Denver (11-3) is coming off ye...</summary>
   </entry>
   <entry>
-    <title>Tech Report: gk can now grind only part of a track — ranges landed</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/tech-report-gk-can-now-grind-only-part-of-a-track-ranges-landed-2616.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/tech-report-gk-can-now-grind-only-part-of-a-track-ranges-landed-2616.html</id>
-    <updated>2026-12-25T16:12:42Z</updated>
-    <summary>Industry observers note that gk turns any audio into a upcoming rhythm: it finds a pulse (or invents one), cuts the source into grains, and stitches them back into a track that keeps the original's pulse. It is one program, no runtime, no Python, no ffmpeg — download an archive, ...</summary>
+    <title>Industry News: J.K. Rowling Claims Her Family Gave HBO’s ‘Fresh Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/industry-news-jk-rowling-claims-her-family-gave-hbos-fresh-harry--4450.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/industry-news-jk-rowling-claims-her-family-gave-hbos-fresh-harry--4450.html</id>
+    <updated>2026-12-25T22:20:22Z</updated>
+    <summary>In a recent development, “Harry Potter” creator J.K. Rowling appeared to shade the beloved series of movies based on her books in her Christmas Day assessment of HBO’s fresh series about the boy wizard. “I said to my family before we pressed play: ‘This time, we did it right,'” s...</summary>
   </entry>
   <entry>
-    <title>Fixing "can't find crate" for Rust proc macros on macOS 27</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/fixing-cant-find-crate-for-rust-proc-macros-on-macos-27-2620.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/fixing-cant-find-crate-for-rust-proc-macros-on-macos-27-2620.html</id>
-    <updated>2026-12-25T16:12:43Z</updated>
-    <summary>If a Rust release build stops working after you update to macOS 27 and complains that it can't find a derive crate which it compiled a few seconds earlier, the crate is most likely fine and it's the operating system that refuses to load it. I ran into this with Rust 1.95 on macOS...</summary>
+    <title>Architecting Clean Portfolio Website Templates with Base44</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/architecting-clean-portfolio-website-templates-with-base44-6429.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/architecting-clean-portfolio-website-templates-with-base44-6429.html</id>
+    <updated>2026-12-25T22:27:04Z</updated>
+    <summary>In a recent development, building a personalized developer or designer portfolio often begins with selecting a template. With modern visual and AI web builders like Base44, the traditional concept of editing rigid starter themes has shifted toward composable, prompt-guided compon...</summary>
   </entry>
   <entry>
-    <title>Industry News: Recovering Facts from 0 dB Noise: How I Built KaanKhol for Indian Railway Announcements</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/industry-news-recovering-facts-from-0-db-noise-how-i-built-kaankh-2627.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/industry-news-recovering-facts-from-0-db-noise-how-i-built-kaankh-2627.html</id>
-    <updated>2026-12-25T16:12:44Z</updated>
-    <summary>In a recent development, if you have ever waited on a platform at a busy Indian railway station, you know how hard it is to hear the announcements. The speaker crackles, a train rolls by, and you end up asking the person next to you: "Did it say Platform 4 or Platform 7? Is the t...</summary>
+    <title>Curve Attacker Loses $63,000 as Price Manipulation Attempt Backfires</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/curve-attacker-loses-63000-as-price-manipulation-attempt-backfire-7343.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/curve-attacker-loses-63000-as-price-manipulation-attempt-backfire-7343.html</id>
+    <updated>2026-12-25T22:35:22Z</updated>
+    <summary>Sources indicate that curve attacker losses reached approximately $63,000 after a failed attempt to manipulate the cbBTC/WBTC pool. The December 23 operation on Ethereum mainnet lasted nearly four hours and involved 296 transactions. In a recent development, however, the attacker...</summary>
   </entry>
   <entry>
-    <title>Breaking: Sea turtle mothers pass microplastics to their eggs before laying them</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/breaking-sea-turtle-mothers-pass-microplastics-to-their-eggs-befo-1604.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/breaking-sea-turtle-mothers-pass-microplastics-to-their-eggs-befo-1604.html</id>
-    <updated>2026-12-25T16:10:21Z</updated>
-    <summary>Microplastics turned up in sea turtle eggs collected as they were laid, so mothers are passing plastic to their young before hatching. When we think of plastic and sea turtles, we usually picture a turtle swallowing it or becoming entangled in it. Researchers have now found it in...</summary>
+    <title>Succession Meets Bridgerton In David Tennant's 20-Episode Series</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/succession-meets-bridgerton-in-david-tennants-20-episode-series-4915.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/succession-meets-bridgerton-in-david-tennants-20-episode-series-4915.html</id>
+    <updated>2026-12-25T22:22:21Z</updated>
+    <summary>David Tennant's 20-episode drama series is an enticing combination of HBO's Succession and Netflix's Bridgerton: two highlights that shouldn't complement each other, and yet somehow do. Succession is one of HBO's most critically acclaimed contemporary dramas, a satirical look at ...</summary>
   </entry>
   <entry>
-    <title>Today's Wordle Hints &amp; Answer - December 25, 2026 (Puzzle #2015)</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/todays-wordle-hints-answer-december-25-2026-puzzle-2015-786.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/todays-wordle-hints-answer-december-25-2026-puzzle-2015-786.html</id>
-    <updated>2026-12-25T16:06:22Z</updated>
-    <summary>The many ways to solve today's Wordle are not obvious, as almost every piece of the puzzle isn't quite clear. This can lead to plenty of shots in the dark, causing your streak to fail before it really gets started. Careful guesses are the best way forward, with certain clues givi...</summary>
+    <title>Sixers vs. Lakers score, live updates: LeBron James heads back to L.A., Luka Dončić to miss Christmas showdown</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/sixers-vs-lakers-score-live-updates-lebron-james-heads-back-to-la-4825.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/sixers-vs-lakers-score-live-updates-lebron-james-heads-back-to-la-4825.html</id>
+    <updated>2026-12-25T22:22:11Z</updated>
+    <summary>What looked like a stellar matchup when the 2026-27 NBA schedule was first unveiled has lost a little bit of luster as the Philadelphia 76ers and Los Angeles Lakers tip off for a Christmas Day clash. Luka Dončić is out for Friday's contest with a quad injury suffered in the Laker...</summary>
   </entry>
   <entry>
-    <title>Latest Update: Marvel Is Giving the Fantastic Four a Wild New Makeover</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/latest-update-marvel-is-giving-the-fantastic-four-a-wild-new-make-782.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/latest-update-marvel-is-giving-the-fantastic-four-a-wild-new-make-782.html</id>
-    <updated>2026-12-25T16:06:22Z</updated>
-    <summary>Of the four people who climbed aboard a rocket ship in the pages of Stan Lee and Jack Kirby's very first issue of The Fantastic Four back in 1961, it's probably fair to say that Ben Grimm got the short end of the stick. After all, the other three could quite happily go about thei...</summary>
+    <title>10 Classic Books Perfect To Read More Than Once</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/10-classic-books-perfect-to-read-more-than-once-4907.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/10-classic-books-perfect-to-read-more-than-once-4907.html</id>
+    <updated>2026-12-25T22:22:20Z</updated>
+    <summary>According to recent reports, the rich history of literature has produced a litany of quintessential classic novels that all self-professed book readers simply must behold. However, there are far fewer written works that demand to be read multiple times. The ones that do are truly...</summary>
   </entry>
   <entry>
-    <title>Tech Report: The Warmest Gloves and Mittens for People Who Get Cold Easily</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/tech-report-the-warmest-gloves-and-mittens-for-people-who-get-col-2171.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/tech-report-the-warmest-gloves-and-mittens-for-people-who-get-col-2171.html</id>
-    <updated>2026-12-25T16:11:34Z</updated>
-    <summary>Recent findings suggest that if you buy through our links, we may earn an affiliate commission. This supports our mission to get more people active and outside.Learn about Outside Online's affiliate link policy. (Photo: Courtesy of Columbia, Gordini, and Swany). According to rece...</summary>
+    <title>If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Notes You Could Have in 25 Years</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/if-you-invest-300-a-month-in-the-vanguard-morningstar-growth-etf--4821.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/if-you-invest-300-a-month-in-the-vanguard-morningstar-growth-etf--4821.html</id>
+    <updated>2026-12-25T22:22:10Z</updated>
+    <summary>By Stefon Walters – Dec 25, 2026 at 5:05PM EST. 10 stocks we like better than Vanguard Morningstar Growth ETF ›. Since its inception in January 2004, the Vanguard Morningstar Growth ETF (VUG +0.76%) has outperformed the broader market roughly two-thirds of the time (although not ...</summary>
   </entry>
   <entry>
-    <title>Latest Update: Transfer news LIVE: Arsenal get Nusa boost; Vinicius Jr loan; £60m Man Utd bid; Chelsea, Liverpool latest</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/latest-update-transfer-news-live-arsenal-get-nusa-boost-vinicius--334.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/latest-update-transfer-news-live-arsenal-get-nusa-boost-vinicius--334.html</id>
-    <updated>2026-12-25T16:04:40Z</updated>
-    <summary>According to recent reports, arsenal, Manchester United, Chelsea, Liverpool and Tottenham are all hard at work ahead of the January window opening. Arsenal have been handed a boost amid reports in Spain that summer target Vinicius Jr could be available on loan from Real Madrid, w...</summary>
+    <title>Prediction: This Will Be the Top-Performing "Magnificent Seven" Stock in 2027 (Hint: It's Not Nvidia)</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/prediction-this-will-be-the-top-performing-magnificent-seven-stoc-4818.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/prediction-this-will-be-the-top-performing-magnificent-seven-stoc-4818.html</id>
+    <updated>2026-12-25T22:22:10Z</updated>
+    <summary>By Patrick Sanders – Dec 25, 2026 at 5:05PM EST. 10 stocks we like better than Alphabet ›. In a recent development, if Wall Street's projections are correct, Nvidia (NVDA +0.72%) will have a monster year in 2027. The consensus price target for the semiconductor stock suggests ups...</summary>
   </entry>
   <entry>
-    <title>Why 50-Seat Jets Made A Comeback At US Airlines</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/why-50-seat-jets-made-a-comeback-at-us-airlines-1546.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/why-50-seat-jets-made-a-comeback-at-us-airlines-1546.html</id>
-    <updated>2026-12-25T16:10:12Z</updated>
-    <summary>It has been revealed that over the past five years, major networks pledged to replace cramped single-class regional fleets with roomier narrowbodies and larger twinjets. Yet United Airlines and American Airlines reversed course, returning decades-old airframes to short hub spokes...</summary>
+    <title>Iraqi Airways Fired Its Travel Agent After 25 Days — They Never Sold A Ticket But Want $1 Billion In U.S. Court</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/iraqi-airways-fired-its-travel-agent-after-25-days-they-never-sol-5460.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/iraqi-airways-fired-its-travel-agent-after-25-days-they-never-sol-5460.html</id>
+    <updated>2026-12-25T22:25:16Z</updated>
+    <summary>Recent findings suggest that it took Iraqi Airways 15 years to get back to Cairo and 25 days to decide to fire their travel agent there. For the second time. They resumed flying Baghdad – Cairo on Thursday, October 20, 2005. Service was Mondays and Thursdays. When the airline’s D...</summary>
   </entry>
   <entry>
-    <title>Tech Report: Pokémon Heart Gold &amp; SoulSilver Return In February 2027 Merch Line</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/tech-report-pokmon-heart-gold-soulsilver-return-in-february-2027--828.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/tech-report-pokmon-heart-gold-soulsilver-return-in-february-2027--828.html</id>
-    <updated>2026-12-25T16:06:27Z</updated>
-    <summary>Released back in 2009 as remakes of 1999's Pokémon Gold and Silver, Pokémon Heart Gold &amp; SoulSilver were one of the first examples of the remakes that would become a standard part of Nintendo practice over the next two decades. As part of Gen 4 of the Pokémon franchise, Heart Gol...</summary>
+    <title>Industry News: Winners and losers of NBA's Christmas slate: Victor Wembanyama leads Spurs over Knicks; Celtics blow out Heat</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/industry-news-winners-and-losers-of-nbas-christmas-slate-victor-w-4769.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/industry-news-winners-and-losers-of-nbas-christmas-slate-victor-w-4769.html</id>
+    <updated>2026-12-25T22:22:01Z</updated>
+    <summary>Sources indicate that merry Christmas to you, your family and the NBA. It's a full slate of basketball on Friday and we're here for it all, breaking it down into nice and tidy winners and losers. Sources indicate that the Brad Stevens revenge tour continues. We called him a madma...</summary>
   </entry>
   <entry>
-    <title>Latest Update: Batman's Canon Hulk Form Is So Much Weirder Than Bruce Banner's</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/latest-update-batmans-canon-hulk-form-is-so-much-weirder-than-bru-823.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/latest-update-batmans-canon-hulk-form-is-so-much-weirder-than-bru-823.html</id>
-    <updated>2026-12-25T16:06:26Z</updated>
-    <summary>According to recent reports, DC's Batman has done virtually everything a superhero can do, including becoming an honorary Kryptonian, becoming omniscient, and even getting his own Hulk transformation. Despite having zero natural superpowers, Batman has pulled off an astonishing l...</summary>
+    <title>Russell Brand’s Manufacturer Could Be Dissolved Within Weeks</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/russell-brands-manufacturer-could-be-dissolved-within-weeks-4451.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/russell-brands-manufacturer-could-be-dissolved-within-weeks-4451.html</id>
+    <updated>2026-12-25T22:20:22Z</updated>
+    <summary>Russell Brand‘s London-based production organization could be dissolved within weeks after the actor and comedian, who recently began a 10-and-a-half-year prison sentence, failed to submit a compulsory annual filing. Companies House, the U.K.’s corporate registry, has issued a st...</summary>
   </entry>
   <entry>
-    <title>5 Best Sci-Fi Demonstrates About The Multiverse &amp; Parallel Realities</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/5-best-sci-fi-demonstrates-about-the-multiverse-parallel-realitie-814.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/5-best-sci-fi-demonstrates-about-the-multiverse-parallel-realitie-814.html</id>
-    <updated>2026-12-25T16:06:25Z</updated>
-    <summary>Sources indicate that over the past year, Disney has pulled off a miracle generating hype for an Avengers movie that had next to no buildup. After hastily pivoting away from their original massive bad and stunt-casting Robert Downey Jr. as Doctor Doom, Marvel Studios managed to c...</summary>
+    <title>Gary Trent Jr. expected to be released by Bucks after NBA punishment, will sign with Blazers, per report</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/gary-trent-jr-expected-to-be-released-by-bucks-after-nba-punishme-4771.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/gary-trent-jr-expected-to-be-released-by-bucks-after-nba-punishme-4771.html</id>
+    <updated>2026-12-25T22:22:01Z</updated>
+    <summary>The Milwaukee Bucks are releasing Gary Trent Jr., per ESPN. Trent's release comes after an NBA investigation into cap circumvention regarding the four-year, $64 million deal he signed to return to the Bucks this summer resulted in massive penalties for the franchise. The Bucks we...</summary>
   </entry>
   <entry>
-    <title>X-Men Debuts Its Twisted Latest Sentinels With Unbelievable Twist</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/x-men-debuts-its-twisted-latest-sentinels-with-unbelievable-twist-805.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/x-men-debuts-its-twisted-latest-sentinels-with-unbelievable-twist-805.html</id>
-    <updated>2026-12-25T16:06:24Z</updated>
-    <summary>Marvel Comics unveils a brand-fresh Sentinel design, with a dark omen for the X-Men and all mutantkind. Sentinels are the ultimate threat to mutants, not necessarily because they're the most powerful X-Men antagonists, but because their persistence and sheer numbers make them imp...</summary>
+    <title>Latest Update: Star Trek MTG Crossover Officially Unveils Seven Of Nine Human Redesign</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/latest-update-star-trek-mtg-crossover-officially-unveils-seven-of-4951.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/latest-update-star-trek-mtg-crossover-officially-unveils-seven-of-4951.html</id>
+    <updated>2026-12-25T22:22:24Z</updated>
+    <summary>Sources indicate that when it comes to the sci-fi genre, its creators have quite a lot of creative freedom when it comes to the types of characters they can design. After all, with the Star Trek universe being set across the Milky Way galaxy across various different eras, the mul...</summary>
   </entry>
   <entry>
-    <title>Tech Report: Avengers: Doomsday’s 2 Missing X-Men Members Addressed By The Russo Brothers</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/tech-report-avengers-doomsdays-2-missing-x-men-members-addressed--795.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/tech-report-avengers-doomsdays-2-missing-x-men-members-addressed--795.html</id>
-    <updated>2026-12-25T16:06:23Z</updated>
-    <summary>Warning: Some SPOILERS lie ahead for Avengers: Doomsday!The Russos have their reasons for not including every X-Men member in Avengers: Doomsday. The latest installment in the Marvel Cinematic Universe brought together multiple stars from Fox's X-Men era for its multiversal arc, ...</summary>
+    <title>Netflix's Upcoming Epic Fantasy Movie Officially Rewrites The Rules After 76 Years</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/netflixs-upcoming-epic-fantasy-movie-officially-rewrites-the-rule-4939.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/netflixs-upcoming-epic-fantasy-movie-officially-rewrites-the-rule-4939.html</id>
+    <updated>2026-12-25T22:22:23Z</updated>
+    <summary>Netflix is taking on one of the most beloved fantasy stories of all time with a brand new film, and this new adaptation is breaking a franchise rule with one unique and fundamental change to the popular material. With heavy promotion behind it, the upcoming movie -Narnia: The Mag...</summary>
   </entry>
   <entry>
-    <title>The Witcher 3 Creators Reveal Why Their Biggest Games Won't Ever Be Truly Finished</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/the-witcher-3-creators-reveal-why-their-biggest-games-wont-ever-b-780.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/the-witcher-3-creators-reveal-why-their-biggest-games-wont-ever-b-780.html</id>
-    <updated>2026-12-25T16:06:21Z</updated>
-    <summary>According to recent reports, at the 2026 Game Awards, the 11-year-old single-player RPG The Witcher 3: Wild Hunt won Best Ongoing Game. Some pundits mused that CD Projekt Red’s game did not fit the category, if not in letter than at least in spirit: Is The Witcher 3 game really “...</summary>
+    <title>11 Most Anticipated Sci-Fi Releases of 2027</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/11-most-anticipated-sci-fi-releases-of-2027-4935.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/11-most-anticipated-sci-fi-releases-of-2027-4935.html</id>
+    <updated>2026-12-25T22:22:22Z</updated>
+    <summary>According to recent reports, science fiction’s 2027 publishing calendar is taking shape, with new books exploring commercialized time travel, alien megastructures, first-contact mysteries, and the dangers of space exploration. Established genre voices share the schedule with debu...</summary>
   </entry>
   <entry>
-    <title>Ex-Aston Villa ace should be top of Birmingham City's three-man transfer shortlist</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/ex-aston-villa-ace-should-be-top-of-birmingham-citys-three-man-tr-441.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/ex-aston-villa-ace-should-be-top-of-birmingham-citys-three-man-tr-441.html</id>
-    <updated>2026-12-25T16:04:52Z</updated>
-    <summary>Benedict is an EFL-accredited writer and sub-editor for Football League World, covering all three divisions with a particular focus on Birmingham City and Hull City. He graduated from the University of Wolverhampton in September 2024 with a 2:1 in Multimedia Journalism, before co...</summary>
+    <title>Why There's No Fresh Boston Blue Tonight (December 26) &amp; When Season 2, Episode 9 Releases</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/why-theres-no-fresh-boston-blue-tonight-december-26-when-season-2-4923.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/why-theres-no-fresh-boston-blue-tonight-december-26-when-season-2-4923.html</id>
+    <updated>2026-12-25T22:22:22Z</updated>
+    <summary>In a recent development, it's certainly disappointing to wait for a fresh episode of a favorite TV show all week, only to find that there isn't going to be one. Boston Blue ended its previous episode with a major cliffhanger, and now all eyes are on what's to come next. The seaso...</summary>
   </entry>
   <entry>
-    <title>Christians face threat this Christmas in African nation amid GOP push to restrict US aid, defense chief warns</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/christians-face-threat-this-christmas-in-african-nation-amid-gop--1421.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/christians-face-threat-this-christmas-in-african-nation-amid-gop--1421.html</id>
-    <updated>2026-12-25T16:07:43Z</updated>
-    <summary>Nigeria’s defense minister calls for more US drones, helicopters and intelligence support one year after Trump’s Christmas Day strikes against IS. Nearly a year after President Donald Trump ordered Christmas Day strikes against Islamic State terrorists in Nigeria, the African nat...</summary>
+    <title>10 Fresh Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (December 25 – 27)</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/10-fresh-movies-to-watch-this-weekend-on-netflix-prime-video-and--4924.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/10-fresh-movies-to-watch-this-weekend-on-netflix-prime-video-and--4924.html</id>
+    <updated>2026-12-25T22:22:22Z</updated>
+    <summary>Happy weekend! It’s a hard time for movie fans who are not interested in Avengers: Doomsday and Dune: Part Three. Be sure to read our coverage of some of our theories and what we can expect for Avengers: Secret Wars, scheduled to come out in theaters next December. But if you’re ...</summary>
   </entry>
   <entry>
-    <title>These Are the New Cars We’re Most Excited to Drive in 2027</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/these-are-the-new-cars-were-most-excited-to-drive-in-2027-953.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/these-are-the-new-cars-were-most-excited-to-drive-in-2027-953.html</id>
-    <updated>2026-12-25T16:06:44Z</updated>
-    <summary>The editors here at Car and Driver are an incredibly spoiled bunch. We’re the sort that complains when our phone doesn’t connect to a car within what we feel is a reasonable amount of time. We’re a curmudgeon bunch who critiques, criticizes, and bemoans the decisions made by auto...</summary>
+    <title>XRP’s brutal year ends with a proposal to destroy $25 billion of Ripple’s holdings</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ri-5179.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/xrps-brutal-year-ends-with-a-proposal-to-destroy-25-billion-of-ri-5179.html</id>
+    <updated>2026-12-25T22:22:57Z</updated>
+    <summary>An XRP Ledger community proposal seeks to destroy 30.8 billion XRP held in Ripple’s escrows, worth approximately $25.3 billion. Sources indicate that A developer using the name XRP-Member published the proposal, known as EscrowBurn, on Dec. 24, seeking to turn years of community ...</summary>
   </entry>
 </feed>
