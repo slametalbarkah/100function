@@ -1,0 +1,8 @@
+http://rss.cnn.com/rss/edition.rss
+https://www.aljazeera.com/xml/rss/all.rss
+https://www.theguardian.com/world/rss
+https://rss.nytimes.com/services/xml/rss/nyt/World.xml
+https://www.france24.com/en/rss
+https://rss.dw.com/rdf/rss-en-all
+https://feeds.feedburner.com/reuters/worldNews
+https://techcrunch.com/feed/
