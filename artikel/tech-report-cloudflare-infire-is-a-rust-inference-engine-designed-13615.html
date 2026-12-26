@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization</title>
+    <meta name="description" content="InfoQ Homepage News Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization. Dec 26, 2026 2 min read. Cloudflare open-sour">
+    <meta name="keywords" content="tech, cloudflare, infire, rust, inference, engine">
+    <link rel="canonical" href="https://slametalbarkah.github.io/100function/artikel/tech-report-cloudflare-infire-is-a-rust-inference-engine-designed-13615.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Tech Report: Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization">
+    <meta property="og:description" content="InfoQ Homepage News Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization. Dec 26, 2026 2 min read. Cloudflare open-sour">
+    <meta property="og:image" content="https://res.infoq.com/news/2026/12/cloudflare-infire-rust-inference/en/headerimage/claude-code-creator-workflow-1798278977502.jpeg">
+    <meta property="og:url" content="https://slametalbarkah.github.io/100function/artikel/tech-report-cloudflare-infire-is-a-rust-inference-engine-designed-13615.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-26T19:17:11+07:00">
+    <meta name="pubdate" content="2026-12-26T17:00:00+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization", "image": ["https://res.infoq.com/news/2026/12/cloudflare-infire-rust-inference/en/headerimage/claude-code-creator-workflow-1798278977502.jpeg"], "datePublished": "2026-12-26T17:00:00+07:00", "dateModified": "2026-12-26T19:17:11+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/100function/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/100function/artikel/tech-report-cloudflare-infire-is-a-rust-inference-engine-designed-13615.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/100function/"}, {"@type": "ListItem", "position": 2, "name": "Hardware & Chips", "item": "https://slametalbarkah.github.io/100function/category-hardware-chips.html"}, {"@type": "ListItem", "position": 3, "name": "Tech Report: Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization", "item": "https://slametalbarkah.github.io/100function/artikel/tech-report-cloudflare-infire-is-a-rust-inference-engine-designed-13615.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Tech Report: Cloudflare Infire is a Rust Inference Engine Designed for More Effi?", "acceptedAnswer": {"@type": "Answer", "text": "InfoQ Homepage\nNews\nCloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization."}}, {"@type": "Question", "name": "What are the key details about Tech Report: Cloudflare Infire is a Rust Inference Engine Designed for More Effi?", "acceptedAnswer": {"@type": "Answer", "text": "Dec 26, 2026\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t2\n\t\t\t\t\t\t\t\t\tmin read."}}]}</script>
+    <meta property="article:section" content="Hardware &amp; Chips">
+    <meta property="article:published_time" content="2026-12-26T17:00:00+07:00">
+    <meta property="article:modified_time" content="2026-12-26T19:17:11+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tech Report: Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization">
+    <meta name="twitter:description" content="InfoQ Homepage News Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization. Dec 26, 2026 2 min read. Cloudflare open-sour">
+    <meta name="twitter:image" content="https://res.infoq.com/news/2026/12/cloudflare-infire-rust-inference/en/headerimage/claude-code-creator-workflow-1798278977502.jpeg">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-hardware-chips.html" class="cat-badge">Hardware & Chips</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization</h1>
+        <div class="meta-line">🌐 Source: <strong>Infoq</strong> &bull; 📅 <time datetime="2026-12-26T17:00:00+07:00">26 Dec 2026, 17:00 (2 hours ago)</time> &bull; ⏱️ 3 min read (586 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Tech Report: Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization%20https://slametalbarkah.github.io/100function/artikel/tech-report-cloudflare-infire-is-a-rust-inference-engine-designed-13615.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Tech Report: Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization&url=https://slametalbarkah.github.io/100function/artikel/tech-report-cloudflare-infire-is-a-rust-inference-engine-designed-13615.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>InfoQ Homepage
+News
+Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization.</li><li style='margin-bottom:6px;'>Dec 26, 2026
+								
+								
+								
+									
+									2
+									min read.</li><li style='margin-bottom:6px;'>Cloudflare open-sourced Infire, a Rust-based LLM inference engine built for Workers AI with the aim to improve GPU utilization, reduce inference costs, and increase throughput without compromising latency.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-13615"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-13615"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-13615"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Tech Report: Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization" loading="lazy" src="https://res.infoq.com/news/2026/12/cloudflare-infire-rust-inference/en/headerimage/claude-code-creator-workflow-1798278977502.jpeg" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-13615">InfoQ Homepage
+News
+Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization.</p>
+<p>Dec 26, 2026
+								
+								
+								
+									
+									2
+									min read.</p>
+<p>Cloudflare open-sourced Infire, a Rust-based LLM inference engine built for Workers AI with the aim to improve GPU utilization, reduce inference costs, and increase throughput without compromising latency. Although Infire does not support the latest LLM architectures, Cloudflare is open-sourcing it as a reference implementation.</p>
+<p>In a recent development, cloudflare Infire debuted with support for Llama 3.1-8B, later adding support for Llama 4, Kimi K2.5, and finally Kimi K2.7 Code. Benchmarks developed internally for Cloudflare Workers AI showed that, when running Kimi K2.7 Code on machines equipped with eight NVIDIA H200 GPUs, "Infire achieved up to ~44% faster prefill and ~14% faster decode than SGLang 0.5.18" while also reducing time to first token.</p>
+<p>While each new model architecture required significant effort to be supported, Cloudflare explains:.</p>
+<p>It has been revealed that the harder work was making the models fast. We guided AI agents as they tuned GPU kernels, alternating between code changes and benchmark runs. For prefill, we improved pipeline parallelism by interleaving requests so different GPU stages could work concurrently.</p>
+<p>One of the key lessons Cloudflare engineers learned while building Infire was that running prefill and decode on the same GPU can lead to resource contention. This motivated the design decision to separate the two phases using three components: a router that receives requests and coordinates execution; a prefill server that processes prompts and generates the KV cache; and a decode server that receives the KV cache and generates output tokens.</p>
+<p>The prefill and decode server run on dedicated machines with different hardware configurations to account for their distinct resource requirements. The KV cache is transferred directly between GPU memory using RDMA through Mooncake’s Transfer Engine, avoiding intermediate CPU memory transfers.</p>
+<p id="sec-mid-13615">Sources indicate that as mentioned Infire at the moment lacks support for newer models and more advanced serving features, and Cloudflare does not intend to use it for fresh model deployments. Nevertheless, by releasing it as an open-source reference implementation, Cloudflare hopes that it can be useful for "others interested in type-safe, memory-safe, high-performance inference".</p>
+<p>Interestingly, using coding agents to develop Infire did not significantly change the engineering trade-offs that ultimately led Cloudflare to the decision of not supporting the project anymore:.</p>
+<p>According to recent reports, supporting Kimi K3.1 Pro in Infire may be routine for our AI agents, but we as humans still need to prompt, review, test, deploy, or monitor these changes. That human work adds up, leaving less time for thinking about bigger questions.</p>
+<p>Commenting on the release, LinkedIn user Laxmi Yadav observed that.</p>
+<p>There is a useful lesson here for teams deploying LLMs. Model selection is only one part of inference performance. Batching, KV-cache management, memory bandwidth, scheduling and the serving architecture can materially change latency and throughput.</p>
+<p>Industry observers note that finally, LinkedIn user Ebunoluwa Olowo highlighted Cloudflare's "honesty" in acknowledging that its own inference engine had fallen behind more widely used engines, including SGLang and vLLM. However, he appreciated Cloudflare's decision to open-source Infire as a reference implementation, preserving the engineering lessons learned around batching, memory management, and CUDA kernel optimization.</p>
+<p>It has been revealed that explore AI Engineering, Software Architecture, and High-Performing Teams in five-week live online cohorts. Work through real challenges with experienced practitioners. View upcoming cohorts.</p>
+<p id="sec-end-13615">A round-up of last week’s content on InfoQ sent out every Tuesday. Join a community of over 250,000 senior developers. View an example.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="fixing-cant-find-crate-for-rust-proc-macros-on-macos-27-2620.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Fixing &quot;can&#x27;t find crate&quot; for Rust proc macros on macOS 27</a></li><li><a href="2-in-1-day-delta-air-lines-airbus-a321neo-suffers-engine-problem--5474.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">2 In 1 Day: Delta Air Lines Airbus A321neo Suffers Engine Problem Prompting Return To Minneapolis</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="breaking-uk-housing-market-to-limp-into-2027-as-nationwide-predic-14001.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #14001. Breaking: UK housing market to ‘limp into 2027’ as Nati</a></div>
+        <div><a href="our-most-read-stories-of-2026-13407.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #13407. Our Most-Read Stories of 2026 &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="white-house-postpones-tech-boss-meeting-after-ai-crash-15168.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #15168. White House postpones tech boss meeting after AI crash
+        </a>
+        
+        <a href="wall-street-slides-as-nvidia-casts-shadow-over-tech-stocks-15162.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #15162. Wall Street slides as Nvidia casts shadow over tech stocks
+        </a>
+        
+        <a href="tech-report-for-richer-or-poorer-15160.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #15160. Tech Report: For richer or poorer?
+        </a>
+        
+        <a href="tech-report-ryan-getzlaf-returns-to-world-juniors-over-20-years-l-15154.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #15154. Tech Report: Ryan Getzlaf returns to world juniors over 20 years later as a coach
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="peak-inflation-doesnt-mean-weve-seen-the-low-of-this-correction-13932.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #13932. Peak Inflation Doesn&#x27;t Mean We&#x27;ve Seen The Low Of This Correction</a></li><li style="margin-bottom:5px;"><a href="nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-l-13706.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #13706. Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ — Open-IOV dev alleges conflict of interest, is told to ‘stop harassing this project’</a></li><li style="margin-bottom:5px;"><a href="discussion-a-delete-is-loud-a-silent-edit-is-not-what-diff-do-you-13589.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #13589. Discussion: a delete is loud, a silent edit is not — what diff do you require before an agent&#x27;s data change ships?</a></li><li style="margin-bottom:5px;"><a href="latest-update-bringing-airpods-features-to-android-what-i-added-t-13593.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #13593. Latest Update: Bringing AirPods features to Android: what I added to LibrePods in Podstem</a></li><li style="margin-bottom:5px;"><a href="why-we-open-sourced-our-uae-domain-security-benchmark-and-trn-iba-13598.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #13598. Why We Open Sourced Our UAE Domain Security Benchmark and TRN IBAN Validator</a></li><li style="margin-bottom:5px;"><a href="one-star-in-a-workflow-file-lets-any-stranger-start-your-ai-agent-13602.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #13602. One star in a workflow file lets any stranger start your AI agent</a></li><li style="margin-bottom:5px;"><a href="cve-2026-159580-argo-cds-pull-request-allowlist-gap-13609.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #13609. CVE-2026-159580: Argo CD&#x27;s pull request allowlist gap</a></li><li style="margin-bottom:5px;"><a href="latest-update-would-you-pay-9x-sales-for-a-defense-stock-because--12018.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12018. Latest Update: Would You Pay 9X Sales for a Defense Stock? Because This Private Equity Firm Just Did.</a></li><li style="margin-bottom:5px;"><a href="how-long-do-you-have-to-return-that-outdoor-gift-a-quick-guide-to-13186.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #13186. How Long Do You Have to Return That Outdoor Gift? A Quick Guide to Retailers’ Policies.</a></li><li style="margin-bottom:5px;"><a href="industry-news-7-muscle-cars-with-6-cylinder-engines-12530.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12530. Industry News: 7 Muscle Cars With 6-Cylinder Engines</a></li><li style="margin-bottom:5px;"><a href="united-airlines-co-pilot-incapacitated-captain-calls-flight-atten-12635.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12635. United Airlines Co-Pilot Incapacitated, Captain Calls Flight Attendant To Cockpit — ‘I’m Just Too Busy Up Here By Myself’</a></li><li style="margin-bottom:5px;"><a href="industry-news-2027-movies-that-could-break-box-office-records-inc-12111.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #12111. Industry News: 2027 Movies That Could Break Box Office Records, Including Avengers: Secret Wars</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

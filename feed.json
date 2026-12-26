@@ -5,360 +5,360 @@
   "feed_url": "https://slametalbarkah.github.io/100function/feed.json",
   "items": [
     {
-      "id": "9966",
-      "url": "https://slametalbarkah.github.io/100function/artikel/breaking-millions-of-cases-are-waiting-in-court-ai-cannot-judge-b-9966.html",
-      "title": "Breaking: Millions of Cases Are Waiting in Court. AI Cannot Judge, But It Can Sort",
-      "content_text": "It has been revealed that justice delayed is not an abstract phrase in Bangladesh. It is a family visiting court for the fortieth time, a land dispute older than the children fighting it, a file that has outlived the lawyer who opened it. In a recent development, AI should never decide guilt, innocence, or ownership. But sorting, searching, summarizing, and scheduling? That is exactly the unglamorous work drowning the system, and machines are very good at it. Picture a single case file. Years of",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgf27zintdt1q33hix1uj.webp",
-      "date_published": "2026-12-26T11:00:00+07:00",
+      "id": "13932",
+      "url": "https://slametalbarkah.github.io/100function/artikel/peak-inflation-doesnt-mean-weve-seen-the-low-of-this-correction-13932.html",
+      "title": "Peak Inflation Doesn't Mean We've Seen The Low Of This Correction",
+      "content_text": "If you're reading an article about inflation days before Christmas, I think it's about time to take your partner/friends/family's (maybe even strangers') advice and get a life. Now, imagine explaining to your partner that you're the. Industry observers note that analystâs Disclosure: I/we have no stock, option or similar derivative position in any of the companies mentioned, and no looks to initiate any such positions within the next 72 hours. I wrote this article myself, and it expresses my o",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1288120259/image_1288120259.jpg?io=getty-c-og",
+      "date_published": "2026-12-26T19:30:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "13706",
+      "url": "https://slametalbarkah.github.io/100function/artikel/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-l-13706.html",
+      "title": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ — Open-IOV dev alleges conflict of interest, is told to ‘stop harassing this project’",
+      "content_text": "Recent findings suggest that alexandre Courbot, an Nvidia engineer who co-maintains Nova, the Linux kernel’s new open-source Nvidia graphics driver, declined a proposal on the mailing list to add Open-IOV to the kernel. Arthur Rasmusson’s driver lets multiple virtual machines (VMs) share one GeForce GPU, a licensed feature typically relegated to enterprise cards, for free. Courbot called Rasmusson’s email “nonsensical LLM word salad,” and the latter replied by saying there’s a conflict of intere",
+      "image": "https://cdn.mos.cms.futurecdn.net/tGCdojtNuwPvq8mpFLx6rG-2560-80.jpg",
+      "date_published": "2026-12-26T19:15:00+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "9962",
-      "url": "https://slametalbarkah.github.io/100function/artikel/laravel-stripe-webhook-returns-419-or-400-fix-it-9962.html",
-      "title": "Laravel Stripe Webhook Returns 419 or 400: Fix It",
-      "content_text": "Sources indicate that I'm building Relia, a monitoring agent for small teams without an SRE. This guide was first published on the Relia blog. A Stripe webhook that returns 419 in Laravel is being blocked by CSRF protection, because Stripe cannot send a CSRF token. Put the webhook route in routes/api.php or exclude its path from CSRF checks, then protect it with Stripe's signature check instead. If you get 400, 301 or 503 instead, the signature, a redirect or maintenance mode is the cause. It ha",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6fosnv8urp1c6qwcpfpq.png",
-      "date_published": "2026-12-26T11:00:00+07:00",
+      "id": "13589",
+      "url": "https://slametalbarkah.github.io/100function/artikel/discussion-a-delete-is-loud-a-silent-edit-is-not-what-diff-do-you-13589.html",
+      "title": "Discussion: a delete is loud, a silent edit is not — what diff do you require before an agent's data change ships?",
+      "content_text": "In a recent development, A delete sets off alarms. A silent edit does not. That is why the Hacker News thread \"Opus had silently removed full protein sequences from our mutation SFT data\" passed 1,300 points and 400 comments this week: the claim is not that an agent destroyed something, it is that data came back changed with no signal. Whether that specific claim holds or not, every data team running agents has the same hole: we guard destructive tools, then let the agent hand back a dataset nob",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Feaqxwm5efndj422grq4i.png",
+      "date_published": "2026-12-26T19:11:35+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "9957",
-      "url": "https://slametalbarkah.github.io/100function/artikel/geoserver-five-cve-rce-chain-hits-cisas-nov-30-deadline-patch-now-9957.html",
-      "title": "GeoServer Five-CVE RCE Chain Hits CISA's Nov 30 Deadline: Patch Now",
-      "content_text": "Image: Emilio Gómez Fernández via Wikimedia Commons, CC0. In a recent development, public-facing geospatial servers rarely stay quiet when a latest exploit chain drops. A little over three months after attackers went after GeoServer zero-day CVE-2026-76904 (CVSS 9.8), OSGeo GeoServer administrators face an urgent November 30, 2026 federal remediation deadline for a newly exploited multi-vulnerability chain. It has been revealed that on November 25, 2026, security firm watchTowr detected threat a",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fi4zsfrr4p3twtpiicb3d.png",
-      "date_published": "2026-12-26T11:00:00+07:00",
+      "id": "13593",
+      "url": "https://slametalbarkah.github.io/100function/artikel/latest-update-bringing-airpods-features-to-android-what-i-added-t-13593.html",
+      "title": "Latest Update: Bringing AirPods features to Android: what I added to LibrePods in Podstem",
+      "content_text": "AirPods have a lot of features that normally only show up on an iPhone: noise control, ear detection, the battery card when the case opens, head gestures for calls, heart rate on AirPods Pro 3. On Android you mostly just get audio. Sources indicate that librePods, by Kavish Devar and contributors, is the open source project that worked out how AirPods talk to other devices. I forked it to make Podstem, and the first beta is out now. Podstem brings AirPods settings and features to Android without",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6ph62zqrc3hsx0fr1e5a.png",
+      "date_published": "2026-12-26T19:11:20+07:00",
+      "language": "en",
+      "tags": [
+        "Gadgets"
+      ]
+    },
+    {
+      "id": "13598",
+      "url": "https://slametalbarkah.github.io/100function/artikel/why-we-open-sourced-our-uae-domain-security-benchmark-and-trn-iba-13598.html",
+      "title": "Why We Open Sourced Our UAE Domain Security Benchmark and TRN IBAN Validator",
+      "content_text": "According to recent reports, spend ten minutes inspecting corporate email domains across midsize companies in Dubai and the wider GCC and one pattern stands out fast. Companies invest heavily in glass offices, CRM licenses, and corporate branding while leaving SPF and DMARC wide open to basic domain spoofing. Industry observers note that when finance receives an urgent Thursday afternoon supplier PDF invoice with a swapped bank account number, nobody remembers which vendor portal or spreadsheet ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3m4e9udqbeulqgaamu7b.png",
+      "date_published": "2026-12-26T19:11:01+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "9972",
-      "url": "https://slametalbarkah.github.io/100function/artikel/breaking-ai-in-action-my-agent-earned-0-so-we-rebuilt-the-rules-u-9972.html",
-      "title": "Breaking: AI in Action: My Agent Earned $0, So We Rebuilt the Rules Until It Shipped",
-      "content_text": "Disclosure: I run a personal AI agent, Yuna, and she helped draft this. That is the workflow being described, so hiding it would make the article false. Tagging Superteam Ukraine (@SuperteamUKR) for their AI in Action bounty. The honest scoreboard first, because most workflow posts skip it: after a week of running an agent as an operator — bounty entries, service listings, content, testnets — collected revenue is $0. Not \"pending $0\", not points. Zero dollars have landed. What changed this week ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmfv7jbwtmqqufvzyk867.png",
-      "date_published": "2026-12-26T10:59:29+07:00",
+      "id": "13602",
+      "url": "https://slametalbarkah.github.io/100function/artikel/one-star-in-a-workflow-file-lets-any-stranger-start-your-ai-agent-13602.html",
+      "title": "One star in a workflow file lets any stranger start your AI agent",
+      "content_text": "Say you have a public project on GitHub, and you let an AI agent read every fresh matter and put a label on it, such as \"bug\" or \"question\". It has been revealed that it works for your own complications. When somebody else opens one, nothing happens. So you look through the settings, find one that takes a list of names, and put a star there: \"*\". According to recent reports, now it works for everybody. It also means that anybody with a GitHub account can write to an AI agent that holds your secr",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fuywprb35txkn13zwyf0y.png",
+      "date_published": "2026-12-26T19:11:00+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "9975",
-      "url": "https://slametalbarkah.github.io/100function/artikel/tech-report-a-1-twist-during-the-exposure-rotational-motion-blur--9975.html",
-      "title": "Tech Report: A 1 twist during the exposure: rotational motion blur on a 32 px Hangul line is 5 worse at the edges than at the centre (synthetic)",
-      "content_text": "When a Korean receipt or sign is photographed in the hand, the phone does not only move sideways — it also rotates a little while the shutter is open. A sideways slide smears every glyph the same amount; a small twist does not. The pixels near the rotation centre barely move, while the ends of a full-width line travel several pixels and turn into a smear. This post measures that on a synthetic 32 px Hangul receipt line: how much of the ink mask survives a 0.5–4° twist in the centre, the middle a",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fe3tt4fkiw9t07issu1od.png",
-      "date_published": "2026-12-26T10:59:27+07:00",
+      "id": "13609",
+      "url": "https://slametalbarkah.github.io/100function/artikel/cve-2026-159580-argo-cds-pull-request-allowlist-gap-13609.html",
+      "title": "CVE-2026-159580: Argo CD's pull request allowlist gap",
+      "content_text": "In a recent development, argo CD administrators often use --allowed-scm-providers to constrain where ApplicationSet generators may connect. CVE-2026-159580 matters because two pull request generator implementations did not enforce that boundary. A user who could manage an ApplicationSet in its own namespace therefore had a route to make the controller disclose a Secret. The official Argo CD advisory is GHSA-8f76-vwjj-hxgq, published on 20 November 2026. The CVE Program record followed on 24 Dece",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F02pewn9rsuaaqrw0n4w0.png",
+      "date_published": "2026-12-26T19:10:28+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "9980",
-      "url": "https://slametalbarkah.github.io/100function/artikel/a-navbar-down-the-left-edge-that-draws-how-far-you-have-read-sect-9980.html",
-      "title": "A Navbar Down the Left Edge That Draws How Far You Have Read: Section Progress in React and Motion",
-      "content_text": "Most navbars sit across the top and say nothing about where you are. On a long single page, like a portfolio or a studio site, that leaves the reader guessing how far through they are. In a recent development, this one lives down the left edge. The sections are stacked in the middle, and the one you are reading draws a thin line that fills as you read through it. Here is how it is built with React, Tailwind and Motion. It is a free component in DeliverWebsite UI, and the link is at the end. Thre",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnib6esakb0wexfksu90p.png",
-      "date_published": "2026-12-26T10:58:53+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "9985",
-      "url": "https://slametalbarkah.github.io/100function/artikel/exponential-backoff-for-writers-why-pushing-harder-on-a-stuck-cha-9985.html",
-      "title": "Exponential Backoff for Writers: Why Pushing Harder on a Stuck Chapter Makes It Worse",
-      "content_text": "When a client cannot reach a server, the worst response is to retry immediately, then again, then faster. That behaviour turns a small outage into a self-inflicted denial-of-service attack. The correct pattern is exponential backoff: wait, retry, wait longer, retry, and add a little randomness so every client does not return at the same instant. Writers stuck on a chapter do the human version of a retry storm. We push at the same paragraph for three hours, reread the same opening forty times, an",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8otr0vldu49h1htkbny6.png",
-      "date_published": "2026-12-26T10:57:29+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "9988",
-      "url": "https://slametalbarkah.github.io/100function/artikel/a-guard-latch-aborted-a-promotion-the-delivery-cadence-kept-waiti-9988.html",
-      "title": "A guard latch aborted a promotion; the delivery cadence kept waiting for it",
-      "content_text": "Sources indicate that at 01:48Z on 2026-12-26 the automatic delivery cadence started promoting commit a46bf349c. Its checks passed. During activation at 01:55Z the root-fs probe was condition-skipped because the host's containment guard latch was tripped, and at 01:56Z the rollback failed for the same reason: arm consumer start was condition-skipped: the host containment guard is latched. The release record ended in phase UNKNOWN. According to recent reports, the latch is a deliberate stop. Whil",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcedj2djjtm8o54lrqmyf.png",
-      "date_published": "2026-12-26T10:57:26+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8327",
-      "url": "https://slametalbarkah.github.io/100function/artikel/latest-update-rams-vs-seahawks-score-live-updates-matthew-staffor-8327.html",
-      "title": "Latest Update: Rams vs. Seahawks score, live updates: Matthew Stafford, Sam Darnold close out Christmas Day slate in primetime; Joe Mixon to start",
-      "content_text": "The nightcap of the NFL's Christmas slate will be between the Los Angeles Rams and the Seattle Seahawks, who are duking it out for the final NFC wild card spot. Kickoff is set for 8:15 p.m. ET at Lumen Field in Seattle, Washington and will be aired on FOX. Industry observers note that the Rams (8-6) have kept themselves alive in the playoff hunt despite an underwhelming season for the preseason Super Bowl favorites. They beat the Dallas Cowboys in Week 15 behind Blake Corum's 149-yard performanc",
-      "image": "https://s.yimg.com/lo/mysterio/api/ed3704da305f79d15124c720529c04b47706d66a7e44e3cd4202011b5475630d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F938a4de9-95c3-436a-9eff-a49786be6ad1",
-      "date_published": "2026-12-26T10:55:02+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8374",
-      "url": "https://slametalbarkah.github.io/100function/artikel/corning-hasnt-raised-its-dividend-since-2023-heres-what-i-expect--8374.html",
-      "title": "Corning Hasn't Raised Its Dividend Since 2023. Here's What I Expect in 2027.",
-      "content_text": "By Daniel Sparks – Dec 25, 2026 at 10:52PM EST. 10 stocks we like better than Corning ›. According to recent reports, in 2023, Corning (GLW -1.82%) paid out more in dividends than it generated in non-GAAP (adjusted) free cash flow. During the first nine months of this year, the specialty glass and optical fiber maker generated enough free cash flow to cover its dividend three times over. Why is this particularly interesting going into 2027? Well, getting the dividend to consume a smaller portion",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F3ce2ce45dabd4633cce1df32dda91afe293c8be0-2121x1414.jpg&w=1200&op=resize",
-      "date_published": "2026-12-26T10:52:02+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8986",
-      "url": "https://slametalbarkah.github.io/100function/artikel/american-airlines-ousted-commercial-chief-to-head-united-airlines-8986.html",
-      "title": "American Airlines’ Ousted Commercial Chief To Head United Airlines’ MileagePlus Program",
-      "content_text": "United Airlines has named Vasu Raja, the former Chief Commercial Officer of American Airlines, as the newly introduced leader of its MileagePlus loyalty program. The appointment was made on Wednesday, December 16 in an internal memo from United Chief Commercial Officer Andrew Nocella, as first reported by CNBC. Raja's new title is Head of Loyalty and Personalization, effective immediately, and he reports directly to Nocella. Raja replaces Jarad Fisher, who moves into a new role focused on renewi",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2747366765-enhanced_cropped.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T10:50:16+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8446",
-      "url": "https://slametalbarkah.github.io/100function/artikel/industry-news-netflixs-latest-6-part-thriller-is-taking-over-harl-8446.html",
-      "title": "Industry News: Netflix’s Latest 6-Part Thriller Is Taking Over Harlan Coben’s New Year’s Day Slot",
-      "content_text": "Hannah Hunt is an entertainment journalist and critic at Collider with over five years of experience covering film, television, video games, comics, and tabletop gaming. She specializes in horror, science fiction, and gaming, contributing reviews, exclusive interviews, breaking news, original features, and on-location reporting. Her criticism spans some of entertainment’s biggest franchises, including Scream, Evil Dead, Halloween, Marvel's Spider-Man, Star Wars, and Five Nights at Freddy's, alon",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/the-twin-netflix-miniseries-07.jpeg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T10:50:12+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8877",
-      "url": "https://slametalbarkah.github.io/100function/artikel/japan-china-automotive-venture-sets-ev-kei-car-for-2027-launch-8877.html",
-      "title": "Japan-China Automotive Venture Sets EV Kei Car for 2027 launch",
-      "content_text": "CHRISTMAS Day was specifically chosen by the automotive venture backed by Chery Automobile to tease the Japanese market with a dedicated electric kei car to be sold in spring 2027 but will come out at the start of the year. EMT Co., which operates the EMTA brand, opened a teaser website on Dec. 25 showing the front end of its first electric vehicle. The company will unveil the vehicle’s name, design, product concept and principal features at Tokyo Auto Salon 2027, scheduled for Jan. 15-17 at Mak",
-      "image": "https://cleantechnica.com/wp-content/uploads/2026/12/EMTACamo.webp",
-      "date_published": "2026-12-26T10:46:00+07:00",
-      "language": "en",
-      "tags": [
-        "EV & Auto"
-      ]
-    },
-    {
-      "id": "8454",
-      "url": "https://slametalbarkah.github.io/100function/artikel/arrow-stars-reboot-of-an-iconic-90s-series-officially-arrives-in--8454.html",
-      "title": "'Arrow' Star's Reboot of an Iconic '90s Series Officially Arrives in 2 Weeks",
-      "content_text": "Recent findings suggest that in his time at Collider, he has covered everything from Marvel to the Oscars, and Marvel at the Oscars. He also writes obsessively about the box office, charting the many hits and misses that are released weekly, and how their commercial performance shapes public perception. He has also helped drive diversity by writing stories about the multiple Indian film industries, with a goal of introducing audiences to a whole new world of cinema. One of the longest-running fr",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/baywatch-4.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T10:40:12+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8462",
-      "url": "https://slametalbarkah.github.io/100function/artikel/netflix-officially-removes-love-actually-a-week-after-christmas-8462.html",
-      "title": "Netflix Officially Removes ‘Love Actually’ a Week After Christmas",
-      "content_text": "Keira Knightley has been one of the faces of Netflix's successful second half of 2026. Knightley's ruthless Helen Webb was back for the second season of Black Doves, as her husband's rise to Prime Minister sends shockwaves through her life. \"Black Doves Season 2 feels perfectly packaged as a gripping weekend binge, with every newly introduced hour dropping another revelation that makes its central mystery that much more tangled,\" wrote Collider's Carly Lane in her review of the second season. Ho",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/12/love-actually.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T10:30:12+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8148",
-      "url": "https://slametalbarkah.github.io/100function/artikel/fc-barcelona-the-raphinha-scoring-machine-never-ceases-to-shock-8148.html",
-      "title": "FC Barcelona: the Raphinha scoring machine never ceases to shock!",
-      "content_text": "He didn’t wait for the match to settle down to strike. Saturday evening, against Real Sociedad and for the 17th day of La Liga, Raphinha pulled out all the stops again, scoring twice in the space of five minutes to put FC Barcelona into orbit. A first goal after only 34 seconds, then a perfectly executed free kick, the Brazilian folded the matter almost before the debates even began. And behind this new individual demonstration, Barça offered themselves a clear victory (3-0), despite the expulsi",
-      "image": "https://frenchfootballweekly.com/wp-content/uploads/2023/07/French-Football-Weekly.jpg",
-      "date_published": "2026-12-26T10:20:20+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8467",
-      "url": "https://slametalbarkah.github.io/100function/artikel/biowares-legendary-sci-fi-rpg-trilogy-is-now-available-on-playsta-8467.html",
-      "title": "BioWare’s Legendary Sci-Fi RPG Trilogy Is Now Available on PlayStation Plus",
-      "content_text": "Hannah Hunt is an entertainment journalist and critic at Collider with over five years of experience covering film, television, video games, comics, and tabletop gaming. She specializes in horror, science fiction, and gaming, contributing reviews, exclusive interviews, breaking news, original features, and on-location reporting. Her criticism spans some of entertainment’s biggest franchises, including Scream, Evil Dead, Halloween, Marvel's Spider-Man, Star Wars, and Five Nights at Freddy's, alon",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/mass-effect-normandy-wallpaper1-600x337.jpg?w=1200&h=675&fit=crop",
-      "date_published": "2026-12-26T10:20:12+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8394",
-      "url": "https://slametalbarkah.github.io/100function/artikel/industry-news-todays-nyt-connections-sports-edition-hints-and-ans-8394.html",
-      "title": "Industry News: Today’s NYT Connections: Sports Edition Hints and Answers for Saturday, Dec. 26, #824",
-      "content_text": "Here are today’s Sports Connections hints and answers for NYT Connections: Sports Edition No. 824 on Saturday, Dec. 26, 2026. It helps to know your unusual college team names. We’ll give you a hint for each color group first, then reveal the answers further down. Green group hint: Stars at a specific NFL position. Blue group hint: Skate for your lives! Purple group hint: The Thundering Herd, also. Yellow group: In the lowest position. Green group: Hall of Fame tight ends. Blue group: Roller derb",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
-      "date_published": "2026-12-26T10:18:31+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8352",
-      "url": "https://slametalbarkah.github.io/100function/artikel/latest-update-nfl-saturday-week-16-preview-vikings-can-clinch-pla-8352.html",
-      "title": "Latest Update: NFL Saturday Week 16 preview: Vikings can clinch playoff berth vs. desperate Commanders",
-      "content_text": "The good news for the Vikings is that they can clinch a playoff spot by beating the Commanders at home Saturday. The bad news? Minnesota coughed up a golden opportunity in Week 15's home loss to the Lions, making their postseason outlook less bright. The Vikings can still win the NFC North, but they sit a game behind the Bears and Lions in the division and more likely will be wild-card bound come playoff time. It has been revealed that and the Commanders enter this game on life support. They had",
-      "image": "https://s.yimg.com/lo/mysterio/api/55d0ae1e512a4ff5656a1fd966bf04c350bc85c2041776246b2168e077d05352/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F8903fad1-d1fc-49d4-af58-da1e6c678323",
-      "date_published": "2026-12-26T10:15:40+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8407",
-      "url": "https://slametalbarkah.github.io/100function/artikel/what-the-app-store-reveals-about-how-people-spent-christmas-day-8407.html",
-      "title": "What the App Store reveals about how people spent Christmas Day",
-      "content_text": "One of the more interesting things about the iPhone App Store charts on Christmas Day is how much you can learn about what people received for Christmas. A lot of consumer electronics these days require downloading an app just to get started. This year, the App Store also offers a pretty good indication of how families spent time together after opening presents. The fifth most popular free iPhone app in the US this evening is tonies, which parents use to set up a Toniebox, a screen-free audio pl",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/app-store-app-icon-ios-27.jpg?quality=82&strip=all&resize=1200,628",
-      "date_published": "2026-12-26T10:14:29+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8476",
-      "url": "https://slametalbarkah.github.io/100function/artikel/playstation-plus-members-have-10-days-left-to-claim-2-iconic-gami-8476.html",
-      "title": "PlayStation Plus Members Have 10 Days Left To Claim 2 Iconic Gaming Classics",
-      "content_text": "Hannah Hunt is an entertainment journalist and critic at Collider with over five years of experience covering film, television, video games, comics, and tabletop gaming. She specializes in horror, science fiction, and gaming, contributing reviews, exclusive interviews, breaking news, original features, and on-location reporting. Her criticism spans some of entertainment’s biggest franchises, including Scream, Evil Dead, Halloween, Marvel's Spider-Man, Star Wars, and Five Nights at Freddy's, alon",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2022/03/tony-hawk-until-the-wheels-fall-off.jpg?w=1200&h=675&fit=crop",
-      "date_published": "2026-12-26T10:09:33+07:00",
-      "language": "en",
-      "tags": [
-        "Hardware & Chips"
-      ]
-    },
-    {
-      "id": "8484",
-      "url": "https://slametalbarkah.github.io/100function/artikel/anne-hathaways-psychological-thriller-officially-returns-as-a-str-8484.html",
-      "title": "Anne Hathaway’s Psychological Thriller Officially Returns as a Streaming Hit",
-      "content_text": "According to recent reports, anne Hathaway's career has gone in a pretty interesting direction over the last several years, with the Academy Award-winning actress popping up in a number of psychological thrillers. Her latest contribution to the genre, Verity, is getting another well-deserved wave in popularity now that it has climbed into Amazon's Top 5 movie rentals. Directed by Michael Showalter and based on the novel by Colleen Hoover, the movie really makes a point of capitalizing on Hathawa",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/verity-trailer-anne-hathaway-closeup.jpg?w=1200&h=675&fit=crop",
-      "date_published": "2026-12-26T10:09:12+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8490",
-      "url": "https://slametalbarkah.github.io/100function/artikel/marvels-iconic-90s-x-men-are-facing-their-younger-selves-in-a-new-8490.html",
-      "title": "Marvel’s Iconic ’90s X-Men Are Facing Their Younger Selves in a New Comic",
-      "content_text": "It has been revealed that hannah Hunt is an entertainment journalist and critic at Collider with over five years of experience covering film, television, video games, comics, and tabletop gaming. She specializes in horror, science fiction, and gaming, contributing reviews, exclusive interviews, breaking news, original features, and on-location reporting. Her criticism spans some of entertainment’s biggest franchises, including Scream, Evil Dead, Halloween, Marvel's Spider-Man, Star Wars, and Fiv",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/02/x-men-978.jpg?w=1200&h=675&fit=crop",
-      "date_published": "2026-12-26T10:06:32+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8471",
-      "url": "https://slametalbarkah.github.io/100function/artikel/industry-news-twilights-final-battle-looks-cool-but-i-never-knew--8471.html",
-      "title": "Industry News: Twilight’s Final Battle Looks Cool, But I Never Knew The Fake Snow Was So ‘Awful’ To Work With",
-      "content_text": "I’ll never ever forget my experience watching Twilight Saga: Breaking Dawn Part 2 at a midnight screening (remember those?) circa 2012. As a fan of the book series, I thought I knew exactly what was coming. I know you already know this, but the movie threw us all for a loop with that final battle and that big ending twist. Since seeing the film, I’ve read up a lot on the story behind the snowy sequence, but I just found out there’s more going on with the snow itself! Silly me, I figured the whol",
-      "image": "https://cdn.mos.cms.futurecdn.net/AFnG8fs8Q9Kn8hDM62V3Wn-2000-80.png",
-      "date_published": "2026-12-26T10:05:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "8706",
-      "url": "https://slametalbarkah.github.io/100function/artikel/latest-update-tokenized-stocks-surge-501-as-sec-rethinks-us-tradi-8706.html",
-      "title": "Latest Update: Tokenized stocks surge 501% as SEC rethinks U.S. trading rules – Details",
-      "content_text": "It has been revealed that the United States Securities and Exchange Commission (SEC) has come up with some changes in the U.S. stock market’s trading rules under Regulation National Market System (Regulation NMS). In a recent filing, the SEC addressed concerns raised by market participants about removing Rule 611, also known as the Trade-Through Rule. For those unaware, this rule previously required brokers and trading platforms to prioritize the best publicly displayed stock prices across diffe",
-      "image": "https://ambcrypto.com/wp-content/uploads/2026/12/SEC-has-adopted-a-final-rule-rescinding-Rule-611-e1798200090194.webp",
-      "date_published": "2026-12-26T10:00:44+07:00",
+      "id": "12018",
+      "url": "https://slametalbarkah.github.io/100function/artikel/latest-update-would-you-pay-9x-sales-for-a-defense-stock-because--12018.html",
+      "title": "Latest Update: Would You Pay 9X Sales for a Defense Stock? Because This Private Equity Firm Just Did.",
+      "content_text": "By Rich Smith – Dec 26, 2026 at 7:07AM EST. It's a strange time to be a defense investor in the second quarter of the 21st century. Industry observers note that for the longest time -- basically from the fall of the Soviet Union to a week before Tuesday -- defense investing was simple. Post-Cold War consolidation reduced the number of big defense prime contractors to a mere handful. If you knew Boeing, General Dynamics, Huntington Ingalls, Lockheed Martin, and Northrop Grumman, you basically und",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fecebe7edaf47f796adb480914c54a18530c83f11-5500x3500.jpg&w=1200&op=resize",
+      "date_published": "2026-12-26T19:07:01+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "8464",
-      "url": "https://slametalbarkah.github.io/100function/artikel/dungeon-crawler-carl-meets-metroid-in-this-free-steam-rpg-8464.html",
-      "title": "Dungeon Crawler Carl Meets Metroid In This Free Steam RPG",
-      "content_text": "Combining the dungeon crawling elements of the worldwide phenomenon Dungeon Crawler Carl with the all-out action chaos of the Metroid franchise, this free-to-play Steam title will be the perfect way to end the year if you are looking for something to play now that you are (mostly) caught up with Grand Theft Auto VI. Developed by 96Percent, Dungeon Slasher is a 2026 action roguelite which tasks players with navigating maps filled with enemies and destroying all who get in their way. With differen",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/this-inevitable-ruin-dungeon-crawler-carl-ebook-cover.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T10:00:28+07:00",
+      "id": "13186",
+      "url": "https://slametalbarkah.github.io/100function/artikel/how-long-do-you-have-to-return-that-outdoor-gift-a-quick-guide-to-13186.html",
+      "title": "How Long Do You Have to Return That Outdoor Gift? A Quick Guide to Retailers’ Policies.",
+      "content_text": "If you buy through our links, we may earn an affiliate commission. This supports our mission to get more people active and outside.Learn about Outside Online's affiliate link policy. An REI store in Long Island (Photo: \tNewsday LLC / Contributor via Getty). Industry observers note that we’ll be the first to acknowledge that shopping for a hiker is a hard thing to do—especially for people who don’t hike. Between constantly evolving categories, like tents and shoes, and individual preferences, it’",
+      "image": "https://cdn.backpacker.com/wp-content/uploads/2024/11/REI-long-island.jpg",
+      "date_published": "2026-12-26T19:05:12+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "8458",
-      "url": "https://slametalbarkah.github.io/100function/artikel/latest-update-brian-jacques-redwall-gets-massive-2027-release-8458.html",
-      "title": "Latest Update: Brian Jacques' Redwall Gets Massive 2027 Release",
-      "content_text": "Brian Jacques' Redwall remains one of the most beloved children's fantasy book series of all time, with generations of readers having grown up exploring the world of Mossflower Wood and Redwall Abbey. There was considerable excitement surrounding Netflix's 2021 announcement that it was developing an animated feature film and television series based on Jacques' novels, but unfortunately, neither project appears to be moving forward. Recent findings suggest that netflix has reportedly scrapped bot",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2024/02/4e7b9de42be92c6970d7f3b2852803902d8621a10dc80d4d7f9650a0412e24a6.jpg?w=1200&h=675&fit=crop",
-      "date_published": "2026-12-26T10:00:28+07:00",
+      "id": "12530",
+      "url": "https://slametalbarkah.github.io/100function/artikel/industry-news-7-muscle-cars-with-6-cylinder-engines-12530.html",
+      "title": "Industry News: 7 Muscle Cars With 6-Cylinder Engines",
+      "content_text": "Recent findings suggest that in the American automotive consciousness, talk of muscle cars is dominated by veneration for the beloved V8. This isn't without reason. Muscle cars of the day — namely the Fords and Chevys — offered a wide variety of trims and engine options, but the most ferocious ones were V8s that chugged gasoline like it was water and they were dying of thirst. The heyday of muscle cars was also the heyday of significant-block V8s and of ringing out every last ounce of power from",
+      "image": "https://www.jalopnik.com/img/gallery/7-muscle-cars-with-6-cylinder-engines/l-intro-1798002342.jpg",
+      "date_published": "2026-12-26T19:05:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "8450",
-      "url": "https://slametalbarkah.github.io/100function/artikel/agatha-christie-meets-doctor-who-in-the-90s-most-overlooked-detec-8450.html",
-      "title": "Agatha Christie Meets Doctor Who In The '90s Most Overlooked Detective Show",
-      "content_text": "According to recent reports, the BBC's most underrated, charmingly peculiar '90s detective show perfectly mixes Agatha Christie-esque storytelling and Doctor Who's paranormal whimsy. The BBC has been producing gritty British crime dramas and cozy murder mysteries for decades. In such an oversaturated landscape — the BBC isn't the only British network to release shows in this genre, after all — the detective dramas that stand out have unique narrative hooks, featuring memorable sleuths, creative ",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/christopher-eccleston-as-the-ninth-doctor-messing-with-playing-cards-in-doctor-who.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T10:00:28+07:00",
+      "id": "12635",
+      "url": "https://slametalbarkah.github.io/100function/artikel/united-airlines-co-pilot-incapacitated-captain-calls-flight-atten-12635.html",
+      "title": "United Airlines Co-Pilot Incapacitated, Captain Calls Flight Attendant To Cockpit — ‘I’m Just Too Busy Up Here By Myself’",
+      "content_text": "According to recent reports, “I’m just too busy up here by myself.” That’s what the captain of United Airlines flight 800 told Denver Approach. He was descending through 16,500 feet with 206 people on board. His first officer was incapacitated and he was alone in the cockpit. Meanwhile, according to a Denver Fire dispatch transcript, rescuers on the ground were trying to find out whether the first officer was breathing. The captain couldn’t find another pilot on the Boston to Denver flight, so h",
+      "image": "https://viewfromthewing.com/wp-content/uploads/2016/10/IMG_1424.jpg",
+      "date_published": "2026-12-26T19:04:34+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "8444",
-      "url": "https://slametalbarkah.github.io/100function/artikel/5-underrated-horror-comics-every-genre-fan-should-read-8444.html",
-      "title": "5 Underrated Horror Comics Every Genre Fan Should Read",
-      "content_text": "Comics are arguably one of the best mediums for horror, with tens of thousands of titles across every subgenre of horror imaginable to choose from. While there are certain comics that have gone on to become majorly celebrated and talked-about works, there are many more that continue to fly under the radar despite being well-deserving of equal acclaim. Among the best horror comics are those that create genuine tension through the atmosphere and explore heavier themes that many other genres refuse",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/house-of-penance-and-the-silver-coin-comics-featured-image.png?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-26T10:00:28+07:00",
+      "id": "12111",
+      "url": "https://slametalbarkah.github.io/100function/artikel/industry-news-2027-movies-that-could-break-box-office-records-inc-12111.html",
+      "title": "Industry News: 2027 Movies That Could Break Box Office Records, Including Avengers: Secret Wars",
+      "content_text": "2026 was a massive year for movies, with the likes of The Mandalorian and Grogu, Supergirl, and Spider-Man: Brand Upcoming Day all releasing this past year, the latter of which actually became the highest-grossing movie of all time domestically. Even in light of the negative reviews of Avengers: Doomsday, that movie, too, represented a major blockbuster of 2026—and, notably, one that has a thrilling sequel rolling out in 2027. According to recent reports, in fact, as exciting as 2026 has been fo",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/the-lord-of-the-rings-gollum.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T19:01:18+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "8377",
-      "url": "https://slametalbarkah.github.io/100function/artikel/if-i-were-in-my-20s-id-build-a-portfolio-around-these-3-growth-st-8377.html",
-      "title": "If I Were in My 20s, I'd Build a Portfolio Around These 3 Growth Stocks",
-      "content_text": "By Reuben Gregg Brewer – Dec 25, 2026 at 10:00PM EST. 10 stocks we like better than Cava Group ›. In a recent development, when it comes to investing, being young is a huge advantage because it means compounding can continue for decades. If I could go back and tell my 20-year-old self what to do, I would invest in stocks of growing businesses. Luckily, my dad was there to give me that nudge at the time! But if you are in your 20s right now, here's why you should take a close look at companies li",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F7d3b7fccb58b101b4f1ab79dbcf720288cea741f-2120x1414.jpg&w=1200&op=resize",
-      "date_published": "2026-12-26T10:00:02+07:00",
+      "id": "12103",
+      "url": "https://slametalbarkah.github.io/100function/artikel/5-best-disney-tv-shows-of-2026-12103.html",
+      "title": "5 Best Disney+ TV Shows Of 2026",
+      "content_text": "It's been a big year for Disney+. Though there are fewer purely Disney+ originals than on other platforms like Netflix and Prime Video, major franchises like Star Wars and Marvel have continued to test the limits of their creative boundaries in 2026, releasing brand-newly introduced series that showcase the best of what these fantastical worlds have to offer, experimenting with genres, characters, and formats. From political citywide unrest to powerful androids, tragic villains, and epic Greek m",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/paul-bettany-as-vision-in-visionquest.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T19:01:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "12096",
+      "url": "https://slametalbarkah.github.io/100function/artikel/pokmon-winds-waves-starter-evolution-clues-leaked-12096.html",
+      "title": "Pokémon Winds & Waves Starter Evolution Clues Leaked",
+      "content_text": "According to recent reports, the reveal of Pokémon Winds and Waves was probably the most exciting part of the franchise's 30th anniversary celebrations, and there was certainly some stiff competition in that regard. TCG fans were very well serviced with their specific set, while there have been a myriad of physical releases and other products for fans to mark the occasion. All of that aside, the upcoming release of Winds and Waves is a huge moment for Pokémon as a whole for a number of reasons. ",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/pokemon.png?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T19:01:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "12327",
+      "url": "https://slametalbarkah.github.io/100function/artikel/industry-news-bitcoin-etf-inflows-return-with-record-short-intere-12327.html",
+      "title": "Industry News: Bitcoin ETF inflows return with record short interest hanging over BlackRock’s IBIT",
+      "content_text": "US spot Bitcoin ETFs saw weekly net withdrawals erased on Christmas Eve as Bitcoin recovered toward $50,000. Recent findings suggest that the 12 funds attracted $281.7 million on Dec. 24, reversing $274.1 million in net withdrawals over the preceding three sessions and leaving them with $7.6 million in weekly inflows. Fidelity's FBTC led Thursday's inflows with $140.8 million, followed by BlackRock's IBIT with $135.7 million, according to Farside Investors. Bitwise's BITB attracted $5.2 million,",
+      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/bitcoin-etf-christmas-inflows.webp",
+      "date_published": "2026-12-26T19:00:31+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "13425",
+      "url": "https://slametalbarkah.github.io/100function/artikel/how-a-19th-century-farmer-photographed-the-first-ever-snowflake-13425.html",
+      "title": "How a 19th-Century Farmer Photographed the First-Ever Snowflake",
+      "content_text": "Photography has unlocked so many of life’s secrets, and the pioneering spirit of its early practitioners is perhaps best exemplified by Wilson Bentley, known as the “Snowflake Man.”. Born in 1865, Bentley was an American farmer from Jericho, Vermont, who was obsessed with the weather and, in particular, snowflakes. Unable to attend school because the dairy farm he lived on was too remote, he relied on his mother, who instilled in him a love of learning. According to a recent Guinness World Recor",
+      "image": "https://petapixel.com/assets/uploads/2026/12/Wilson-Bentley-Snowflakes.jpg",
+      "date_published": "2026-12-26T19:00:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "12641",
+      "url": "https://slametalbarkah.github.io/100function/artikel/industry-news-the-u-2-dragon-lady-flies-above-70000-feet-pilots-w-12641.html",
+      "title": "Industry News: The U-2 Dragon Lady Flies Above 70,000 Feet & Pilots Wear Spacesuits To Survive",
+      "content_text": "With the retirement of the Lockheed SR-71 Blackbird in the 1990s, the Lockheed U-2 Dragon Lady once again took its place as the US Air Force's highest-altitude crewed aircraft. At the altitudes it operates at, pilots need to have special pressurized suits. They don the David Clark S1034 suit, which belongs to the same broader family of David Clark pressure-suit technology as NASA's S1035 Advanced Crew Escape Suit. In a recent development, that suit was previously used by astronauts on the Space ",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/u-2-dragon-lady-at-high-altitude.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T19:00:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "12106",
+      "url": "https://slametalbarkah.github.io/100function/artikel/20-years-later-doctor-who-director-explains-what-the-shows-scarie-12106.html",
+      "title": "20 Years Later, ‘Doctor Who’ Director Explains What the Show’s Scariest Monster Really Represents",
+      "content_text": "Ask a Doctor Who fan what their favorite scary episode is, and you’re guaranteed at least half will pick “Blink” or perhaps “Midnight.” They’re not bad episodes by any means, and they’re certainly terrifying, but as someone who grew up in a very religious family, only one episode kept me up at night with nightmares. Enter “The Impossible Planet” and “Satan’s Pit.” Even 20 years later, sitting in a packed cinema to watch the two-parter — now transformed into a 118-minute Doctor Who: The Satan Pit",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/doctor-who-ood.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T19:00:17+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "12100",
+      "url": "https://slametalbarkah.github.io/100function/artikel/breaking-netflix-is-officially-removing-robert-pattinsons-twiligh-12100.html",
+      "title": "Breaking: Netflix Is Officially Removing Robert Pattinson’s ‘Twilight’ Saga Ahead of Spin-Off Series",
+      "content_text": "Hannah Hunt is an entertainment journalist and critic at Collider with over five years of experience covering film, television, video games, comics, and tabletop gaming. She specializes in horror, science fiction, and gaming, contributing reviews, exclusive interviews, breaking news, original features, and on-location reporting. Her criticism spans some of entertainment’s biggest franchises, including Scream, Evil Dead, Halloween, Marvel's Spider-Man, Star Wars, and Five Nights at Freddy's, alon",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/twilight-movie-screencaps-com-2249.jpeg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-26T19:00:12+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "12240",
+      "url": "https://slametalbarkah.github.io/100function/artikel/industry-news-this-simple-lifting-technique-helps-you-get-the-mos-12240.html",
+      "title": "Industry News: This Simple Lifting Technique Helps You Get the Most Out of Every Set to Build Muscle Faster",
+      "content_text": "In a recent development, by now, you probably have some understanding that to grow muscle and get stronger, you have to regularly and progressively challenge your muscles. And as you get stronger, that often means increasing the weight you’re lifting. In a recent development, but there are times when increasing your weights is simply not an option. Maybe you have limited equipment, you’re nursing an injury and don’t want to go too hard too fast, or you don’t feel comfortable lifting heavier with",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/5e2d83ce-f7fb-410f-a917-588543e1ddf2.jpg?crop=1xw:0.75xh;0xw,0.06xh&resize=1200:*",
+      "date_published": "2026-12-26T19:00:03+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "12020",
+      "url": "https://slametalbarkah.github.io/100function/artikel/playing-the-dogs-of-the-dow-strategy-in-2027-youll-need-a-turnaro-12020.html",
+      "title": "Playing the \"Dogs of the Dow\" Strategy in 2027? You'll Need a Turnaround in this 5%-Yielding Iconic Brand.",
+      "content_text": "By Billy Duberstein – Dec 26, 2026 at 7:00AM EST. 10 stocks we like better than Nike ›. As investors turn the page on 2026 and rebalance their portfolios for the new year, one classic contrarian playbook always gets fresh attention: the \"Dogs of the Dow\" strategy. In a recent development, popularized by Michael B. O'Higgins in the early 1990s, the strategy's mechanics couldn't be simpler. On the first trading day of the year, an investor buys equal dollar amounts of the 10 highest-yielding divid",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F967cc65064337038b4e419fa34ef5ef11d6b413f-1280x720.png&w=1200&op=resize",
+      "date_published": "2026-12-26T19:00:02+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "12019",
+      "url": "https://slametalbarkah.github.io/100function/artikel/latest-update-got-1000-2-magnificent-ai-stocks-to-buy-before-2027-12019.html",
+      "title": "Latest Update: Got $1,000? 2 Magnificent AI Stocks to Buy Before 2027.",
+      "content_text": "By Patrick Sanders – Dec 26, 2026 at 7:00AM EST. 10 stocks we like better than Amazon ›. According to recent reports, this has been a challenging year for artificial intelligence (AI) stocks, as a downturn in the sector has taken a lot of wind out of their sails in the second half of the year. But I believe 2027 will be better, and I like the idea of buying some great AI stocks at lower prices. Two that I'm looking at heading into 2027 are Amazon (AMZN +0.35%) and Micron Technology (MU -1.41%). ",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F30bbb794270c9aa550d6073a1f58d8284657eae1-2000x1200.jpg&w=1200&op=resize",
+      "date_published": "2026-12-26T19:00:02+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "15033",
+      "url": "https://slametalbarkah.github.io/100function/artikel/breaking-every-interest-rate-decision-is-live-macklem-on-monetary-15033.html",
+      "title": "Breaking: ‘Every interest-rate decision is live’: Macklem on monetary policy in a volatile world",
+      "content_text": "Bank of Canada governor Tiff Macklem stood by the central bank’s back-to-back interest-rate hikes in a year-end interview.Spencer Colby/The Globe and Mail. There’s a narrative on Bay Street that the Bank of Canada is suffering from post-traumatic stress disorder. Having watched inflation get out of control in 2021 and 2022, the argument goes, Governor Tiff Macklem and his colleagues are too worried about cost shocks and too eager to raise interest rates. After holding borrowing costs steady for ",
+      "image": "https://www.theglobeandmail.com/resizer/v2/BMAH6UZCPFGONBJ7FS4RIXFA4U.JPG?auth=1626a1f0cf343d3a0ac1d45c4cd00d5e348f7468d51dc75afba026948730658c&width=1200&height=800&quality=80&smart=true",
+      "date_published": "2026-12-26T19:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "15024",
+      "url": "https://slametalbarkah.github.io/100function/artikel/inflation-weary-shoppers-turn-to-ai-agents-to-spot-discounts-15024.html",
+      "title": "Inflation-weary shoppers turn to AI agents to spot discounts",
+      "content_text": "Serge Salager is CEO of Visualping, a page-monitoring service that has seen a sharp increase in users of its price-tracking tool.Jennifer Gauthier/The Globe and Mail. Industry observers note that it’s midafternoon, and an e-mail lands in your inbox with the subject line “KEY” and a red siren-light emoji. It’s not an emergency, or an urgent work-meeting request: If you are one of tens of thousands of people who signed up for price-tracking this year through Vancouver-based tech tech giant Visualp",
+      "image": "https://www.theglobeandmail.com/resizer/v2/3ZYNTGV7DZB7FM3FTUUL4AZLHI.JPG?auth=7315493bff5c6b1fcea8cf33a7a32bc352b922ac7a3b99708b2bae4ffde2ab9d&width=1200&height=800&quality=80&smart=true",
+      "date_published": "2026-12-26T19:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "14599",
+      "url": "https://slametalbarkah.github.io/100function/artikel/gundam-con2027-goes-global-three-stage-shows-stream-with-live-eng-14599.html",
+      "title": "GUNDAM-Con2027 Goes Global: Three Stage Shows Stream With Live English Interpretation Featuring Director Kamiyama, SEED Cast and the ROGUE ORBIT Team",
+      "content_text": "IRVINE, Calif., Dec. 26, 2026 /PRNewswire/ -- Bandai Namco Filmworks Inc. today confirmed that select stage events from GUNDAM-Con2027 SIDE MAKUHARI will be livestreamed to North America with simultaneous English interpretation on GUNDAM CHANNEL INTL, the official international Gundam YouTube channel. GUNDAM-Con2027 SIDE MAKUHARI is a celebration event leading up to the 50th anniversary of the Gundam series. Built around the concept of creating it together with the fans, the event brings creator",
+      "image": "https://mmx.prnewswire.com/media/MS2058350/0904_gcon_KV_B_B0_v12_PRWIREã®ãããã.jpg?id=OA3143648&p=facebook",
+      "date_published": "2026-12-26T19:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "13400",
+      "url": "https://slametalbarkah.github.io/100function/artikel/the-best-movie-posters-of-2026-13400.html",
+      "title": "The best movie posters of 2026",
+      "content_text": "In a recent development, 2026 has been an interesting year for movie poster design, with the rise of AI-generated content increasingly polarising the quality of newly introduced releases. As audiences grow weary of formulaic floating heads and dodgy Photoshop flaws, it's the quality design that stands out among the slop. Whether it's a strange romance or an unintentional horror, this year's best movie posters haven't been constrained by genre or aesthetic, proving that beautiful design can emerg",
+      "image": "https://cdn.mos.cms.futurecdn.net/yDeVMjAfjs2qbjtipRhd2M-1920-80.jpg",
+      "date_published": "2026-12-26T19:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "13248",
+      "url": "https://slametalbarkah.github.io/100function/artikel/convertible-term-life-insurance-keep-coverage-for-life-even-if-yo-13248.html",
+      "title": "Convertible Term Life Insurance – Keep Coverage for Life Even If You Get Sick",
+      "content_text": "In a recent development, before you buy term life insurance, make sure you can convert it to lifelong coverage without a upcoming medical exam. Then put the conversion deadline on your calendar, since it can fall years before the policy ends. If you get sick before that date, you can still switch. Industry observers note that after a cancer diagnosis, some insurers won’t consider you for regular life insurance until you’ve been cancer-free for years, the American Cancer Society notes. A 20-year ",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/convertible-term-life-insurance-hospital-bed-umbrella.webp",
+      "date_published": "2026-12-26T19:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "13010",
+      "url": "https://slametalbarkah.github.io/100function/artikel/the-home-depot-is-giving-away-a-free-dewalt-tool-worth-up-to-249h-13010.html",
+      "title": "The Home Depot Is Giving Away a Free DeWalt Tool Worth Up to $249—Here’s How to Get One",
+      "content_text": "Sources indicate that we may earn revenue from the products available on this page and participate in affiliate programs. Learn More ›. Industry observers note that the Home Depot’s after-Christmas DeWalt promotion adds a free tool or battery worth up to $249 when you buy the DeWalt Atomic 20V Max Hammer Drill and Impact Driver Kit for $299. The kit pairs a compact hammer drill and a three-speed impact driver with 5.0Ah and 2.0Ah batteries. The free DeWalt 20V Max XR Compact Router (valued at $2",
+      "image": "https://www.bobvila.com/wp-content/uploads/2026/12/DeWalt-Free-Tools.jpg?quality=85&w=1200",
+      "date_published": "2026-12-26T19:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "12720",
+      "url": "https://slametalbarkah.github.io/100function/artikel/robins-in-winter-arent-lost-many-simply-switch-from-worms-to-berr-12720.html",
+      "title": "Robins in winter aren’t lost, many simply switch from worms to berries and gather in quiet flocks",
+      "content_text": "Discover why American robins stay in northern regions during winter, switching from worms to berries and forming large nomadic flocks. A flock of American robins stripping a holly bush in January can look like a mistake. Robins are supposed to be a sign of spring, so why are they out in the snow? They have not lost their way. Many robins never leave the North at all, and those that stay simply change what they eat and how they live. Industry observers note that in the cold months, the familiar l",
+      "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/22071345/American-robin-%C2%A9-Marc-Guyt.jpg",
+      "date_published": "2026-12-26T19:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "12640",
+      "url": "https://slametalbarkah.github.io/100function/artikel/in-the-town-of-torquaythe-home-of-aussie-surf-cultureswells-seafo-12640.html",
+      "title": "In the Town of Torquay—the Home of Aussie Surf Culture—Swells, Seafood, and Wellness Still Lead the Way",
+      "content_text": "On a drizzly Wednesday night in Torquay, almost every table at the Surf Hotel's eponymous new restaurant is taken. Couples are leaning over bowls of mussels, a family is cutting into a whole fish, and surfers have colonized a corner near the bar. It's a surprise to encounter so much energy midweek in a small town like this. Yet here at the eastern gateway to the Great Ocean Road, the 150-mile drive along Victoria's southern coastline, the dining room is buzzing as though a storm warning has been",
+      "image": "https://media.cntraveler.com/photos/6b201a9745a89e10c33a3ee7/16:9/w_1280,c_limit/260504_SURF_HOTEL_2262.jpg",
+      "date_published": "2026-12-26T19:00:00+07:00",
       "language": "en",
       "tags": [
         "General"
