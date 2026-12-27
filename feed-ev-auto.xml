@@ -5,9 +5,24 @@
     <link>https://slametalbarkah.github.io/100function/</link>
     <description>Curated English news feed for EV & Auto.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 04:33:51 +0700</lastBuildDate>
-    <pubDate>Sun, 27 Dec 2026 04:33:51 +0700</pubDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:08:23 +0700</lastBuildDate>
+    <pubDate>Sun, 27 Dec 2026 11:08:23 +0700</pubDate>
     
+            <item>
+                <title>Show HN: An ESP32 Car Gauge</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/show-hn-an-esp32-car-gauge-19617.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/show-hn-an-esp32-car-gauge-19617.html</guid>
+                <pubDate>Sun, 27 Dec 2026 09:35:48 +0700</pubDate>
+                <description>Sixteen faces, live engine data and an offline map on a round screen beside the air vent. 3D render with a screen picture drawn by the gauge's own code. The mount is not part of this project. In a recent development, round Gauge runs on the Waveshare ESP32-S3-Touch-AMOLED-1.75,
+a...</description>
+            </item>
+            <item>
+                <title>Tesla Tap to Go first look shows drivers picking a Supercharger stall</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/tesla-tap-to-go-first-look-shows-drivers-picking-a-supercharger-s-22302.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/tesla-tap-to-go-first-look-shows-drivers-picking-a-supercharger-s-22302.html</guid>
+                <pubDate>Sun, 27 Dec 2026 05:50:01 +0700</pubDate>
+                <description>Teslarati has shared a first look at Tesla Tap to Go being used to pick a Supercharger stall with Full Self-Driving (Supervised) v15.2. In a video posted on X on Saturday morning, @Teslarati wrote, “Choose your Supercharger with Tesla FSD v15.2,” and added, “Pick your spot from F...</description>
+            </item>
             <item>
                 <title>Latest Update: Putting The Muscle Car Era In Perspective: Net Horsepower Ratings Of 7 Legendary V8s</title>
                 <link>https://slametalbarkah.github.io/100function/artikel/latest-update-putting-the-muscle-car-era-in-perspective-net-horse-16326.html</link>
@@ -98,20 +113,6 @@
                 <guid>https://slametalbarkah.github.io/100function/artikel/battery-free-holiday-card-lights-up-21-charlieplexed-leds-using-o-13720.html</guid>
                 <pubDate>Sat, 26 Dec 2026 17:30:00 +0700</pubDate>
                 <description>Sources indicate that 'Tis the season for festivities, and its greetings are in many forms all around us — including in custom-themed electronics. Wilson Harper, an electrical engineering guru, had the bright idea of gifting holiday-themed NFC cards with LED decorations and a per...</description>
-            </item>
-            <item>
-                <title>Tesla Cybercab clears a key regulatory hurdle as Japan drops steering wheel requirements</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/tesla-cybercab-clears-a-key-regulatory-hurdle-as-japan-drops-stee-14745.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/tesla-cybercab-clears-a-key-regulatory-hurdle-as-japan-drops-stee-14745.html</guid>
-                <pubDate>Sat, 26 Dec 2026 14:12:59 +0700</pubDate>
-                <description>It has been revealed that japan is removing one of the biggest hardware barriers standing in the way of vehicles like the Tesla Cybercab. On December 25, 2026, Japan’s Ministry of Land, Infrastructure, Transport and Tourism (MLIT) revealed amendments to the country’s Road Transpo...</description>
-            </item>
-            <item>
-                <title>Japan-China Automotive Venture Sets EV Kei Car for 2027 launch</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/japan-china-automotive-venture-sets-ev-kei-car-for-2027-launch-8877.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/japan-china-automotive-venture-sets-ev-kei-car-for-2027-launch-8877.html</guid>
-                <pubDate>Sat, 26 Dec 2026 10:46:00 +0700</pubDate>
-                <description>CHRISTMAS Day was specifically chosen by the automotive venture backed by Chery Automobile to tease the Japanese market with a dedicated electric kei car to be sold in spring 2027 but will come out at the start of the year. EMT Co., which operates the EMTA brand, opened a teaser ...</description>
             </item>
 </channel>
 </rss>

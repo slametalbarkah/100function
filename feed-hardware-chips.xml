@@ -5,9 +5,30 @@
     <link>https://slametalbarkah.github.io/100function/</link>
     <description>Curated English news feed for Hardware & Chips.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 04:33:51 +0700</lastBuildDate>
-    <pubDate>Sun, 27 Dec 2026 04:33:51 +0700</pubDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:08:23 +0700</lastBuildDate>
+    <pubDate>Sun, 27 Dec 2026 11:08:23 +0700</pubDate>
     
+            <item>
+                <title>Industry News: C++20 Order Matching Engine: 14K -&gt; 100K -&gt; 571M CPU / 16.57B Metal GPU ops/s (with bit-exact parity checks &amp; PyPI SDK)</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/industry-news-c20-order-matching-engine-14k-100k-571m-cpu-1657b-m-21134.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/industry-news-c20-order-matching-engine-14k-100k-571m-cpu-1657b-m-21134.html</guid>
+                <pubDate>Sun, 27 Dec 2026 10:39:14 +0700</pubDate>
+                <description>I've been working on an open source C++20 limit order book and matching engine, and just added pre-built Python wheels to PyPI for v3.0.2. GitHub: https://github.com/PIYUSH-KUMAR1809/order-matching-engine. Release: https://github.com/PIYUSH-KUMAR1809/order-matching-engine/release...</description>
+            </item>
+            <item>
+                <title>Cathie Wood Just Sold Nvidia Stock and Bought Archer Aviation. Should Investors Follow Suit for 2027?</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/cathie-wood-just-sold-nvidia-stock-and-bought-archer-aviation-sho-19549.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/cathie-wood-just-sold-nvidia-stock-and-bought-archer-aviation-sho-19549.html</guid>
+                <pubDate>Sun, 27 Dec 2026 09:32:01 +0700</pubDate>
+                <description>By Keith Noonan – Dec 26, 2026 at 9:32PM EST. 10 stocks we like better than Nvidia ›. Sources indicate that cathie Wood founded Ark Invest in 2014 and has since become a high-profile and influential figure in the investing world. While her company's exchange-traded funds (ETFs) h...</description>
+            </item>
+            <item>
+                <title>Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/prediction-nvidia-could-be-the-safest-semiconductor-investment-fo-19568.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/prediction-nvidia-could-be-the-safest-semiconductor-investment-fo-19568.html</guid>
+                <pubDate>Sun, 27 Dec 2026 06:45:02 +0700</pubDate>
+                <description>By Harsh Chauhan – Dec 26, 2026 at 6:45PM EST. 10 stocks we like better than Nvidia ›. Semiconductor stocks have pulled back significantly of late, as evidenced by the 30% drop in the PHLX Semiconductor Sector index over the past six months. Industry observers note that the secto...</description>
+            </item>
             <item>
                 <title>Your GPU container is Up but nvidia-smi says 'Failed to initialize NVML: Unknown Error' — cause and fix</title>
                 <link>https://slametalbarkah.github.io/100function/artikel/your-gpu-container-is-up-but-nvidia-smi-says-failed-to-initialize-17470.html</link>
@@ -91,27 +112,6 @@
                 <guid>https://slametalbarkah.github.io/100function/artikel/pc-gamer-hardware-awards-the-best-gaming-cpu-of-2026-is-the-intel-15996.html</guid>
                 <pubDate>Sat, 26 Dec 2026 21:00:00 +0700</pubDate>
                 <description>Intel Core Ultra 7 270K PlusIn a world where AMD has been utterly dominant in the CPU market for the past few generations it's a surprise to see newly introduced Intel chips actually shaking things up. The Core Ultra 7 270K Plus has killed its Arrow Lake forebears, undercutting m...</description>
-            </item>
-            <item>
-                <title>China threatens shutdowns and 10x fines for rare earth quota violators as it girds for retaliation against US chip curbs</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-viol-17639.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-viol-17639.html</guid>
-                <pubDate>Sat, 26 Dec 2026 20:30:00 +0700</pubDate>
-                <description>Industry observers note that china's Ministry of Industry and Information Technology (MIIT) has introduced nationwide standards for penalties against companies that violate the country's rare earth production quotas and supply chain traceability requirements. The new rules give B...</description>
-            </item>
-            <item>
-                <title>Best deals on gaming laptops</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/best-deals-on-gaming-laptops-16008.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/best-deals-on-gaming-laptops-16008.html</guid>
-                <pubDate>Sat, 26 Dec 2026 19:15:06 +0700</pubDate>
-                <description>As we reach the end of 2026, the RAMpocalypse continues to force prices of all kinds of tech ever higher. But we've still been scouring the online shelves looking for gaming laptop deals that we would stand by—and there are still some great lappys to be found for the discerning s...</description>
-            </item>
-            <item>
-                <title>PC Gamer Hardware Awards: The best gaming handheld of 2026 is... the Acer Predator Atlas 8</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/pc-gamer-hardware-awards-the-best-gaming-handheld-of-2026-is-the--12134.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/pc-gamer-hardware-awards-the-best-gaming-handheld-of-2026-is-the--12134.html</guid>
-                <pubDate>Sat, 26 Dec 2026 19:00:00 +0700</pubDate>
-                <description>Acer Predator Atlas 8Okay, it may have a bit of a squishy D-pad, and storage is low in American models, but this is the cheapest way to get the Intel G3 Extreme chip, and what a chip it is. You're getting top performance, undercutting MSI's similarly specced handheld by hundreds ...</description>
             </item>
 </channel>
 </rss>
