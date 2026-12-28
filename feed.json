@@ -5,360 +5,360 @@
   "feed_url": "https://slametalbarkah.github.io/100function/feed.json",
   "items": [
     {
-      "id": "30100",
-      "url": "https://slametalbarkah.github.io/100function/artikel/latest-update-anand-claims-international-law-must-be-respected-am-30100.html",
-      "title": "Latest Update: Anand claims international law must be respected amid U.S., Cuba tensions",
-      "content_text": "Canada is weighing in on the growing tensions between the U.S. and Cuba, calling on “all parties” to find a diplomatic solution. Foreign Affairs Minister Anita Anand made the call on Sunday, saying the federal government was following the developments in Cuba closely. “We call on all parties to advance a diplomatic resolution that respects international law, prioritizes the well-being of the Cuban people, and reinforces security and stability in our region and our hemisphere,” Anand said in a st",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/07/b0f029f86a396460460265f57eacdf6ce2226ed4c2cf24880539988b17bee82a_93a9d3.jpg?quality=65&strip=all&w=720&h=379&crop=1",
-      "date_published": "2026-12-28T04:54:54+07:00",
+      "id": "33398",
+      "url": "https://slametalbarkah.github.io/100function/artikel/tech-report-singapore-charges-former-nvidia-customer-megaspeed-ov-33398.html",
+      "title": "Tech Report: Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+      "content_text": "Singapore charged former Nvidia customer Megaspeed on Monday with conspiring to transfer 576 servers worth $161.84 million that authorities allege were proceeds of fraud. Megaspeed faces two charges under Singapore's Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act. Prosecutors allege the company conspired with Aperia International in 2024 to transfer servers that Aperia International then sold to Superphi, according to the charge sheets. The first charge cove",
+      "image": "https://image.cnbcfm.com/api/v1/image/108566650-1796757393541-gettyimages-2304467518-boivin-illustra261113_npKRb.jpeg?v=1796757422&w=1920&h=1080",
+      "date_published": "2026-12-28T11:04:59+07:00",
+      "language": "en",
+      "tags": [
+        "Hardware & Chips"
+      ]
+    },
+    {
+      "id": "30737",
+      "url": "https://slametalbarkah.github.io/100function/artikel/transformers-resistance-board-game-brings-back-the-classic-era-30737.html",
+      "title": "Transformers: Resistance Board Game Brings Back The Classic Era",
+      "content_text": "In a recent development, transformers has had a number of eras, some of which are fondly remembered while others are quickly forgotten. Each era brings with it its own unique characterization of the titular Transformers, alters the looks of the Decepticons and Autobots, and features a change in tone. With the upcoming Transformers movies set to establish yet another era for the franchise, fans may wish to look back, if only for a brief moment, at what many consider to be its golden age. Fortunat",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/transformers-resistance-miniature.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-28T11:00:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "30729",
+      "url": "https://slametalbarkah.github.io/100function/artikel/industry-news-5-best-times-superman-ditched-his-iconic-red-and-bl-30729.html",
+      "title": "Industry News: 5 Best Times Superman Ditched His Iconic Red And Blue Costume",
+      "content_text": "While some superheroes go through a variety of costume changes, others largely stick to one look. Superman falls into the latter category. Since being introduced in 1938’s Action Comics #1, Kal-El/Clark Kent has fought the forces of evil wearing his red and blue suit with the iconic ’S’ shield on his chest. There have been minor variations to this outfit, like how the shield is depicted, as well as Superman ditching the red trunks during the New 52 era. Overall, though, his primary appearance ha",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/06/dc-comics-superman.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-28T11:00:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "32211",
+      "url": "https://slametalbarkah.github.io/100function/artikel/your-agent-remembers-your-customers-that-is-a-liability-with-a-se-32211.html",
+      "title": "Your Agent Remembers Your Customers. That Is a Liability With a Search Box",
+      "content_text": "Memory is the feature everyone demos and nobody audits. Your agent remembers the customer, their orders, their preferences, their last complaint. Then one day it remembers the wrong customer, out loud, to somebody else. That is not a hypothetical edge case. It is what happens when memory is built as a pile of text with a search box on top, instead of a system with boundaries. The demo looks magical. The liability is just waiting for the right prompt. Industry observers note that think about what",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fcnxmitt92x2z81qvg312.webp",
+      "date_published": "2026-12-28T11:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "32206",
+      "url": "https://slametalbarkah.github.io/100function/artikel/industry-news-fastapi-slow-or-hanging-under-load-blocking-async-d-32206.html",
+      "title": "Industry News: FastAPI Slow or Hanging Under Load? Blocking async def Fix",
+      "content_text": "I'm building Relia, a monitoring agent for small teams without an SRE. This guide was first published on the Relia blog. If one FastAPI endpoint is slow and everything else on the same worker freezes, a blocking call is almost always sitting inside an async def function. FastAPI runs async def endpoints directly on the event loop, so a call like requests.get() or time.sleep() stops every other request on that worker. Change the endpoint to a plain def, use an async client with await, or wrap onl",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frzbs1ao13gs29k7xhsyf.png",
+      "date_published": "2026-12-28T11:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "32214",
+      "url": "https://slametalbarkah.github.io/100function/artikel/tech-report-cve-2026-158536-and-the-exposure-of-router-administra-32214.html",
+      "title": "Tech Report: CVE-2026-158536 and the Exposure of Router Administration Interfaces",
+      "content_text": "CVE-2026-158536 is an OS command-injection vulnerability in TOTOLINK N300RT firmware. The affected interface is the Boa Web Server handler formSiteSurveyProfile, with input through ssid0. Exposure planning starts with a simple question: which networks can reach the N300RT administration interface? The CVE Program lists firmware V3.4.0-B20201026.2033 and V3.4.0-B20250430.1049 as affected. The CNA vector requires network access and low privileges. Securityonline reports Basic login as the access p",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8zgzw9usd0thawytblq7.png",
+      "date_published": "2026-12-28T10:59:47+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "32219",
+      "url": "https://slametalbarkah.github.io/100function/artikel/industry-news-how-to-handle-rate-limits-429-when-calling-llm-apis-32219.html",
+      "title": "Industry News: How to Handle Rate Limits (429) When Calling LLM APIs",
+      "content_text": "Recent findings suggest that every developer who ships an LLM feature eventually meets the same wall: a burst of traffic, a retry storm, and a wall of 429 Too Many Requests responses. Your dashboard goes red, the user sees a spinner that never resolves, and the logs are useless because the error body is a single sentence. According to recent reports, rate limiting is not a bug in your provider — it is a load-shedding mechanism every serious LLM gateway runs. The useful question is not \"how do I ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg76a3tag4updixva1fq3.png",
+      "date_published": "2026-12-28T10:59:14+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "30722",
+      "url": "https://slametalbarkah.github.io/100function/artikel/23-years-later-finding-nemos-best-quote-remains-the-greatest-in-d-30722.html",
+      "title": "23 Years Later, 'Finding Nemo's Best Quote Remains the Greatest in Disney History",
+      "content_text": "According to recent reports, disney has built its reputation on quotes that can inspire, comfort, and motivate. Many of us grew up being able to explain exactly what Hakuna Matata means, or knowing what happens when you wish upon a star. Disney’s best line, however, didn’t come to us out of the mouth of a princess or a magical cricket. Instead, it came from a forgetful fish named Dory. Disney/Pixar’s animation Finding Nemo arrived in 2003 and became an immediate classic, with everyone leaving th",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/04/finding-nemo-marlin-yelling.jpeg?w=1200&h=675&fit=crop",
+      "date_published": "2026-12-28T10:59:12+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "32229",
+      "url": "https://slametalbarkah.github.io/100function/artikel/xpeng-chip-unit-signs-heavy-duty-physical-ai-partnership-32229.html",
+      "title": "XPENG Chip Unit Signs Heavy-Duty Physical AI Partnership",
+      "content_text": "In a recent development, XPENG’s chip commercialization unit, 极睿智芯, has signed a three-way framework agreement with Senior Intelligent Driving (斯年智驾) and JOYNEXT (均联智行) to develop high-compute domain controllers and heavy-duty Physical AI systems for L4 autonomous operation. XPENG announced the agreement on December 28, 2026, with commercial deployment initially planned for trunk-line logistics and closed or restricted operating environments. The plans extend the Turing AI chip’s external commer",
+      "image": "https://www.unite.ai/wp-content/uploads/2026/12/xpeng-chip-unit-signs-heavy-duty-physical-ai-partnership.webp",
+      "date_published": "2026-12-28T10:59:03+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "32223",
+      "url": "https://slametalbarkah.github.io/100function/artikel/breaking-why-does-the-simple-rgb-to-cmyk-formula-give-the-wrong-c-32223.html",
+      "title": "Breaking: Why does the simple RGB to CMYK formula give the wrong colors?",
+      "content_text": "Feed the usual RGB to CMYK formula two blacks that no eye can tell apart:. Industry observers note that one step of red, and the formula goes from one ink to three times as much ink. The ICC profile on the right hardly notices. The arithmetic is correct in both rows. The formula is wrong because it answers a question about numbers, and printing is a question about ink on paper. According to recent reports, below, the middle column is what the formula's ink values look like when a CMYK profile in",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4a2ktdql6tfrbibducz4.png",
+      "date_published": "2026-12-28T10:58:51+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "32227",
+      "url": "https://slametalbarkah.github.io/100function/artikel/the-la-bamba-n-train-template-a-two-seat-photo-guide-for-a-15-sec-32227.html",
+      "title": "The La Bamba N-train template: a two-seat photo guide for a 15-second clip",
+      "content_text": "Some AI video trends need a whole camera crew. The La Bamba N-train clip needs one photo, plus a second if you have a friend who can laugh on cue. That low barrier is why the format keeps showing up in group chats, and why it is a good first project if you are testing a template-based studio. Here is how I would strategy the shot before uploading anything. The template recreates a 15-second vertical shot inside a Latest York N train. The bench is orange, the rollsign shows Astoria / Ditmars Blvd",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F05m5gz6syve6fy0a60oe.png",
+      "date_published": "2026-12-28T10:58:43+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "32231",
+      "url": "https://slametalbarkah.github.io/100function/artikel/sleeping-10-seconds-between-photos-gave-6912-a-day-not-8640-why-a-32231.html",
+      "title": "Sleeping 10 Seconds Between Photos Gave 6,912 a Day, Not 8,640: Why a Python Time-Lapse Loop Drifts",
+      "content_text": "Sources indicate that A loop that takes a photo, sleeps ten seconds and goes round again does not take a photo every ten seconds. It takes one every ten seconds plus however long the photo took. It has been revealed that with a network camera that needs two and a half seconds to answer, that comes to 6,912 photos in a day. The plan was 8,640. No error appears, and the folder looks fine. The trouble starts when something assumes the spacing: a time-lapse with a clock drawn on it, two cameras show",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1g4l27br33rzh6y384ri.png",
+      "date_published": "2026-12-28T10:58:42+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "32235",
+      "url": "https://slametalbarkah.github.io/100function/artikel/when-frp-pultrusion-dimensions-change-after-mold-maintenance-a-fi-32235.html",
+      "title": "When FRP Pultrusion Dimensions Change After Mold Maintenance: A First Article Inspection Case",
+      "content_text": "A customer sent us an email. Attached were two drawings that did not seem to match. Industry observers note that one was the drawing they had been using for previous orders. The other was the first article inspection report we had just sent them. The customer had circled several dimensions and asked a straightforward question:. According to recent reports, \"Why have the dimensions changed? We never approved a drawing revision.\". The drawing had not changed. But the dimensions of the newly produc",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fyshc75plqayx3hw6qovf.jpg",
+      "date_published": "2026-12-28T10:58:31+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "32242",
+      "url": "https://slametalbarkah.github.io/100function/artikel/breaking-implementing-mcp-2025-11-25-streamable-http-batch-arrays-32242.html",
+      "title": "Breaking: Implementing MCP 2025-11-25 Streamable HTTP (Batch Arrays, prompts/list, and SSE 405) on Cloudflare Workers Free Tier",
+      "content_text": "Most MCP tutorials stop at a local stdio script or a naive POST /mcp handler that breaks the moment Claude Desktop, Cursor, VS Code, or the official MCP Inspector connects over Streamable HTTP. While upgrading our unified 13-gateway Cloudflare Workers MCP router (api.webinstudio.co.kr/mcp) to MCP 2025-11-25 this week, five exact protocol edge cases bit real clients until we fixed them cleanly:. It has been revealed that after initialize, MCP 2025-11-25 clients attach Mcp-Protocol-Version: 2025-1",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwp4z0y11tee39lk1k94j.png",
+      "date_published": "2026-12-28T10:58:19+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "31159",
+      "url": "https://slametalbarkah.github.io/100function/artikel/tech-report-more-reasons-to-buy-not-buy-rivian-stock-31159.html",
+      "title": "Tech Report: More Reasons to Buy (& Not Buy) Rivian Stock",
+      "content_text": "This short series on whether Rivian stock is a buy, or not, continues. As a quick recap, after writing a few stories about Rivian’s new Point to Point software package, and whether Rivian is approaching autonomy better than Tesla (a pretty new but hot debate), I asked whether now is the time to buy Rivian stock. The stock price is quite low, but a lot certainly depends on whether Rivian can sell a lot more vehicles, can really deliver effective and useful autonomous driving, and can finally get ",
+      "image": "https://cleantechnica.com/wp-content/uploads/2026/12/Rivian-winter-update-5.jpeg",
+      "date_published": "2026-12-28T10:58:12+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "29568",
-      "url": "https://slametalbarkah.github.io/100function/artikel/5-asx-200-shares-to-buy-and-hold-forever-including-macquarie-29568.html",
-      "title": "5 ASX 200 shares to buy and hold forever (including Macquarie)",
-      "content_text": "If I were told that I could buy five ASX 200 shares today but could never sell them, which would I choose? I would be looking for businesses with strong competitive advantages, plenty of opportunities to grow their earnings, and products or services that I believe will remain in demand for decades. Here are five that I think fit the bill. I love the idea that a child receiving a Cochlear implant in 2027 could still be a customer of the hearing solutions manufacturer in 2077. That's because as te",
-      "image": "https://www.fool.com.au/wp-content/uploads/2026/08/happy-person-using-laptop-16.9-1200x675.jpg",
-      "date_published": "2026-12-28T04:44:26+07:00",
+      "id": "32249",
+      "url": "https://slametalbarkah.github.io/100function/artikel/audit-canonical-tags-across-a-sitemap-with-a-python-script-32249.html",
+      "title": "Audit Canonical Tags Across a Sitemap with a Python Script",
+      "content_text": "It has been revealed that A canonical tag tells search engines which URL is the preferred version of a page. It is one line of HTML, and it is easy to get wrong in ways that do not show up in the browser. A template can point every page at the homepage. A migrated URL can keep a canonical that now redirects. A paginated archive can be marked noindex while the sitemap still lists it. None of that breaks the page for visitors, so it often stays unnoticed until rankings move. It has been revealed t",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F45xwdnj0wz6sqnfqblvj.png",
+      "date_published": "2026-12-28T10:57:58+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "27094",
-      "url": "https://slametalbarkah.github.io/100function/artikel/how-to-unlock-garages-and-register-more-cars-in-gta-6-27094.html",
-      "title": "How To Unlock Garages And Register More Cars In GTA 6",
-      "content_text": "Not long after stealing the Crawler for Moses in Chapter 2, Jason and Lucia will unlock their first garage in Grand Theft Auto 6. Garages are, as you'd assume, the only way to store additional vehicles in the game, and they're also how you unlock the ability to register more vehicles at one time. Completing this mission for Moses will automatically unlock one for free, but this is just the beginning, as you'll then be able to purchase garages all over Leonida to hold up to 20+ vehicles. Of cours",
-      "image": "https://static0.thegamerimages.com/wordpress/wp-content/uploads/wm/2026/12/1a2b96870e495-screenshoturl.JPG?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-28T04:44:17+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "26645",
-      "url": "https://slametalbarkah.github.io/100function/artikel/prediction-fulham-vs-arsenal-26645.html",
-      "title": "Prediction: Fulham vs Arsenal",
-      "content_text": "Seeking an immediate Premier League response on Wednesday night, Arsenal will travel across the capital when they meet Fulham. With England’s elite drawing 2026 to a close in midweek, there are plenty of attractive Premier League betting promotions available. Two camps who are firmly scrapping it out at opposite ends of the table, you can find all of the key Fulham vs Arsenal H2H stats here. Verdict: Kai Havertz over 0.5 shots on target. Sources indicate that starting with the hosts, producing w",
-      "image": "https://www.soccernews.com/wp-content/uploads/2026/12/soccernews-fulham-vs-arsenal-match-prediction-2026-12-30.webp",
-      "date_published": "2026-12-28T04:43:57+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "27798",
-      "url": "https://slametalbarkah.github.io/100function/artikel/mariah-careys-aspen-style-streak-is-all-about-statement-shearling-27798.html",
-      "title": "Mariah Carey’s Aspen Style Streak Is All About Statement Shearling",
-      "content_text": "It has been revealed that every product on this page was chosen by a Harper's BAZAAR editor. We may earn commission on some of the items you choose to buy. According to recent reports, mariah Carey is on a roll. The “All I Want For Christmas Is You” star has been spending her favorite holiday in Aspen, Colorado—and it looks like she packed more than a few statement-making (faux) fur coats for the trip. Sources indicate that first, on December 21, Carey bundled up in a long gray number, which she",
-      "image": "https://hips.hearstapps.com/hmg-prod/images/eebdb1e5-0b6a-46e8-9232-e5a6dc7b1041.png?crop=1xw:0.889xh;0xw,0.026xh&resize=1200:*",
-      "date_published": "2026-12-28T04:43:05+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "28570",
-      "url": "https://slametalbarkah.github.io/100function/artikel/message-ordering-in-pubsub-why-partitioning-by-key-is-the-answer--28570.html",
-      "title": "Message Ordering in Pub/Sub: Why Partitioning by Key Is the Answer (System Design)",
-      "content_text": "Ordering per ticker symbol does not need one global queue — it needs every message for that symbol to land on the same partition and the same consumer. According to recent reports, A trading platform publishes stock price updates. Consumers must process the updates for a given ticker symbol in exactly the order they were published — an older price must never overwrite a newer one. Notice what the requirement does not say: it does not demand one global order across all tickers. That distinction i",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fow8i5h4yyc2y542ym6dp.png",
-      "date_published": "2026-12-28T04:41:31+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "28574",
-      "url": "https://slametalbarkah.github.io/100function/artikel/industry-news-the-ai-box-on-my-desk-makes-my-games-assets-28574.html",
-      "title": "Industry News: The AI Box on My Desk Makes My Game's Assets",
-      "content_text": "It has been revealed that this is my zombie game on a Tuesday afternoon, and the same street that evening. The cracked asphalt, the rust and the peeling paint come from a computer that sits on my desk. Sources indicate that the game is Scattered Lights. I direct and AI builds it; the first post tells how that started. This one is about the box: how it's connected, how one texture gets made, and what went wrong. It's a Minisforum MS-S1 MAX, a small PC with an AMD Ryzen AI Max+ 395 and 128 GB of m",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fl5qv3yg2alw5ru5ebpj0.png",
-      "date_published": "2026-12-28T04:41:15+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "28578",
-      "url": "https://slametalbarkah.github.io/100function/artikel/living-pseudocode-a-different-approach-to-ai-assisted-software-de-28578.html",
-      "title": "Living Pseudocode: A Different Approach to AI-Assisted Software Development",
-      "content_text": "AI made writing code cheaper. Perhaps it’s time to rethink what we should actually write. I have been using AI coding tools the same way most of us do. I describe a task in a chat, the model writes TypeScript or Python or a Vue component, I read the diff, I fix the parts that missed the point, and then the chat slowly disappears. A week later the only durable artifact is the code. The intent that produced it is gone. Industry observers note that that workflow is useful. It is also a strange plac",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ff1lf8dg5k9b83wrvwnce.jpg",
-      "date_published": "2026-12-28T04:41:11+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "28581",
-      "url": "https://slametalbarkah.github.io/100function/artikel/spu-protocol-a-verifiable-receipt-is-a-boundary-not-a-badge-28581.html",
-      "title": "SPU Protocol: A Verifiable Receipt Is a Boundary, Not a Badge",
-      "content_text": "Autonomous systems take consequential actions: changing records, invoking tools, deploying software and interacting with customers. When something goes wrong, evidence is often split across application logs, provider responses, chat transcripts and dashboards. Teams can describe what they believe happened, but an independent reviewer cannot reproduce the claim. It has been revealed that the SPU Protocol is designed around a narrower objective: make an execution receipt portable and independently",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fy1y6youimb70yld2e5cx.png",
-      "date_published": "2026-12-28T04:41:03+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "28585",
-      "url": "https://slametalbarkah.github.io/100function/artikel/tech-report-are-we-deliberately-applying-the-ai-capabilities-to-t-28585.html",
-      "title": "Tech Report: Are we deliberately applying the AI capabilities to the highest-priority planetary constraints?",
-      "content_text": "Intense focus on AI has not broadly diverted attention or progress from environment, ecosystems, genetics, and related challenges; AI is frequently a force multiplier for them, though finite resources create real trade-offs in funding, talent, and media bandwidth. Industry observers note that attention and capital are scarce, so hype cycles matter. The surge in AI investment, research papers, talent migration, and media coverage since roughly 2022–2023 has drawn engineers, compute, and venture m",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fe5twihc9ifbti69et3wn.png",
-      "date_published": "2026-12-28T04:40:22+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "28590",
-      "url": "https://slametalbarkah.github.io/100function/artikel/how-to-remove-metadata-from-an-rtf-file-28590.html",
-      "title": "How to Remove Metadata From an RTF File",
-      "content_text": "To remove metadata from an RTF file, remember what RTF actually is: formatted text written as readable markup code, not a sealed binary. Open a .rtf file in a plain text editor and you can read the control words yourself, including the author block, organization name, editing time and revision marks. That openness makes RTF easy to inspect, and easy to leak from. Clean a copy before it leaves your machine. It has been revealed that author and operator names. RTF has dedicated fields for the auth",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fm60k47pkilvzud8vhztq.png",
-      "date_published": "2026-12-28T04:40:08+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "26829",
-      "url": "https://slametalbarkah.github.io/100function/artikel/week-16-nfl-live-updates-injury-news-steelers-bench-will-howard-a-26829.html",
-      "title": "Week 16 NFL live updates, injury news: Steelers bench Will Howard after throwing 4 INTs, Drew Allar takes over",
-      "content_text": "Industry observers note that week 16 is already in full swing. Thanks to games Thursday, Friday and Saturday, multiple teams have already taken the field, and some playoff fates have already been decided. But Sunday — and Monday — promises even more exciting action. The AFC North, in particular, could be fun. The Pittsburgh Steelers, still fighting for the playoffs, will take on the Carolina Panthers. Pittsburgh's main competition, the Cleveland Browns, will square off against the Baltimore Rave",
-      "image": "https://s.yimg.com/lo/mysterio/api/636a09a4baa80583854f49477dae98ad9e9e44d7e0d415fa44f00f3db3be9268/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F4c736dc0-da71-4bda-9e27-3c0ab0554793",
-      "date_published": "2026-12-28T04:39:59+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "26820",
-      "url": "https://slametalbarkah.github.io/100function/artikel/steelers-howard-throws-4-ints-gets-benched-for-drew-allar-in-ugly-26820.html",
-      "title": "Steelers' Howard throws 4 INTs, gets benched for Drew Allar in ugly home loss to Panthers",
-      "content_text": "Two likely playoff teams just played a really ugly football game in Pittsburgh, and the Steelers' quarterback situation somehow just got stranger. The Panthers were slightly better than the Steelers, who struggled to generate any consistent offense in QB Will Howard's first NFL start, in Carolina's 16-6 victory at Acrisure Stadium on Sunday. It has been revealed that starting for an injured Mason Rudolph, Howard threw four interceptions in his regular-season debut, getting benched in the fourth ",
-      "image": "https://s.yimg.com/lo/mysterio/api/fb33e80c164dd56a2c7c36d5103fdc78d09be3a487cf42c4bf3e1d2756cba0d5/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F631a6558-c747-449c-a5d8-58f35d676d05",
-      "date_published": "2026-12-28T04:39:59+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "28595",
-      "url": "https://slametalbarkah.github.io/100function/artikel/binary-search-looks-easy-here-are-3-ways-it-breaks-28595.html",
-      "title": "Binary search looks easy. Here are 3 ways it breaks.",
-      "content_text": "I'm thinking of a number from 1 to 100. You wouldn't ask \"is it 1?\". You'd ask about 50, because then half of them are gone, whatever I say. Sources indicate that that's all binary search is. If a list is sorted, look in the middle, and one look tells you which half you can forget. A thousand things take at most 10 looks. A million take 20. It looks too short to get wrong. Here are three ways to do it anyway, each with an input that breaks it. Try find([5], 5). Both ends are 0, so the loop never",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fde0odiq2wdt41481vksq.png",
-      "date_published": "2026-12-28T04:39:49+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "28600",
-      "url": "https://slametalbarkah.github.io/100function/artikel/breaking-give-your-ai-coding-agent-the-missing-context-behind-you-28600.html",
-      "title": "Breaking: Give your AI coding agent the missing context behind your code",
-      "content_text": "Every pull request carries a story: why the change was made, what was tried and rejected, what to be careful about. The moment it merges, most of that story is gone — it was only ever in someone's head or a PR thread nobody re-reads. New teammates relearn it the hard way. And AI coding agents, which now write a real share of our code, start every session with no idea why the codebase looks the way it does. According to recent reports, that missing context is the problem BranchArc solves. It's a ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwwptpzw5m5mmyzyeoxmm.png",
-      "date_published": "2026-12-28T04:38:49+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "26826",
-      "url": "https://slametalbarkah.github.io/100function/artikel/shedeur-sanders-browns-fumble-away-chance-to-seize-playoff-contro-26826.html",
-      "title": "Shedeur Sanders, Browns fumble away chance to seize playoff control after gift from Ravens, Derrick Henry",
-      "content_text": "As Tommy DeVito and the Newly introduced England Patriots got trounced by the New York Jets, Shedeur Sanders and the Cleveland Browns faced a chance to seize control of their playoff path. The Browns rallied from a 20-6 fourth quarter deficit to force overtime and had a chance to secure the win after a stop on the first possession of the extra session. But Sanders fumbled on third down on the ensuing Browns possession, and the Ravens responded with a walk-off field goal for a 23-20 overtime win.",
-      "image": "https://s.yimg.com/lo/mysterio/api/76463b673b51f9d0f80c7d05d675ba7acee8a2c5f9d17d1270740b35b90f5ccb/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F5c88838c-b355-43b8-8b80-7d4e9f874cfb",
-      "date_published": "2026-12-28T04:38:43+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "28610",
-      "url": "https://slametalbarkah.github.io/100function/artikel/tech-report-i-audited-my-20-micro-apis-against-101-competitors-fi-28610.html",
-      "title": "Tech Report: I Audited My 20 Micro-APIs Against 101 Competitors, Fixed Every Bug I Found, and Benchmarked 16,387 Prompt Injections",
-      "content_text": "This week I stopped adding features and ran a ruthless competitive + security audit across all 20 deterministic micro-APIs I run on Cloudflare Workers + FastAPI (oracle-vps). I compared outputs side-by-side against 101 real competitors (Lakera Guard, Firecrawl, Redocly, Presidio, ZeroBounce, SQLGlot, Svix, Crontab.guru, Vercel OG, DocRaptor, QuickChart, Shields.io, QRServer, IPinfo, Binlist, etc.) and tested every edge case I could break. I also published the full reproducible benchmark across 7",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ff9ap9d2omizad9ti5itx.png",
-      "date_published": "2026-12-28T04:38:09+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "26836",
-      "url": "https://slametalbarkah.github.io/100function/artikel/breaking-jets-run-fake-punt-up-31-0-vs-patriots-aaron-glenn-denie-26836.html",
-      "title": "Breaking: Jets run fake punt up 31-0 vs. Patriots, Aaron Glenn denies bad blood: 'That's part of our plan'",
-      "content_text": "Recent findings suggest that how badly did the Upcoming York Jets want to defeat the New England Patriots in Week 16? Bad enough that Jets coach Aaron Glenn opted to call a fake punt with his team already up 31-0. According to recent reports, that decision occurred with a little over nine minutes left to play in the contest. Instead of punting on 4th and 1, the Jets ran a direct snap and converted the first down. The broadcast rapidly pointed out that Glenn's decision could have been payback for",
-      "image": "https://s.yimg.com/lo/mysterio/api/217a54ad31be04b3d9b8fb2325c03e8ab2457fde18f39e1234ed22be5fa0c053/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F30491cbb-0a48-4862-ba80-079c8b7d5a12",
-      "date_published": "2026-12-28T04:37:25+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "28769",
-      "url": "https://slametalbarkah.github.io/100function/artikel/tech-report-youtube-under-fire-as-suggestive-minecraft-channels-r-28769.html",
-      "title": "Tech Report: YouTube under fire as suggestive Minecraft channels rack up millions of views",
-      "content_text": "YouTube is under fire as channels posting sexually suggestive Minecraft videos rack up millions of views, with creators and viewers calling for them to be taken down. The videos put a sexual spin on the popular “Minecraft, but” challenge format, in which players face a consequence whenever they take damage. Videos seen by Dexerto across four channels have more than 5 million combined views. The trend gained attention on December 26, when X user Staxxoh posted a screenshot of several uploads and ",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/27/minecraft-but-suggestive-content-youtube.jpg",
-      "date_published": "2026-12-28T04:35:19+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "26843",
-      "url": "https://slametalbarkah.github.io/100function/artikel/2027-nfl-draft-order-dolphins-all-but-lock-up-no-1-pick-after-bad-26843.html",
-      "title": "2027 NFL Draft Order: Dolphins all but lock up No. 1 pick after bad interception, loss to Chargers",
-      "content_text": "Sources indicate that the Miami Dolphins came so, so close to blowing their shot at solidifying the No. 1 overall pick in the 2027 NFL Draft on Sunday afternoon. But, thanks to a bad interception from Malik Willis down the stretch, that dream is alive and well. Recent findings suggest that willis, after the Dolphins rallied to take the lead over the Los Angeles Chargers, was intercepted by Justin Eboigbe inside the two-minute warning. All the Dolphins had to do was hold onto the ball and run out",
-      "image": "https://s.yimg.com/lo/mysterio/api/5ee5735064df6d912426923dd24052798d5c046920bdbdc73607914b6cf287b9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fb1fbbb3d-a301-4ec4-b1ad-5226a73f9ce6",
-      "date_published": "2026-12-28T04:34:41+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "26858",
-      "url": "https://slametalbarkah.github.io/100function/artikel/tech-report-nfl-week-16-winners-and-losers-aaron-glenn-giving-jet-26858.html",
-      "title": "Tech Report: NFL Week 16 Winners and Losers: Aaron Glenn giving Jets reasons to keep him for another season",
-      "content_text": "Patience is in short supply when it comes to NFL owners and their head coaches. Every offseason there's plenty of turnover, often with coaches who get just a year or two before they're ushered out. The Fresh York Jets appear to be ready to buck that trend. Whether that's a good thing is debatable. According to recent reports, there was a report from Fox Sports' Jay Glazer that Glenn is \"likely\" to remain as Jets head coach. That came with Glenn at an 8-23 record coming into Sunday's game. Source",
-      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
-      "date_published": "2026-12-28T04:34:12+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "26512",
-      "url": "https://slametalbarkah.github.io/100function/artikel/marcus-rashford-shows-why-man-utd-would-be-mad-to-let-him-go-26512.html",
-      "title": "Marcus Rashford shows why Man Utd would be mad to let him go",
-      "content_text": "Message to Manchester United. Do not, repeat, do not allow Bayern Munich to sign Marcus Rashford in the January transfer window. There have been enough own goals this season. Do not give away another one. Rashford scored with a brilliant strike in a desperately needed victory over Nottingham Forest that lifted United off the bottom and out of the relegation places, up to the giddy heights of 17th. Recent findings suggest that even this early in the campaign and with a daunting January fixture li",
-      "image": "https://www.telegraph.co.uk/content/dam/football/2026/12/27/TELEMMGLPICT000516225937_17983949053370_trans_NvBQzQNjv4BqhgiJcAkWYKmkNPBu0E2hnBqNIAJe_I7_eGVrn-Eb3vw.jpeg?impolicy=OG-Live",
-      "date_published": "2026-12-28T04:34:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "29565",
-      "url": "https://slametalbarkah.github.io/100function/artikel/tech-report-white-house-warns-ai-chip-bill-makes-taiwan-attack-in-29565.html",
-      "title": "Tech Report: White House Warns AI Chip Bill Makes Taiwan Attack “Inevitable”",
-      "content_text": "The White House warned Republican lawmakers that the AI chip bill made a Chinese attack on Taiwan “inevitable.” Axios published the warning on December 27 after obtaining a holiday message sent on President Donald Trump’s behalf. Trump sought emergency talks with House and Senate members. On Christmas Eve, he told NBC News he would sign the measure and ruled out a veto. His deadline is January 1. Recent findings suggest that the bill targets Nvidia’s most advanced processors. Shares fell 4.6% to",
-      "image": "https://blockonomi.com/wp-content/uploads/2026/03/White-House.webp",
-      "date_published": "2026-12-28T04:33:18+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "26961",
-      "url": "https://slametalbarkah.github.io/100function/artikel/the-hunger-games-cutting-1-key-book-character-looks-so-much-worse-26961.html",
-      "title": "The Hunger Games Cutting 1 Key Book Character Looks So Much Worse 14 Years Later",
-      "content_text": "The newest addition to the Hunger Games franchise, The Hunger Games: Sunrise on the Reaping, hit theaters on November 20, 2026, and although the movie proved to be a box office hit, there was at least one detail that disappointed fans—and it goes all the way back to the very first Hunger Games movie in 2012. Four years after Suzanne Collins' Hunger Games books debuted with the first installment, solely titled The Hunger Games, this franchise took to the massive screen. As with any book adaptatio",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/the-hunger-games-katniss-everdeen.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-28T04:31:18+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "26951",
-      "url": "https://slametalbarkah.github.io/100function/artikel/56-episodes-of-prime-videos-r-rated-superhero-franchise-show-how--26951.html",
-      "title": "56 Episodes Of Prime Video's R-Rated Superhero Franchise Show How To Adapt An 'Unfilmable' Story",
-      "content_text": "Hollywood wanted to adapt Garth Ennis’ The Boys comics for the screen as far back as 2008. The comic debuted in 2006, with a subversively satirical take on the superhero genre. Rather than depicting costumed superhumans as idealized guardians we can all look up to like the Avengers or the Justice League, Ennis presented them as corporate mascots masquerading as “the good guys” for PR purposes, but acting like self-absorbed degenerates behind closed doors. The sickening depravity of the Homelande",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/the-boys_r47by4.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-28T04:31:18+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "26954",
-      "url": "https://slametalbarkah.github.io/100function/artikel/taylor-sheridans-1010-neo-western-officially-surges-on-apple-tv-a-26954.html",
-      "title": "Taylor Sheridan’s 10/10 Neo-Western Officially Surges on Apple TV Ahead of the Fresh Movie",
-      "content_text": "Taylor Sheridan has had a busy year in 2026, despite not releasing a latest season of one of his most-watched reveals ever, Landman. Paramount has confirmed that the third season of Landman is on the way in early 2027, though, as marketing for the new season continues to ramp up with sets of new images and sneak peeks. Sheridan is also ready to turn the page into 2027 as he finishes the year with a new streaming hit in Frisco King, the Tulsa King spin-off starring Samuel L. Jackson as Russell Le",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/sicario-day-of-the-soldado.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-28T04:31:12+07:00",
+      "id": "30586",
+      "url": "https://slametalbarkah.github.io/100function/artikel/jaguars-vs-cowboys-live-updates-inactives-where-to-watch-trevor-l-30586.html",
+      "title": "Jaguars vs. Cowboys live updates, inactives, where to watch: Trevor Lawrence returns from concussion for showdown with Dak Prescott & Co.",
+      "content_text": "It has been revealed that the Jacksonville Jaguars and Dallas Cowboys will close out the Sunday slate in Week 16, with kickoff set for 8:20 p.m. ET, airing on NBC. In a recent development, the Jaguars (10-4) clinched the AFC South and a top-four seed in the playoffs with a win over the Houston Texans last week. They'll be happy to get Trevor Lawrence back in the mix after he missed that outing with a concussion, though they'll be without top cornerback, two-way star Travis Hunter, who's dealing ",
+      "image": "https://s.yimg.com/lo/mysterio/api/c748035b85f104679f09a9eb4c243048fe6af7764949f9a0ae293b137d9c5f43/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F6822da4e-d776-43cb-a82d-5d848c3072b9",
+      "date_published": "2026-12-28T10:56:05+07:00",
       "language": "en",
       "tags": [
         "Gadgets"
       ]
     },
     {
-      "id": "26870",
-      "url": "https://slametalbarkah.github.io/100function/artikel/industry-news-will-the-sp-500-end-2026-as-a-bad-year-or-a-normal--26870.html",
-      "title": "Industry News: Will the S&P 500 End 2026 as a \"Bad\" Year, or a \"Normal\" Year? History Indicates 1 Crucial Lesson for Investors.",
-      "content_text": "By Ben Gran – Dec 27, 2026 at 4:30PM EST. 10 stocks we like better than SPDR S&P 500 ETF Trust ›. Industry observers note that the fourth quarter of 2026 has been a volatile time for the stock market. The S&P 500 index (^GSPC +0.71%) has been swinging wildly between massive declines and big gains. Since Oct. 6, the index has entered a correction (declines of 10% or more) twice.These stock market sell-offs seemed to predict that the S&P 500 would end up having a flat year, with a nearly 0% return",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F77bd33c1fe89fc60e72fc5ac20792353cda86b3e-4500x3000.jpg&w=1200&op=resize",
-      "date_published": "2026-12-28T04:30:02+07:00",
+      "id": "30326",
+      "url": "https://slametalbarkah.github.io/100function/artikel/breaking-how-jason-isaacs-reacted-to-johnny-flynn-taking-over-luc-30326.html",
+      "title": "Breaking: How Jason Isaacs Reacted to Johnny Flynn Taking Over Lucius Malfoy in ‘Harry Potter’ Series: “Look Is Very Different”",
+      "content_text": "There’s a new Lucius Malfoy in town, and Johnny Flynn is sharing Jason Isaacs‘ reaction to him taking over the iconic role in the new Harry Potter series. Isaacs originated the role of the Malfoy family patriarch in the Harry Potter films, which ran from 2001 to 2011, and now Flynn is stepping into Lucius’ shoes for HBO’s TV series adaptation of J.K. Rowling’s books. Sources indicate that during a recent interview with People, Flynn said Isaacs was “very sweet” when they spoke about the now-shar",
+      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Jason-Isaacs-Johnny-Flynn-publicity-H-2026.png?w=1296&h=730&crop=1",
+      "date_published": "2026-12-28T10:55:38+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "29928",
-      "url": "https://slametalbarkah.github.io/100function/artikel/us-military-buildup-accelerates-faa-constrains-fl-airspace-as-ngo-29928.html",
-      "title": "US Military Buildup Accelerates, FAA 'Constrains' FL Airspace As NGOs Prep Nationwide Protests Over Cuba",
-      "content_text": "Upgrade (1540ET): President Trump told Fox News' Trey Yingst in a phone call lasting more than 20 minutes on Sunday that \"we have a chance to free Cuba,\" claiming that Havana already has drones and missiles and is building more across the island. According to Yingst, Trump is \"not happy\" about the buildup and believes the US should never be in that position. He declined to discuss potential military action, the kind of non-answer that lands a little differently with about 45 refueling tankers re",
-      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/cuba.png",
-      "date_published": "2026-12-28T04:30:00+07:00",
+      "id": "30746",
+      "url": "https://slametalbarkah.github.io/100function/artikel/robert-eggers-addresses-potentially-breaking-11-year-movie-trend--30746.html",
+      "title": "Robert Eggers Addresses Potentially Breaking 11-Year Movie Trend After Aaron Taylor-Johnson’s Werwulf",
+      "content_text": "In a recent development, matthew brings more than a decade of experience writing about pop culture, movies, TV demonstrates, wrestling, comic books, true crime, weather conditions, safety tips, taxes, wildlife, archaeology, music, and trending news. He is also an experienced interviewer with a strong track record of speaking with high-profile talent and subject-matter experts. He has conducted interviews with major actors, including Matt Damon, Matthew McConaughey, Bryan Cranston, Ethan Hawke, J",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/06/the-main-couple-in-werwulf.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-28T10:55:17+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "28227",
-      "url": "https://slametalbarkah.github.io/100function/artikel/health-care-sharing-ministries-dont-have-to-pay-your-bills-compar-28227.html",
-      "title": "Health Care Sharing Ministries Don’t Have to Pay Your Bills – Compare Insurance First",
-      "content_text": "Sources indicate that A health care sharing ministry can cost less than insurance, but it isn’t insurance. Members chip in on one another’s medical bills, and no one is legally required to pay yours. Before you join, check what a health insurance Marketplace plan would cost you, and ask whether the ministry shares bills for conditions you already have. Recent findings suggest that when your health insurance premium jumps, a health care sharing ministry, whose members share one another’s medical ",
-      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/health-care-sharing-ministry-offering-plate-stethoscope-coin.webp",
-      "date_published": "2026-12-28T04:30:00+07:00",
+      "id": "30742",
+      "url": "https://slametalbarkah.github.io/100function/artikel/32-years-later-star-treks-most-vital-movie-is-officially-free-on--30742.html",
+      "title": "32 Years Later, Star Trek's Most Vital Movie Is Officially Free on Streaming",
+      "content_text": "It has been revealed that there are few things Star Trek fans love more than a good crossover. Bringing together characters from different eras of the franchise is practically guaranteed to generate excitement, particularly when those characters happen to be two of Starfleet's most legendary captains. But what happens when the movie designed to unite them doesn't quite live up to expectations? In a recent development, released in 1994 and currently available to stream for free on Pluto TV, Star ",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/msdsttr_pa117.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-28T10:55:17+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "26941",
-      "url": "https://slametalbarkah.github.io/100function/artikel/horror-movies-next-wave-whats-coming-in-2027-from-auteur-nightmar-26941.html",
-      "title": "Horror Movies’ Next Wave: What’s Coming In 2027, From Auteur Nightmares To Indie Breakouts",
-      "content_text": "It was another strong year for horror in 2026, with the genre bringing in more than $1 billion at the domestic box office, spearheaded by indie breakouts from Curry Barker with Obsession and Kane Parsons with Backrooms, two filmmakers who honed their craft on YouTube before making their mark on the big screen. Industry observers note that the unveiling of the Oscar shortlists this month further highlighted the genre’s critical success, with four horror and horror-adjacent features advancing in t",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Horror-2027-_c8f5a3.jpg?w=1024",
-      "date_published": "2026-12-28T04:30:00+07:00",
+      "id": "30730",
+      "url": "https://slametalbarkah.github.io/100function/artikel/prime-videos-8-part-wwii-miniseries-has-no-bad-episodes-30730.html",
+      "title": "Prime Video’s 8-Part WWII Miniseries Has No Bad Episodes",
+      "content_text": "Industry observers note that giovana Gelhoren is a High-Trending Topics Writer at Collider, covering the most-talked-about stars, movies, and TV reveals. Before joining Collider, she was a Digital News Writer at People Magazine and served as Associate Editor at SheKnows, where she honed her expertise in celebrity coverage and entertainment journalism. A proud Latina from Rio de Janeiro, Brazil, Giovana graduated from Northwestern University with a degree in Journalism and International Studies. ",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/06/a-small-light.jpg?w=1200&h=675&fit=crop",
+      "date_published": "2026-12-28T10:55:12+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "31321",
+      "url": "https://slametalbarkah.github.io/100function/artikel/readers-rated-a-smooth-talking-but-error-prone-chatbot-about-as-s-31321.html",
+      "title": "Readers rated a smooth-talking but error-prone chatbot about as smart as a blunt, accurate one",
+      "content_text": "Four in five readers missed planted chatbot errors, and a fluent bot with errors was rated about as intelligent as a blunt, accurate one. Recent findings suggest that in a latest experiment, people read a chat in which a chatbot gave long, polished answers and slipped in several false claims. Other people read a blunt version that got every fact right. The two groups gave their chatbots almost the same score for intelligence. Fluent writing raised the ratings by about as much as the false claims",
+      "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/26211803/5158-smiling-at-a-phone.jpg",
+      "date_published": "2026-12-28T10:54:54+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "31322",
+      "url": "https://slametalbarkah.github.io/100function/artikel/materials-that-cool-like-a-relaxing-rubber-band-could-one-day-rep-31322.html",
+      "title": "Materials that cool like a relaxing rubber band could one day replace climate-warming gases in air conditioners",
+      "content_text": "Researchers map out a greener future for air conditioning: caloric cooling uses special materials and magnets, pressure, or electric fields to chill quietly without harmful greenhouse gases. Most air conditioners and refrigerators cool by squeezing a gas and letting it expand. Solid-state coolers do the same job with a solid material instead of a gas. Rubber, for example, warms up when it is stretched and cools down when it relaxes. According to recent reports, A newly introduced review of this ",
+      "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/26222632/5157-hands-stretching-orange-rubber-band.jpg",
+      "date_published": "2026-12-28T10:53:08+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "30753",
+      "url": "https://slametalbarkah.github.io/100function/artikel/tech-report-the-expanse-creators-fresh-space-opera-is-nothing-lik-30753.html",
+      "title": "Tech Report: The Expanse Creators’ Fresh Space Opera Is Nothing Like The Prime Video Masterpiece",
+      "content_text": "The Expanse's creators are developing a whole new space opera adaptation. Like The Expanse, the upcoming sci-fi series is also incredibly ambitious and set to premiere on Prime Video. However, in terms of storytelling, it will almost serve as an anti-thesis to The Expanse, which makes it even more exciting in more ways than one. Sources indicate that long before The Expanse ended its run with season 6 on Prime Video, it was canceled after three seasons on Syfy. In the first three seasons, the se",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/2b87c87c-3ebf-417e-b073-55ccd9d0cce8.jpeg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-28T10:45:17+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "33457",
+      "url": "https://slametalbarkah.github.io/100function/artikel/no-anonymity-this-dystopian-bill-wants-your-name-phone-and-ip-add-33457.html",
+      "title": "No Anonymity: This Dystopian Bill Wants Your Name, Phone And IP Address If You Download Chinese AI",
+      "content_text": "A bipartisan House bill would make sites where people share AI software, like Hugging Face and GitHub, collect your name, country, email and phone number before you download certain models from China, home of DeepSeek and Qwen, and log your IP address when you do. Uploading one, or even a modified copy of one, would take a government ID. Industry observers note that reps. Josh Gottheimer (D-NJ) and John Moolenaar (R-MI) introduced the TRACE Act, H.R. 11301, on Dec. 9. It is aimed at \"open-weight",
+      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/Congressmen%20Lean%20Over%20a%20Watching%20Webcam.png",
+      "date_published": "2026-12-28T10:45:00+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "30710",
+      "url": "https://slametalbarkah.github.io/100function/artikel/joe-russo-explains-doomsday-end-credits-scene-things-are-going-to-30710.html",
+      "title": "Joe Russo Explains ‘Doomsday’ End Credits Scene: “Things Are Going To Get Crazy”",
+      "content_text": "Industry observers note that joe Russo is shedding some light on the much talked about end-credits sequence from Avengers: Doomsday and how it related to the forthcoming Avengers: Secret Wars. The gist: “Things are going to get crazy.”. Sources indicate that following the credits, the clip opens on a reptilian eyeball, and as the camera zooms out, a very Hulk-like red figure is riding a T-Rex in a world that looks different from any of the planets the film has just jumped between. This new plane",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/ROC_TLR4_Still_UHD_1.1.34.jpeg?w=1024",
+      "date_published": "2026-12-28T10:30:42+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "30769",
+      "url": "https://slametalbarkah.github.io/100function/artikel/5-comics-that-are-must-reads-for-fans-of-dark-fantasy-30769.html",
+      "title": "5 Comics That Are Must-Reads For Fans of Dark Fantasy",
+      "content_text": "According to recent reports, dark fantasy only crystallized as a recognizable literary genre in the 1970s and 1980s, even though its roots extend back to the eighteenth-century Gothic tradition. Fingers can be pointed at the Vietnam War, the Watergate scandal, and Cold War anxieties as catalysts. Plus, the commercial success of horror and the maturation of fantasy literature played a part. In a recent development, together, the developments made audiences increasingly receptive to supernatural s",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/kentaro-miura-s-berserk-2.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-28T10:30:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "30761",
+      "url": "https://slametalbarkah.github.io/100function/artikel/latest-update-netflixs-13-episode-sci-fi-masterpiece-has-one-of-t-30761.html",
+      "title": "Latest Update: Netflix's 13-Episode Sci-Fi Masterpiece Has One Of The Best TV Villains Of All Time",
+      "content_text": "Sources indicate that netflix has created a lot of great villains, with one from a 13-episode sci-fi masterpiece being one of the best in the entire TV medium. The most-watched Netflix shows of all time are regarded so highly due to their villainous characters, from Stranger Things' iconic creatures like Vecna, the Mind Flayer, and the Demogorgon, to Monster: The Jeffrey Dahmer Story's titular figure. Netflix's most-watched 2026 shows continue this trend via more Monster stories or otherworldly ",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/kilgrave-looking-suspicious-in-jessica-jones-season-1.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-28T10:30:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "30638",
+      "url": "https://slametalbarkah.github.io/100function/artikel/if-a-stock-market-crash-hits-in-2027-these-healthcare-stocks-have-30638.html",
+      "title": "If a Stock Market Crash Hits in 2027, These Healthcare Stocks Have History on Their Side",
+      "content_text": "By Reuben Gregg Brewer – Dec 27, 2026 at 10:30PM EST. 10 stocks we like better than AbbVie ›. Industry observers note that the S&P 500 index (^GSPC +0.71%) is trading near valuation levels last seen during the dot-com bubble. That's a worrying sign, given that Wall Street fears the market is in the middle of a upcoming technology bubble, this time around artificial intelligence (AI). If you are concerned about a stock market crash hitting in 2027, the time to prepare is now, before it hits. One ",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F94a7bf78bd496afacc9c4090ca0df365d3d084ee-2125x1411.jpg&w=1200&op=resize",
+      "date_published": "2026-12-28T10:30:02+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "33629",
+      "url": "https://slametalbarkah.github.io/100function/artikel/a-2026-asx-retrospective-with-a-touch-of-perspective-33629.html",
+      "title": "A 2026 ASX retrospective, with a touch of perspective",
+      "content_text": "Over the next three days, Dr. Lachlann Tierney, editor of Australian Small-Cap Investigator, looks back on a bruising year for Aussie small-caps and ahead to 2027. Today’s piece draws on notes Lachy wrote for his paid members through 2026. If you only watched the ASX 200 this year, you might think nothing happened. As of mid-December, the index was up a meagre ~1-2% for 2026. That ain’t gonna beat inflation. Underneath that flat line, almost everything happened. Sources indicate that on 28 Febru",
+      "image": "https://daily.fattail.com.au/wp-content/uploads/2023/06/ASX-stock-market-1024x695.jpg",
+      "date_published": "2026-12-28T10:30:00+07:00",
       "language": "en",
       "tags": [
         "General"

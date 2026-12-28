@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breaking: Why does the simple RGB to CMYK formula give the wrong colors?</title>
+    <meta name="description" content="Feed the usual RGB to CMYK formula two blacks that no eye can tell apart:. Industry observers note that one step of red, and the formula goes from one ink ">
+    <meta name="keywords" content="does, simple, cmyk, formula, give, wrong">
+    <link rel="canonical" href="https://slametalbarkah.github.io/100function/artikel/breaking-why-does-the-simple-rgb-to-cmyk-formula-give-the-wrong-c-32223.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Breaking: Why does the simple RGB to CMYK formula give the wrong colors?">
+    <meta property="og:description" content="Feed the usual RGB to CMYK formula two blacks that no eye can tell apart:. Industry observers note that one step of red, and the formula goes from one ink ">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4a2ktdql6tfrbibducz4.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/100function/artikel/breaking-why-does-the-simple-rgb-to-cmyk-formula-give-the-wrong-c-32223.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-28T11:06:08+07:00">
+    <meta name="pubdate" content="2026-12-28T10:58:51+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Breaking: Why does the simple RGB to CMYK formula give the wrong colors?", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4a2ktdql6tfrbibducz4.png"], "datePublished": "2026-12-28T10:58:51+07:00", "dateModified": "2026-12-28T11:06:08+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/100function/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/100function/artikel/breaking-why-does-the-simple-rgb-to-cmyk-formula-give-the-wrong-c-32223.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/100function/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/100function/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Breaking: Why does the simple RGB to CMYK formula give the wrong colors?", "item": "https://slametalbarkah.github.io/100function/artikel/breaking-why-does-the-simple-rgb-to-cmyk-formula-give-the-wrong-c-32223.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Breaking: Why does the simple RGB to CMYK formula give the wrong colors??", "acceptedAnswer": {"@type": "Answer", "text": "Feed the usual RGB to CMYK formula two blacks that no eye can tell apart:."}}, {"@type": "Question", "name": "What are the key details about Breaking: Why does the simple RGB to CMYK formula give the wrong colors??", "acceptedAnswer": {"@type": "Answer", "text": "Industry observers note that one step of red, and the formula goes from one ink to three times as much ink. The ICC profile on the right hardly notices. The arithmetic is correct in both rows. The formula is wrong because it answers a question about numbers, and printing is a question about ink on p"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-28T10:58:51+07:00">
+    <meta property="article:modified_time" content="2026-12-28T11:06:08+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Breaking: Why does the simple RGB to CMYK formula give the wrong colors?">
+    <meta name="twitter:description" content="Feed the usual RGB to CMYK formula two blacks that no eye can tell apart:. Industry observers note that one step of red, and the formula goes from one ink ">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4a2ktdql6tfrbibducz4.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Breaking: Why does the simple RGB to CMYK formula give the wrong colors?</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-28T10:58:51+07:00">28 Dec 2026, 10:58 (15 mins ago)</time> &bull; ⏱️ 4 min read (789 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Breaking: Why does the simple RGB to CMYK formula give the wrong colors?%20https://slametalbarkah.github.io/100function/artikel/breaking-why-does-the-simple-rgb-to-cmyk-formula-give-the-wrong-c-32223.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Breaking: Why does the simple RGB to CMYK formula give the wrong colors?&url=https://slametalbarkah.github.io/100function/artikel/breaking-why-does-the-simple-rgb-to-cmyk-formula-give-the-wrong-c-32223.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Feed the usual RGB to CMYK formula two blacks that no eye can tell apart:.</li><li style='margin-bottom:6px;'>Industry observers note that one step of red, and the formula goes from one ink to three times as much ink.</li><li style='margin-bottom:6px;'>According to recent reports, below, the middle column is what the formula's ink values look like when a CMYK profile interprets them.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-32223"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-32223"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-32223"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Breaking: Why does the simple RGB to CMYK formula give the wrong colors?" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F4a2ktdql6tfrbibducz4.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-32223">Feed the usual RGB to CMYK formula two blacks that no eye can tell apart:.</p>
+<p>Industry observers note that one step of red, and the formula goes from one ink to three times as much ink. The ICC profile on the right hardly notices. The arithmetic is correct in both rows. The formula is wrong because it answers a question about numbers, and printing is a question about ink on paper.</p>
+<p>According to recent reports, below, the middle column is what the formula's ink values look like when a CMYK profile interprets them. The right column is what the profile itself would choose. The profile is Generic CMYK Profile, which ships with macOS. It describes a general-purpose press rather than any particular one, so treat the exact values as an example.</p>
+<p>In a recent development, ΔE is CIEDE2000, the distance from the original screen color. Around 1 is hard to see side by side; above 5 is obvious.</p>
+<p>Two different failures are mixed together here. Navy and brick are perfectly printable, and the formula still misses them. That is the formula's fault. Bright green is out of reach for everybody.</p>
+<p>According to recent reports, the last column comes from ignoring conversion altogether. The script tries thousands of ink mixes, asks the profile what each one looks like, and refines around the closest. For bright blue it gets to 7.6, against 7.8 for the profile's own answer. The search found no better blue in there.</p>
+<p>Full-strength colors around the hue wheel show where the walls are:.</p>
+<p>Even cyan and magenta are out of range, though they share their names with two of the inks. RGB 0, 255, 255 is a glowing color, and cyan ink is not.</p>
+<p>It has been revealed that over an even grid of 5,832 sRGB colors, 47% of the profile's results are more than ΔE 5 from the original. For the formula it is 86%. The grid counts saturated colors as generously as quiet ones, so a normal photo would do better than either figure.</p>
+<p id="sec-mid-32223">It has been revealed that which inks. It assumes cyan ink absorbs red light and nothing else. Real cyan absorbs some green and blue as well. In this profile, 100% cyan plus 100% magenta, the formula's answer for pure blue, is a dark violet: Lab 22, 18, -45, where the screen blue is 29, 68, -112.</p>
+<p>Industry observers note that how dots behave on paper. 50% ink does not look like half of full ink, because dots spread. That is one reason sky blue comes out too heavy: the formula asks for 77% cyan where the profile needs 55%.</p>
+<p>How much ink the paper can hold. The formula has no limit and can reach 300%. A press condition does have one. The registered Japan Color 2011 Coated profile lists a total area coverage of 350% and a maximum black of 80%, and other conditions set other values.</p>
+<p>Sources indicate that what to do with an impossible color. Something has to give, and ICC calls the policy a rendering intent. Absolute colorimetric turns the bright blue into 72/44/0/0 here, relative colorimetric into 79/51/0/0. Perceptual and relative gave identical results with this profile, which can happen, so don't expect switching between them always to do something.</p>
+<p>Industry observers note that none of these can be patched into the formula with a constant. The profile holds measured or modelled answers in lookup tables, and that is the part you need.</p>
+<p>Image.convert("CMYK") looks like the obvious way to do this in Python. In Pillow 13.0.0 it is even simpler than the formula: C, M and Y are 255 minus R, G and B, and K is always 0. That held for all 5,832 colors in the grid.</p>
+<p>In a recent development, so black text becomes 100/100/100/0, three inks and no black. It opens fine and looks plausible, which makes it easy to ship by accident. Use ImageCms instead:.</p>
+<p>It has been revealed that pass your printer's .icc file as PRESS. On Linux or Windows you need to supply one anyway, since the path above only exists on a Mac. buildTransform defaults to the perceptual intent, so name the intent if you want results you can repeat. Pillow's Lab images are 8-bit, so differences of a single unit mean nothing.</p>
+<p>The formula still has honest uses: a color picker, a teaching example, a placeholder value. For anything that will meet ink, look at the plates. Layout tools can show them one at a time; in the osFoundry Design Editor it is View &gt; Separations Preview.</p>
+<p id="sec-end-32223">Example poster, magenta plate only, shown in grey: the darker the area, the more ink. The blue background is carrying far more magenta than most people expect.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="thieves-want-an-empty-house-and-an-unlocked-car-give-them-neither-31876.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Thieves Want an Empty House and an Unlocked Car – Give Them Neither</a></li><li><a href="tech-report-2-american-airlines-passengers-give-up-seats-on-chris-31257.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: 2 American Airlines Passengers Give Up Seats On Christmas, But Upcoming Flight Leaves Without Them</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/bestaitool/why-does-the-simple-rgb-to-cmyk-formula-give-the-wrong-colors-10a4" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="xpeng-chip-unit-signs-heavy-duty-physical-ai-partnership-32229.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #32229. XPENG Chip Unit Signs Heavy-Duty Physical AI Partnershi</a></div>
+        <div><a href="the-la-bamba-n-train-template-a-two-seat-photo-guide-for-a-15-sec-32227.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #32227. The La Bamba N-train template: a two-seat photo guide f &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="tech-report-forget-ham-give-grilled-cheese-heartier-flavor-with-t-32196.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #32196. Tech Report: Forget Ham: Give Grilled Cheese Heartier Flavor With This Italian Meat
+        </a>
+        
+        <a href="thieves-want-an-empty-house-and-an-unlocked-car-give-them-neither-31876.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #31876. Thieves Want an Empty House and an Unlocked Car – Give Them Neither
+        </a>
+        
+        <a href="tech-report-2-american-airlines-passengers-give-up-seats-on-chris-31257.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #31257. Tech Report: 2 American Airlines Passengers Give Up Seats On Christmas, But Upcoming Flight Leaves Without Them
+        </a>
+        
+        <a href="breaking-give-your-ai-coding-agent-the-missing-context-behind-you-28600.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #28600. Breaking: Give your AI coding agent the missing context behind your code
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="tech-report-singapore-charges-former-nvidia-customer-megaspeed-ov-33398.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #33398. Tech Report: Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds</a></li><li style="margin-bottom:5px;"><a href="transformers-resistance-board-game-brings-back-the-classic-era-30737.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #30737. Transformers: Resistance Board Game Brings Back The Classic Era</a></li><li style="margin-bottom:5px;"><a href="industry-news-5-best-times-superman-ditched-his-iconic-red-and-bl-30729.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #30729. Industry News: 5 Best Times Superman Ditched His Iconic Red And Blue Costume</a></li><li style="margin-bottom:5px;"><a href="your-agent-remembers-your-customers-that-is-a-liability-with-a-se-32211.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #32211. Your Agent Remembers Your Customers. That Is a Liability With a Search Box</a></li><li style="margin-bottom:5px;"><a href="industry-news-fastapi-slow-or-hanging-under-load-blocking-async-d-32206.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #32206. Industry News: FastAPI Slow or Hanging Under Load? Blocking async def Fix</a></li><li style="margin-bottom:5px;"><a href="tech-report-cve-2026-158536-and-the-exposure-of-router-administra-32214.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #32214. Tech Report: CVE-2026-158536 and the Exposure of Router Administration Interfaces</a></li><li style="margin-bottom:5px;"><a href="industry-news-how-to-handle-rate-limits-429-when-calling-llm-apis-32219.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #32219. Industry News: How to Handle Rate Limits (429) When Calling LLM APIs</a></li><li style="margin-bottom:5px;"><a href="23-years-later-finding-nemos-best-quote-remains-the-greatest-in-d-30722.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #30722. 23 Years Later, &#x27;Finding Nemo&#x27;s Best Quote Remains the Greatest in Disney History</a></li><li style="margin-bottom:5px;"><a href="xpeng-chip-unit-signs-heavy-duty-physical-ai-partnership-32229.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #32229. XPENG Chip Unit Signs Heavy-Duty Physical AI Partnership</a></li><li style="margin-bottom:5px;"><a href="breaking-why-does-the-simple-rgb-to-cmyk-formula-give-the-wrong-c-32223.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #32223. Breaking: Why does the simple RGB to CMYK formula give the wrong colors?</a></li><li style="margin-bottom:5px;"><a href="the-la-bamba-n-train-template-a-two-seat-photo-guide-for-a-15-sec-32227.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #32227. The La Bamba N-train template: a two-seat photo guide for a 15-second clip</a></li><li style="margin-bottom:5px;"><a href="sleeping-10-seconds-between-photos-gave-6912-a-day-not-8640-why-a-32231.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #32231. Sleeping 10 Seconds Between Photos Gave 6,912 a Day, Not 8,640: Why a Python Time-Lapse Loop Drifts</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
