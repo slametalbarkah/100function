@@ -5,118 +5,113 @@
     <link>https://slametalbarkah.github.io/100function/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 11:14:58 +0700</lastBuildDate>
-    <pubDate>Mon, 28 Dec 2026 11:14:58 +0700</pubDate>
+    <lastBuildDate>Mon, 28 Dec 2026 22:31:43 +0700</lastBuildDate>
+    <pubDate>Mon, 28 Dec 2026 22:31:43 +0700</pubDate>
     
             <item>
-                <title>Industry News: How to Handle Rate Limits (429) When Calling LLM APIs</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/industry-news-how-to-handle-rate-limits-429-when-calling-llm-apis-32219.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/industry-news-how-to-handle-rate-limits-429-when-calling-llm-apis-32219.html</guid>
-                <pubDate>Mon, 28 Dec 2026 10:59:14 +0700</pubDate>
-                <description>Recent findings suggest that every developer who ships an LLM feature eventually meets the same wall: a burst of traffic, a retry storm, and a wall of 429 Too Many Requests responses. Your dashboard goes red, the user sees a spinner that never resolves, and the logs are useless b...</description>
+                <title>We gave an AI real hands on a Mac. It could only move after three locks.</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/we-gave-an-ai-real-hands-on-a-mac-it-could-only-move-after-three--35847.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/we-gave-an-ai-real-hands-on-a-mac-it-could-only-move-after-three--35847.html</guid>
+                <pubDate>Mon, 28 Dec 2026 22:20:03 +0700</pubDate>
+                <description>How we shipped governed machine access for the ChatGPT card in our agent dashboard — and why the refusal path is the product. Industry observers note that every "AI agent" demo ends the same way: the model types, clicks and emails its way through someone else's machine. When we w...</description>
             </item>
             <item>
-                <title>XPENG Chip Unit Signs Heavy-Duty Physical AI Partnership</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/xpeng-chip-unit-signs-heavy-duty-physical-ai-partnership-32229.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/xpeng-chip-unit-signs-heavy-duty-physical-ai-partnership-32229.html</guid>
-                <pubDate>Mon, 28 Dec 2026 10:59:03 +0700</pubDate>
-                <description>In a recent development, XPENG’s chip commercialization unit, 极睿智芯, has signed a three-way framework agreement with Senior Intelligent Driving (斯年智驾) and JOYNEXT (均联智行) to develop high-compute domain controllers and heavy-duty Physical AI systems for L4 autonomous operation. XPEN...</description>
+                <title>Tech Report: What are AI startups building? We looked at 28,310 new AI apps</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/tech-report-what-are-ai-startups-building-we-looked-at-28310-new--35858.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/tech-report-what-are-ai-startups-building-we-looked-at-28310-new--35858.html</guid>
+                <pubDate>Mon, 28 Dec 2026 22:19:34 +0700</pubDate>
+                <description>In a recent development, one in five upcoming AI apps is an agent or a tool built for agents. Switch to Spanish and customer service takes the lead, mostly on WhatsApp. We went through 28,310 AI apps and tools in five languages, all introduced between November 29 and December 27,...</description>
             </item>
             <item>
-                <title>No Anonymity: This Dystopian Bill Wants Your Name, Phone And IP Address If You Download Chinese AI</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/no-anonymity-this-dystopian-bill-wants-your-name-phone-and-ip-add-33457.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/no-anonymity-this-dystopian-bill-wants-your-name-phone-and-ip-add-33457.html</guid>
-                <pubDate>Mon, 28 Dec 2026 10:45:00 +0700</pubDate>
-                <description>A bipartisan House bill would make sites where people share AI software, like Hugging Face and GitHub, collect your name, country, email and phone number before you download certain models from China, home of DeepSeek and Qwen, and log your IP address when you do. Uploading one, ...</description>
+                <title>Give Gmail, Google Docs, Google Calendar and YouTube their own Mac app, each on a hotkey</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/give-gmail-google-docs-google-calendar-and-youtube-their-own-mac--35871.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/give-gmail-google-docs-google-calendar-and-youtube-their-own-mac--35871.html</guid>
+                <pubDate>Mon, 28 Dec 2026 22:18:51 +0700</pubDate>
+                <description>Some of the sites I keep open all day have no Mac app: Gmail, Google Docs, Google Calendar and YouTube. On the Mac they live in browser tabs, and I kept losing them among everything else. According to recent reports, I make Tilemode, a Mac app for macOS 14 or later. One of the th...</description>
             </item>
             <item>
-                <title>South Korea’s PIPC Complications Privacy Guidance for Agentic AI</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/south-koreas-pipc-complications-privacy-guidance-for-agentic-ai-32238.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/south-koreas-pipc-complications-privacy-guidance-for-agentic-ai-32238.html</guid>
-                <pubDate>Mon, 28 Dec 2026 09:43:03 +0700</pubDate>
-                <description>In a recent development, south Korea’s privacy regulator has told businesses that they remain responsible for personal information when AI agents act on their behalf, even when those systems choose tools, share data and execute tasks autonomously. The Personal Information Protect...</description>
+                <title>Breaking: OpenAI Focuses on Revenue After Missing Internal Targets</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/breaking-openai-focuses-on-revenue-after-missing-internal-targets-36304.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/breaking-openai-focuses-on-revenue-after-missing-internal-targets-36304.html</guid>
+                <pubDate>Mon, 28 Dec 2026 22:14:11 +0700</pubDate>
+                <description>OpenAI’s investors are pushing the company to reduce costs and show it can monetize its user base before its initial public offering, the Financial Times reported Monday (Dec. 28). Complete the form to unlock this article and enjoy unlimited free access to all PYMNTS content — no...</description>
             </item>
             <item>
-                <title>Breaking: Musk Claims AI That Outperforms Humans Could Arrive in 2027</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/breaking-musk-claims-ai-that-outperforms-humans-could-arrive-in-2-32634.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/breaking-musk-claims-ai-that-outperforms-humans-could-arrive-in-2-32634.html</guid>
-                <pubDate>Mon, 28 Dec 2026 08:19:15 +0700</pubDate>
-                <description>Elon Musk indicates artificial intelligence could surpass humans in every field in 2027. Complete the form to unlock this article and enjoy unlimited free access to all PYMNTS content — no additional logins required. “Digital super intelligence will exceed almost all (maybe all) ...</description>
+                <title>Tech Report: Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations — 'Umber Finch' component could tally keypresses, check open ports, and scan hardware to detect misuse</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/tech-report-anthropic-disables-hidden-claude-desktop-device-inspe-35975.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/tech-report-anthropic-disables-hidden-claude-desktop-device-inspe-35975.html</guid>
+                <pubDate>Mon, 28 Dec 2026 22:05:00 +0700</pubDate>
+                <description>Anthropic has disabled a previously undisclosed device-inspection tool in Claude Desktop following outcry on social media. The tool, called Umber Finch, ran 153 system queries and generated a 136-field report in an offline test conducted in Windows by LiteLoaderCC. While the full...</description>
             </item>
             <item>
-                <title>Binance’s North Korean Hackers Used American AI Tools</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/binances-north-korean-hackers-used-american-ai-tools-32636.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/binances-north-korean-hackers-used-american-ai-tools-32636.html</guid>
-                <pubDate>Mon, 28 Dec 2026 07:59:40 +0700</pubDate>
-                <description>In October, hackers tied to North Korea stole $6.3 billion from Binance. Complete the form to unlock this article and enjoy unlimited free access to all PYMNTS content — no additional logins required. It has been revealed that it was the biggest such heist ever recorded, but not ...</description>
+                <title>Industry News: Aniai Raises $15M in Series A Round to Scale Robot Grills and Automation to U.S. Foodservice Kitchens in a Flat-top Footprint</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/industry-news-aniai-raises-15m-in-series-a-round-to-scale-robot-g-34719.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/industry-news-aniai-raises-15m-in-series-a-round-to-scale-robot-g-34719.html</guid>
+                <pubDate>Mon, 28 Dec 2026 22:05:00 +0700</pubDate>
+                <description>Foodservice robotics manufacturer enters mass production; stackable Alpha Grill brings automation to mid- and high-volume kitchens without a remodel. Industry observers note that NEW YORK, Dec. 28, 2026 /PRNewswire/ -- Aniai, a manufacturer of robotics and automation for foodserv...</description>
             </item>
             <item>
-                <title>Breaking: Amazon Mulls Access to Meta and OpenAI Shopping Agents</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/breaking-amazon-mulls-access-to-meta-and-openai-shopping-agents-32637.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/breaking-amazon-mulls-access-to-meta-and-openai-shopping-agents-32637.html</guid>
-                <pubDate>Mon, 28 Dec 2026 07:36:09 +0700</pubDate>
-                <description>Last week, Amazon introduced a partnership with the startup artificial intelligence assistant-maker Instinct. Complete the form to unlock this article and enjoy unlimited free access to all PYMNTS content — no additional logins required. Industry observers note that now, the tech...</description>
+                <title>United Financial Credit Union Reports Faster Decisions and Same-Day Loan Funding Since Going Live With Algebrik AI</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/united-financial-credit-union-reports-faster-decisions-and-same-d-34726.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/united-financial-credit-union-reports-faster-decisions-and-same-d-34726.html</guid>
+                <pubDate>Mon, 28 Dec 2026 22:01:00 +0700</pubDate>
+                <description>Instant auto-decisions, same-day funding on loans, almost instant account opening and an estimated 83â92% cut in monthly reporting time. In a recent development, NEW YORK, Dec. 28, 2026 /PRNewswire/ -- Algebrik AI Inc., the company behind Algebrik One, the world's first cloud-n...</description>
             </item>
             <item>
-                <title>Hackers Employ AI to Breach 50 Chinese Payments Firms</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/hackers-employ-ai-to-breach-50-chinese-payments-firms-32638.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/hackers-employ-ai-to-breach-50-chinese-payments-firms-32638.html</guid>
-                <pubDate>Mon, 28 Dec 2026 07:18:28 +0700</pubDate>
-                <description>Hackers have reportedly used artificial intelligence to break into settlement accounts at 50-plus Chinese payment companies. Complete the form to unlock this article and enjoy unlimited free access to all PYMNTS content — no additional logins required. One of these firms lost mil...</description>
+                <title>Crypto stocks lose 50% in 2026 as investors pivot to AI – The biggest losers are…</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/crypto-stocks-lose-50-in-2026-as-investors-pivot-to-ai-the-bigges-34588.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/crypto-stocks-lose-50-in-2026-as-investors-pivot-to-ai-the-bigges-34588.html</guid>
+                <pubDate>Mon, 28 Dec 2026 22:00:56 +0700</pubDate>
+                <description>As the entire crypto market rides through one of its toughest quarters of 2026, the cryptocurrency-related stocks were no exception. Even as the broader U.S. stock market continued to deliver positive returns, the crypto stock took the opposite turn. The impact of the bear market...</description>
             </item>
             <item>
-                <title>Algorand Brings Post-Quantum Tools to Banks as AI Threats Grow</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/algorand-brings-post-quantum-tools-to-banks-as-ai-threats-grow-33106.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/algorand-brings-post-quantum-tools-to-banks-as-ai-threats-grow-33106.html</guid>
-                <pubDate>Mon, 28 Dec 2026 06:41:35 +0700</pubDate>
-                <description>Industry observers note that post-quantum cryptography is now central to Algorand’s plan to protect banks, custodians, and issuers. It comes as AI-assisted attacks expose weaknesses in traditional finance, including unauthorized transfers from Chinese settlement accounts. Algoran...</description>
+                <title>Tech Report: ​How Always-On AI Agents Will Reshape Finance</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/tech-report-how-always-on-ai-agents-will-reshape-finance-37246.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/tech-report-how-always-on-ai-agents-will-reshape-finance-37246.html</guid>
+                <pubDate>Mon, 28 Dec 2026 22:00:23 +0700</pubDate>
+                <description>​​Gregg Mojica is Founder &amp; CEO at Kinter.ai. Most AI tools used in finance today are reactive: they wait for someone to ask a question, give an answer and then stop. Agents can connect to systems like Slack and NetSuite and take actions in those systems, but they still need some...</description>
             </item>
             <item>
-                <title>More than 50 Chinese payment firms targeted by hackers using AI tools</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/more-than-50-chinese-payment-firms-targeted-by-hackers-using-ai-t-31076.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/more-than-50-chinese-payment-firms-targeted-by-hackers-using-ai-t-31076.html</guid>
-                <pubDate>Mon, 28 Dec 2026 06:02:21 +0700</pubDate>
-                <description>UPDATED 18:02 EST / DECEMBER 27 2026. Hackers using artificial intelligence tools have targeted settlement accounts linked to more than 50 third-party payment firms in China in a series of attacks that have seen at least one company lose several million yuan. According to recent ...</description>
+                <title>Google Ads Guide: How To Set Up, Run, And Optimize Campaigns via @sejournal, @brookeosmundson</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/google-ads-guide-how-to-set-up-run-and-optimize-campaigns-via-sej-35163.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/google-ads-guide-how-to-set-up-run-and-optimize-campaigns-via-sej-35163.html</guid>
+                <pubDate>Mon, 28 Dec 2026 22:00:13 +0700</pubDate>
+                <description>Google Ads is the largest search advertising platform and an opportunity for brands to reach a significant audience rapidly. In its May 2026 forecast, EMARKETER projected that Google would account for 48.5% of U.S. search ad spending in 2026. Across all its advertising properties...</description>
             </item>
             <item>
-                <title>Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/digital-asset-theft-tops-10b-in-2026-as-binance-hack-skews-threat-32708.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/digital-asset-theft-tops-10b-in-2026-as-binance-hack-skews-threat-32708.html</guid>
-                <pubDate>Mon, 28 Dec 2026 05:39:46 +0700</pubDate>
-                <description>Digital asset platform and crypto exchange hacks and resulting monetary losses shattered every historical benchmark in 2026, with attackers draining more than $10 billion across exchanges, decentralized protocols, and individual wallets—more than double the $4.34 billion recorded...</description>
+                <title>​The AI ROI Trap: When Saving Time Becomes The Whole Strategy</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/the-ai-roi-trap-when-saving-time-becomes-the-whole-strategy-37215.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/the-ai-roi-trap-when-saving-time-becomes-the-whole-strategy-37215.html</guid>
+                <pubDate>Mon, 28 Dec 2026 22:00:00 +0700</pubDate>
+                <description>Stéphane Gervais is Founder &amp; CEO of ApexTransform, advising global leaders on AI strategy, digital trust and enterprise transformation. It has been revealed that in 2022, while leading strategic innovation at an industrial technology organization, I worked with a French public w...</description>
             </item>
             <item>
-                <title>Trump Declines to Sign AI Chip Export Bill Amid Taiwan Attack Warning</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/trump-declines-to-sign-ai-chip-export-bill-amid-taiwan-attack-war-32243.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/trump-declines-to-sign-ai-chip-export-bill-amid-taiwan-attack-war-32243.html</guid>
-                <pubDate>Mon, 28 Dec 2026 05:36:02 +0700</pubDate>
-                <description>President Donald Trump stated he would not sign the Export Controls Modernization Act of 2026 but would allow it to move forward, as Axios disclosed the full text of a message sent on his behalf warning Republican lawmakers that the AI-chip legislation would make a Chinese attack...</description>
+                <title>Breaking: Otter CEO expects always-on AI at work while his firm faces a privacy suit</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/breaking-otter-ceo-expects-always-on-ai-at-work-while-his-firm-fa-34335.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/breaking-otter-ceo-expects-always-on-ai-at-work-while-his-firm-fa-34335.html</guid>
+                <pubDate>Mon, 28 Dec 2026 21:45:48 +0700</pubDate>
+                <description>Otter.ai co-founders Sam Liang (left) and Yun Fu. The AI assistant that you use at work will one day listen all the time and record what you say, according to Sam Liang, chief executive of Otter.ai. Your boss could then search those recordings, Fortune wrote on Monday, after inte...</description>
             </item>
             <item>
-                <title>Show Your Work: Who Owns an Idea in the Age of AI?</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/show-your-work-who-owns-an-idea-in-the-age-of-ai-30890.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/show-your-work-who-owns-an-idea-in-the-age-of-ai-30890.html</guid>
-                <pubDate>Mon, 28 Dec 2026 05:35:37 +0700</pubDate>
-                <description>Posted December 27, 2026
-
-|
-
-
-Reviewed by Jessica Schrader. Sources indicate that one of my all-time favorite movies is Working Girl (1988), starring Melanie Griffith, Sigourney Weaver, and Harrison Ford. It’s the rags-to-riches (OK, major hair and shoulder pads to more '90s-styl...</description>
+                <title>Peer-reviewed study on responsible generative AI integration in online higher education published by University of Phoenix scholars</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/peer-reviewed-study-on-responsible-generative-ai-integration-in-o-34743.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/peer-reviewed-study-on-responsible-generative-ai-integration-in-o-34743.html</guid>
+                <pubDate>Mon, 28 Dec 2026 21:44:00 +0700</pubDate>
+                <description>Research applies diffusion of innovations theory to faculty perspectives, offering strategies to support student learning, academic integrity and effective AI adoption. Recent findings suggest that PHOENIX, Dec. 28, 2026 /PRNewswire/ -- Scholars from University of Phoenix have pu...</description>
             </item>
             <item>
-                <title>Google rolls out safeguards to stop Gemini from being used to break cryptography</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/google-rolls-out-safeguards-to-stop-gemini-from-being-used-to-bre-31081.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/google-rolls-out-safeguards-to-stop-gemini-from-being-used-to-bre-31081.html</guid>
-                <pubDate>Mon, 28 Dec 2026 05:33:17 +0700</pubDate>
-                <description>UPDATED 17:33 EST / DECEMBER 27 2026. Google LLC today began rolling out new safeguards designed to stop its latest Gemini artificial intelligence models from being used to break widely used cryptography. Recent findings suggest that covered by the safeguards for now are Gemini 4...</description>
+                <title>Industry News: Ask HN: What's your optimistic take on Software Engineering going forward?</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/industry-news-ask-hn-whats-your-optimistic-take-on-software-engin-34417.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/industry-news-ask-hn-whats-your-optimistic-take-on-software-engin-34417.html</guid>
+                <pubDate>Mon, 28 Dec 2026 21:30:45 +0700</pubDate>
+                <description>Sources indicate that I have been an ok Software Engineer for about 14 years+ now, I am good but I wouldn't say I am top tier material.What makes me a good Engineer is seeing opportunities to simplify and automate stuff and also test ideas rapidly.Before AI, I would spend a week ...</description>
             </item>
             <item>
-                <title>Trump states he will not sign bill that puts tight limits on AI chip exports</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/trump-states-he-will-not-sign-bill-that-puts-tight-limits-on-ai-c-30243.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/trump-states-he-will-not-sign-bill-that-puts-tight-limits-on-ai-c-30243.html</guid>
-                <pubDate>Mon, 28 Dec 2026 04:55:02 +0700</pubDate>
-                <description>US President Donald Trump has noted he will not sign a bill that would put tighter limits on AI chip exports, calling it "not necessary" and arguing that it would do "serious damage" to the US-China relationship. He added that he would allow the legislation to move forward withou...</description>
+                <title>​AI Agents In Production Operations: 5 Predictions For 2027</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/ai-agents-in-production-operations-5-predictions-for-2027-34247.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/ai-agents-in-production-operations-5-predictions-for-2027-34247.html</guid>
+                <pubDate>Mon, 28 Dec 2026 21:30:00 +0700</pubDate>
+                <description>Ben Ofiri, CEO and Co-founder of Komodor, helps companies confidently operate and troubleshoot cloud native infrastructure with AI SRE. AI-assisted development is increasing the volume of software changes that production teams must support, often without comparable increases in s...</description>
             </item>
 </channel>
 </rss>
