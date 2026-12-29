@@ -3,219 +3,221 @@
   <title>Global News Desk - Atom Feed</title>
   <link href="https://slametalbarkah.github.io/100function/atom.xml" rel="self"/>
   <link href="https://slametalbarkah.github.io/100function/"/>
-  <updated>2026-12-29T14:36:47Z</updated>
+  <updated>2026-12-29T23:17:24Z</updated>
   <id>https://slametalbarkah.github.io/100function/</id>
   <entry>
-    <title>Latest Update: ABC Awards $100,000 in Cardiac Electrophysiology Fellowship Funding</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/latest-update-abc-awards-100000-in-cardiac-electrophysiology-fell-44023.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/latest-update-abc-awards-100000-in-cardiac-electrophysiology-fell-44023.html</id>
-    <updated>2026-12-29T14:34:20Z</updated>
-    <summary>Ndausung Udongwo, MD, and Simon Feseha, MD, will each receive $50,000 to support advanced subspecialty training at the University of Kansas and the University of Colorado, respectively. WASHINGTON, Dec. 29, 2026 /PRNewswire/ -- The Association of Black Cardiologists (ABC) has sel...</summary>
+    <title>How I Filtered 593 Raw SEC EDGAR Form D Filings Down to 100 Operating Startups (+ Live DNS/MX Checks) in Python</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/how-i-filtered-593-raw-sec-edgar-form-d-filings-down-to-100-opera-46601.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/how-i-filtered-593-raw-sec-edgar-form-d-filings-down-to-100-opera-46601.html</id>
+    <updated>2026-12-29T23:05:10Z</updated>
+    <summary>According to recent reports, every day, US companies that raise private capital file Form D with the SEC. Unlike Crunchbase or press releases, Form D hits efts.sec.gov and sec.gov/Archives for free, with no API key, and before most funding rounds hit the news. The catch? Raw Form...</summary>
   </entry>
   <entry>
-    <title>Leaders, Don't Ignore The Experts You Already Have</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/leaders-dont-ignore-the-experts-you-already-have-44420.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/leaders-dont-ignore-the-experts-you-already-have-44420.html</id>
-    <updated>2026-12-29T14:35:45Z</updated>
-    <summary>Heather Baker, president and publisher of AY Media Group, is an award-winning journalist with 30 years building audience trust. Would you take an expert’s advice more seriously if you had to fly them in?​. Sources indicate that I have spent 30 years in publishing, marketing and a...</summary>
+    <title>Modelling a construction-equipment rental fleet in plain JS: 3 tracks, utilisation, downtime</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/modelling-a-construction-equipment-rental-fleet-in-plain-js-3-tra-46605.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/modelling-a-construction-equipment-rental-fleet-in-plain-js-3-tra-46605.html</id>
+    <updated>2026-12-29T23:05:11Z</updated>
+    <summary>According to recent reports, A construction-equipment rental organization does not have one revenue line. It has three, and each behaves differently: equipment rental (excavator and heavy-machinery daily hire, forklift and aerial-work-platform daily hire, generator and compressor...</summary>
   </entry>
   <entry>
-    <title>Why Your Compliance Program Shouldn’t Have An Audit Season</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/why-your-compliance-program-shouldnt-have-an-audit-season-44410.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/why-your-compliance-program-shouldnt-have-an-audit-season-44410.html</id>
-    <updated>2026-12-29T14:35:44Z</updated>
-    <summary>Girish Redekar is Co-founder and CEO of Sprinto, building the future of trust for high-growth companies. It’s the first week of March, and SOC 2 fieldwork starts in three weeks. Someone opens a spreadsheet of the controls the auditor will test and starts working backward. The Oct...</summary>
+    <title>Latest Update: Blocking GPTBot does not remove you from ChatGPT search. 16 AI crawlers, sorted by what they do</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/latest-update-blocking-gptbot-does-not-remove-you-from-chatgpt-se-46611.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/latest-update-blocking-gptbot-does-not-remove-you-from-chatgpt-se-46611.html</id>
+    <updated>2026-12-29T23:05:11Z</updated>
+    <summary>A lot of robots.txt files have a block like this, added when "stop AI training on my content" was the advice of the month:. That is a fine choice. But GPTBot is OpenAI's training crawler. The one that indexes pages for ChatGPT's search answers is a different bot, OAI-SearchBot. I...</summary>
   </entry>
   <entry>
-    <title>Wand AI Acquires Quantillium to Accelerate Autonomous Financial Intelligence and Expand Its AI Workforce Capabilities</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/wand-ai-acquires-quantillium-to-accelerate-autonomous-financial-i-44027.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/wand-ai-acquires-quantillium-to-accelerate-autonomous-financial-i-44027.html</id>
-    <updated>2026-12-29T14:34:21Z</updated>
-    <summary>Acquisition combines global financial data infrastructure with Wand AI's autonomous agent platform, enabling financial institutions and enterprises to deploy AI workers capable of performing complex financial research, analysis, decision-support workflows, and autonomous investme...</summary>
+    <title>Industry News: Oxlint vs ESLint: the same bugs, until Oxlint goes quiet</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/industry-news-oxlint-vs-eslint-the-same-bugs-until-oxlint-goes-qu-46619.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/industry-news-oxlint-vs-eslint-the-same-bugs-until-oxlint-goes-qu-46619.html</id>
+    <updated>2026-12-29T23:05:12Z</updated>
+    <summary>In a recent development, ESLint finds 111 floating promises in Excalidraw's source. Oxlint, with the same rule switched on, finds 54. Delete one line from tsconfig.json and Oxlint finds all 111, each at the line and column ESLint gives. In a recent development, so on bugs caught,...</summary>
   </entry>
   <entry>
-    <title>Peter Schiff Warns Bitcoin Investors to Prepare for a Drop Below $40K</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/peter-schiff-warns-bitcoin-investors-to-prepare-for-a-drop-below--43963.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/peter-schiff-warns-bitcoin-investors-to-prepare-for-a-drop-below--43963.html</id>
-    <updated>2026-12-29T14:34:11Z</updated>
-    <summary>Well-known Bitcoin doomer Peter Schiff has once again dunked on the OG cryptocurrency, saying it could fall below $40,000 in the first quarter of 2027. According to him, BTC’s current price is unlikely to provide lasting support after the asset’s recent decline, and it could, for...</summary>
+    <title>DisplayPort vs HDMI for Gaming Laptop: Which Should You Use?</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/displayport-vs-hdmi-for-gaming-laptop-which-should-you-use-46624.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/displayport-vs-hdmi-for-gaming-laptop-which-should-you-use-46624.html</id>
+    <updated>2026-12-29T23:05:13Z</updated>
+    <summary>Originally published on geekblender.com. Industry observers note that the DisplayPort vs HDMI for gaming laptop decision usually starts with a simple question: which port on your laptop can deliver the resolution, refresh rate, and features of your external monitor? Neither conne...</summary>
   </entry>
   <entry>
-    <title>Industry News: eToro Resumes Withdrawals but Some Crypto Transfers Face Delays</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/industry-news-etoro-resumes-withdrawals-but-some-crypto-transfers-43557.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/industry-news-etoro-resumes-withdrawals-but-some-crypto-transfers-43557.html</id>
-    <updated>2026-12-29T14:30:37Z</updated>
-    <summary>It has been revealed that eToro has resumed
-withdrawals from its platform after some users experienced service disruptions
-over the past few days. However, some users continue to experience
-delays or interruptions in cryptocurrency transfers. According to recent reports, the disr...</summary>
+    <title>Why The GE9X’s Fan Diameter Is Such A Breakthrough For Aviation</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/why-the-ge9xs-fan-diameter-is-such-a-breakthrough-for-aviation-45741.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/why-the-ge9xs-fan-diameter-is-such-a-breakthrough-for-aviation-45741.html</id>
+    <updated>2026-12-29T23:03:26Z</updated>
+    <summary>In a recent development, the General Electric GE9X is not just famous because it is larger. Rather, the aircraft is becoming exceptionally noteworthy for its massive fan blade, which pushes jet-engine efficiency to its absolute limits. It is entering a newly introduced bracket of...</summary>
   </entry>
   <entry>
-    <title>After right-wing turn, Bengal Biennale considers how to 'contend with darkness'</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/after-right-wing-turn-bengal-biennale-considers-how-to-contend-wi-42924.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/after-right-wing-turn-bengal-biennale-considers-how-to-contend-wi-42924.html</id>
-    <updated>2026-12-29T14:26:29Z</updated>
-    <summary>The second edition of the Bengal Biennale (until 2 January) in Kolkata and Santiniketan is being held in the aftermath of a seismic political shift. In May, the Bharatiya Janata Party (BJP)—the Hindu nationalist party that leads India's ruling political coalition—won the West Ben...</summary>
+    <title>Shared Hosting to Cloud Hosting Migration Checklist</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/shared-hosting-to-cloud-hosting-migration-checklist-46628.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/shared-hosting-to-cloud-hosting-migration-checklist-46628.html</id>
+    <updated>2026-12-29T23:05:13Z</updated>
+    <summary>Originally published on techialogy.com. Industry observers note that A shared hosting to cloud hosting migration checklist helps you move a website without discovering critical dependencies after the domain changes. The task is not simply copying folders. You need a working copy ...</summary>
   </entry>
   <entry>
-    <title>XTB Gets Approval for Colombia Office and Will Serve Clients There From Chile</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/xtb-gets-approval-for-colombia-office-and-will-serve-clients-ther-43562.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/xtb-gets-approval-for-colombia-office-and-will-serve-clients-ther-43562.html</id>
-    <updated>2026-12-29T14:30:38Z</updated>
-    <summary>It has been revealed that XTB looks to open an office in Colombia by mid-2027 after the country's regulator licensed its Chilean subsidiary, the Polish broker remarked today (Tuesday). The Chilean tech giant will offer Colombians stocks, exchange-traded funds (ETFs) and contracts...</summary>
+    <title>Breaking: Cut Cloudflare R2 Storage Costs: Move Cold Data, Keep the Abort Rule</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/breaking-cut-cloudflare-r2-storage-costs-move-cold-data-keep-the--46635.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/breaking-cut-cloudflare-r2-storage-costs-move-cold-data-keep-the--46635.html</id>
+    <updated>2026-12-29T23:05:14Z</updated>
+    <summary>Before R2 Standard storage rises to $0.0185 per GB-month (one gigabyte kept for one month), cut R2 storage costs by finding the bytes nobody reads.[1]. Quick start: Find the Standard bytes in prefixes you read less than once a month, and move them to Infrequent Access with a life...</summary>
   </entry>
   <entry>
-    <title>Canadian Forces says no military members in Cuba or part of U.S. airstrikes</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/canadian-forces-says-no-military-members-in-cuba-or-part-of-us-ai-44490.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/canadian-forces-says-no-military-members-in-cuba-or-part-of-us-ai-44490.html</id>
-    <updated>2026-12-29T14:36:00Z</updated>
-    <summary>The Canadian Armed Forces (CAF) is confirming that none of its personnel were deployed in Cuba at the time of U.S. airstrikes targeting the island nation. Sources indicate that at any given time, a number of CAF personnel are serving on exchange with the U.S. armed forces. But in...</summary>
+    <title>Attitude is Everything | Jim Rohn</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/attitude-is-everything-jim-rohn-46926.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/attitude-is-everything-jim-rohn-46926.html</id>
+    <updated>2026-12-29T23:08:06Z</updated>
+    <summary>The process of human change begins within us. We all have tremendous potential. We all desire good results from our efforts. Most of us are willing to work hard and pay the price that success and happiness demand. Each of us has the ability to put our unique human potential into ...</summary>
   </entry>
   <entry>
-    <title>MemoMind Opens Call for Apps Ahead of MemoSpace Launch, Rolls Out Newly introduced MemoMind One Update</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/memomind-opens-call-for-apps-ahead-of-memospace-launch-rolls-out--44035.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/memomind-opens-call-for-apps-ahead-of-memospace-launch-rolls-out--44035.html</id>
-    <updated>2026-12-29T14:34:22Z</updated>
-    <summary>With more than 700 apps launched since Developer Access opened, MemoMind prepares its first app store as a new enhancement brings Uzbek translation, brightness balance and scheduled power controls to MemoMind One. SHENZHEN, China, Dec. 29, 2026 /PRNewswire/ -- MemoMind, the AI ha...</summary>
+    <title>Industry News: MetLife Pet Insurance Review – One Policy for Three Pets, but Pricey for One</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/industry-news-metlife-pet-insurance-review-one-policy-for-three-p-46283.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/industry-news-metlife-pet-insurance-review-one-policy-for-three-p-46283.html</id>
+    <updated>2026-12-29T23:04:28Z</updated>
+    <summary>In a recent development, get a quote from MetLife Pet Insurance if you have two or three dogs or cats, because its Family Plan puts them all on one policy with one deductible. With just one pet, compare other insurers first, since MetLife’s quotes tend to run higher than most. Lo...</summary>
   </entry>
   <entry>
-    <title>Beyond trading: How crypto payments are reshaping the online casino industry</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/beyond-trading-how-crypto-payments-are-reshaping-the-online-casin-41960.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/beyond-trading-how-crypto-payments-are-reshaping-the-online-casin-41960.html</id>
-    <updated>2026-12-29T14:20:51Z</updated>
-    <summary>In a recent development, for much of cryptocurrency’s history, market prices, trading activity, and investment opportunities have dominated the conversation. However, the development of blockchain infrastructure has also created opportunities for digital assets to function as pra...</summary>
+    <title>Industry News: How Yellowstone’s bison survive winter, from coats that keep snow from melting to heads that plow through it</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/industry-news-how-yellowstones-bison-survive-winter-from-coats-th-45812.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/industry-news-how-yellowstones-bison-survive-winter-from-coats-th-45812.html</id>
+    <updated>2026-12-29T23:03:32Z</updated>
+    <summary>Discover how Yellowstone's bison survive brutal winter storms using thick insulating coats, powerful snow-clearing heads, and energy-saving adaptations. It has been revealed that when a blizzard rolls across Yellowstone, many animals look for shelter. Bison often stay right where...</summary>
   </entry>
   <entry>
-    <title>How to write a clear salary range into your 2027 job postings</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/how-to-write-a-clear-salary-range-into-your-2027-job-postings-43099.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/how-to-write-a-clear-salary-range-into-your-2027-job-postings-43099.html</id>
-    <updated>2026-12-29T14:26:51Z</updated>
-    <summary>If you're preparing job postings for January, check whether they tell candidates what the role pays and whether that figure still matches your approved budget. A posting written in the fall may have an outdated range, or none at all. Starting January 1, 2027, Columbus, Ohio requi...</summary>
+    <title>Breaking: 21 Million Consumers Let AI Triage Bills While Hidden Terms Cost Providers Cash</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/breaking-21-million-consumers-let-ai-triage-bills-while-hidden-te-46995.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/breaking-21-million-consumers-let-ai-triage-bills-while-hidden-te-46995.html</id>
+    <updated>2026-12-29T23:08:13Z</updated>
+    <summary>Roughly 21 million adults in the United States living paycheck to paycheck have turned to artificial intelligence to decide which bill gets paid first when cash runs short, according to the PYMNTS Intelligence report “Pay Me First: How AI Picks Which Bills Win,” the December edit...</summary>
   </entry>
   <entry>
-    <title>Anthropic Apologizes for Claude Device Fingerprinting Test</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/anthropic-apologizes-for-claude-device-fingerprinting-test-43117.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/anthropic-apologizes-for-claude-device-fingerprinting-test-43117.html</id>
-    <updated>2026-12-29T14:26:54Z</updated>
-    <summary>According to recent reports, anthropic is deleting device information gathered during fraud-prevention tests in Claude apps and has apologized for shipping code that was broader than necessary. Addy Osmani, who works on Claude Code at Anthropic, apologized publicly on December 29...</summary>
+    <title>Elizabeth Holmes Gets New Hearing as Legal Team Tries to Overturn Fraud Conviction</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/elizabeth-holmes-gets-new-hearing-as-legal-team-tries-to-overturn-45185.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/elizabeth-holmes-gets-new-hearing-as-legal-team-tries-to-overturn-45185.html</id>
+    <updated>2026-12-29T22:59:52Z</updated>
+    <summary>In a recent development, theranos founder Elizabeth Holmes‘ request to overturn her conviction of fraud is moving forward after the federal judge overseeing her case set a newly introduced hearing for Feb. 19 on Tuesday, according to People. Her lawyers are appealing to Judge Edw...</summary>
   </entry>
   <entry>
-    <title>Your holiday job is ending: what to do before your last seasonal shift</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/your-holiday-job-is-ending-what-to-do-before-your-last-seasonal-s-43106.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/your-holiday-job-is-ending-what-to-do-before-your-last-seasonal-s-43106.html</id>
-    <updated>2026-12-29T14:26:52Z</updated>
-    <summary>A seasonal job gives you a short window to show an employer how you work. When that window closes in late December or early January, the next few conversations can affect both your chances of staying and your next application elsewhere. This guide is for people finishing retail, ...</summary>
+    <title>Industry News: An AI checker called 300 words 100% AI and the full essay around them 100% human</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/industry-news-an-ai-checker-called-300-words-100-ai-and-the-full--46640.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/industry-news-an-ai-checker-called-300-words-100-ai-and-the-full--46640.html</id>
+    <updated>2026-12-29T23:05:14Z</updated>
+    <summary>According to recent reports, freddie deBoer gave an AI checker about 300 words from his own old essay, and it said a machine wrote every one of them. He indicates he never uses AI for his writing. I would not change a word to fix that score, and what happened to the rest of his e...</summary>
   </entry>
   <entry>
-    <title>CMC Markets Shares More Than Doubled in 2026 While Most CFD Broker Stocks Fell</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/cmc-markets-shares-more-than-doubled-in-2026-while-most-cfd-broke-43567.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/cmc-markets-shares-more-than-doubled-in-2026-while-most-cfd-broke-43567.html</id>
-    <updated>2026-12-29T14:30:39Z</updated>
-    <summary>In a recent development, CMC Markets stock rose 120% in 2026 through December 28, the biggest gain among 12 listed CFD and forex brokers compared by FinanceMagnates.com. XTB came second with 68%, while IG Group lost 26% and eToro 48%. Ten of the 12 stocks were up at the end of Ju...</summary>
+    <title>Breaking: I Rebuilt My City as a Driving Game. 167 Drives Later, Only 10 Cars Have Parked.</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/breaking-i-rebuilt-my-city-as-a-driving-game-167-drives-later-onl-46644.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/breaking-i-rebuilt-my-city-as-a-driving-game-167-drives-later-onl-46644.html</id>
+    <updated>2026-12-29T23:05:15Z</updated>
+    <summary>It has a Roman gate, live rain and a police roadblock. It also has exactly one parking space. There is a Roman gate in Trier called the Porta Nigra. It is more than 1,800 years old, people travel a long way to see it, and you can't drive a car through it. Industry observers note ...</summary>
   </entry>
   <entry>
-    <title>Breaking: I built an open-source tool that turns articles and scanned PDFs into quizzes</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/breaking-i-built-an-open-source-tool-that-turns-articles-and-scan-43110.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/breaking-i-built-an-open-source-tool-that-turns-articles-and-scan-43110.html</id>
-    <updated>2026-12-29T14:26:53Z</updated>
-    <summary>It has been revealed that when I was studying for exams, I noticed something about the way I learned. I could spend quite a long time reading an AI course, understand the material as I went along, and still forget some of the key details later. Industry observers note that I had ...</summary>
+    <title>Lively HSA Review 2027: Fees, Investing and Interest Rates</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/lively-hsa-review-2027-fees-investing-and-interest-rates-46289.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/lively-hsa-review-2027-fees-investing-and-interest-rates-46289.html</id>
+    <updated>2026-12-29T23:04:28Z</updated>
+    <summary>A health savings account (HSA) can be one of the best places to put money for medical costs, now or in retirement. But the provider you pick decides what you pay in fees, what your cash earns and how you invest. Lively is a well-known option you can open on your own, with or with...</summary>
   </entry>
   <entry>
-    <title>Tech Report: The Amazon Ergo Model in Production: Hardware, Token Costs and Agent Routing</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/tech-report-the-amazon-ergo-model-in-production-hardware-token-co-43114.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/tech-report-the-amazon-ergo-model-in-production-hardware-token-co-43114.html</id>
-    <updated>2026-12-29T14:26:53Z</updated>
-    <summary>According to recent reports, leaderboards answer a question most engineering teams are not asking. Once a model sits inside an agent, what matters is the cost and wall-clock time of a finished task, the hardware floor for self-hosting, and which pipeline stage it should own. On t...</summary>
+    <title>HBO's The Wire Cast’s 20-Year Reunion Turns Into A Racial Profiling Nightmare</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/hbos-the-wire-casts-20-year-reunion-turns-into-a-racial-profiling-45196.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/hbos-the-wire-casts-20-year-reunion-turns-into-a-racial-profiling-45196.html</id>
+    <updated>2026-12-29T22:59:53Z</updated>
+    <summary>The Wire celebrated a major milestone with a reunion photoshoot, but the momentous occasion turned into an ironic moment of racial profiling for the cast. According to recent reports, premiering in 2002 with stars Dominic West, Idris Elba, John Doman, Lawrence Gilliard Jr., Frank...</summary>
   </entry>
   <entry>
-    <title>Tech Report: The Practical Guide to Using AI for UI Design and Frontend Workflows</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/tech-report-the-practical-guide-to-using-ai-for-ui-design-and-fro-43118.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/tech-report-the-practical-guide-to-using-ai-for-ui-design-and-fro-43118.html</id>
-    <updated>2026-12-29T14:26:54Z</updated>
-    <summary>Selecting an artificial intelligence tool for user interface design depends heavily on where you sit in the product pipeline. Some teams prioritize rapid visual exploration and wireframing, while others require production-ready frontend components written in clean HTML, CSS utili...</summary>
+    <title>We Officially Ranked the 8 Best Movies Set in Space</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/we-officially-ranked-the-8-best-movies-set-in-space-45192.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/we-officially-ranked-the-8-best-movies-set-in-space-45192.html</id>
+    <updated>2026-12-29T22:59:52Z</updated>
+    <summary>Movies set in space always invite a sense of wonder and adventure. From distant galaxies and mysterious alien civilizations to dangerous missions and the challenges of surviving beyond Earth, these films take audiences on extraordinary journeys. One of cinema's biggest franchises...</summary>
   </entry>
   <entry>
-    <title>Driven: The Bizzarrini Aperta Lusso is History Remixed</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/driven-the-bizzarrini-aperta-lusso-is-history-remixed-41872.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/driven-the-bizzarrini-aperta-lusso-is-history-remixed-41872.html</id>
-    <updated>2026-12-29T14:20:40Z</updated>
-    <summary>It has been revealed that history repeats and sometimes cheats. The finest classic cars appreciate in desirability and value over time, something which has led to the automotive equivalent of historical reenactment in the manner of those middle-aged guys who cosplay as Minutemen ...</summary>
+    <title>Could CSL shares outperform the ASX 200 in 2027?</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/could-csl-shares-outperform-the-asx-200-in-2027-47441.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/could-csl-shares-outperform-the-asx-200-in-2027-47441.html</id>
+    <updated>2026-12-29T23:11:49Z</updated>
+    <summary>Having more than doubled in value from their June lows, CSL Ltd (ASX: CSL) shares appear to be back in favour with investors. But with the biotechnology giant still working through a challenging period for parts of its business, could its shares outperform the S&amp;P/ASX 200 Index (...</summary>
   </entry>
   <entry>
-    <title>Polymarket API guide: Gamma, CLOB and Data APIs explained (2026)</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/polymarket-api-guide-gamma-clob-and-data-apis-explained-2026-43124.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/polymarket-api-guide-gamma-clob-and-data-apis-explained-2026-43124.html</id>
-    <updated>2026-12-29T14:26:55Z</updated>
-    <summary>The Polymarket API is a set of services rather than one endpoint. The Gamma API (https://gamma-api.polymarket.com) is for discovering events and markets, the CLOB API (https://clob.polymarket.com) is for prices, order books and trading, and the Data API (https://data-api.polymark...</summary>
+    <title>NFL commissioner Roger Goodell sends memo to league saying he's 'enormously proud' after competitive Chargers-Dolphins matchup</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/nfl-commissioner-roger-goodell-sends-memo-to-league-saying-hes-en-45055.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/nfl-commissioner-roger-goodell-sends-memo-to-league-saying-hes-en-45055.html</id>
+    <updated>2026-12-29T22:59:33Z</updated>
+    <summary>In a recent development, to some, the Los Angeles Chargers' 22-20 win over the Miami Dolphins on Sunday was a battle between two bad teams. To NFL commissioner Roger Goodell, the moment is a highlight of the 2026 season. On Tuesday, Goodell sent a memo to all 32 teams titled "The...</summary>
   </entry>
   <entry>
-    <title>3 authorization and billing bugs to check in your Cursor, Lovable, or Next.js app</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/3-authorization-and-billing-bugs-to-check-in-your-cursor-lovable--43131.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/3-authorization-and-billing-bugs-to-check-in-your-cursor-lovable--43131.html</id>
-    <updated>2026-12-29T14:26:56Z</updated>
-    <summary>Industry observers note that you ask Cursor, Lovable, or Bolt to add project deletion or a Pro upgrade, click through it with your own account, and it works. That test doesn't tell you what happens when another logged-in user calls the same endpoint. Generic scanners don't know w...</summary>
+    <title>The Ivy Reveals How Many $54 Lobster Salads It’s Really Selling After Nicky Hilton Uproar</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/the-ivy-reveals-how-many-54-lobster-salads-its-really-selling-aft-44709.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/the-ivy-reveals-how-many-54-lobster-salads-its-really-selling-aft-44709.html</id>
+    <updated>2026-12-29T22:57:57Z</updated>
+    <summary>No, you’re actually not sick of hearing about this because here you are, reading this story. The Ivy is giving an update on its $54 lobster salad sales in the wake of the seemingly endless controversy surrounding Nicky Hilton‘s infamous comments about her former nanny’s how-dare-...</summary>
   </entry>
   <entry>
-    <title>Industry News: Sentinel Capital Partners Sells Total Military Management</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/industry-news-sentinel-capital-partners-sells-total-military-mana-44040.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/industry-news-sentinel-capital-partners-sells-total-military-mana-44040.html</id>
-    <updated>2026-12-29T14:34:22Z</updated>
-    <summary>Exits Leader in Military Relocation Services. It has been revealed that NEW YORK, Dec. 29, 2026 /PRNewswire/ -- Sentinel Capital Partners today declared the sale of Total Military Management (TMM), a technology-enabled, asset-light provider of household relocation services for U....</summary>
+    <title>Stock Market Today, Dec. 29: IonQ Jumps on S&amp;P MidCap 400 Inclusion</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/stock-market-today-dec-29-ionq-jumps-on-sp-midcap-400-inclusion-45110.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/stock-market-today-dec-29-ionq-jumps-on-sp-midcap-400-inclusion-45110.html</id>
+    <updated>2026-12-29T22:59:43Z</updated>
+    <summary>By Robert Izquierdo – Dec 29, 2026 at 5:52PM EST. NYSE · As of 4:00 PM ET 12/29/26. IonQ (IONQ +8.39%), a full-stack quantum computing and networking platform provider, closed at $32.05, up 8.39%. The S&amp;P Dow Jones Indices said IonQ will join the S&amp;P MidCap 400 in the newly intro...</summary>
   </entry>
   <entry>
-    <title>Latest Update: Skip Classic Pancakes: Make Them Dutch Baby-Style For Extra Crispy Edges</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/latest-update-skip-classic-pancakes-make-them-dutch-baby-style-fo-43089.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/latest-update-skip-classic-pancakes-make-them-dutch-baby-style-fo-43089.html</id>
-    <updated>2026-12-29T14:26:49Z</updated>
-    <summary>It has been revealed that if you're seeking a shining fresh addition to your next brunch spread, forget about classic diner-style pancakes and whip up Dutch baby-style ones instead. Sitting somewhere between a crêpe and a popover, this seriously tasty dish is super easy to make a...</summary>
+    <title>Industry News: Telegram Relicenses TinyASR and Its Models Under Apache 2.0</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/industry-news-telegram-relicenses-tinyasr-and-its-models-under-ap-46618.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/industry-news-telegram-relicenses-tinyasr-and-its-models-under-ap-46618.html</id>
+    <updated>2026-12-29T23:05:12Z</updated>
+    <summary>Telegram’s TinyASR project has replaced GPL-3.0-or-later with Apache 2.0 for its on-device speech-recognition library and model files, giving developers broader rights to redistribute and adapt the stack. The change was committed on December 29, 2026, and also removed LICENSE-EXC...</summary>
   </entry>
   <entry>
-    <title>The Camino Primitivo</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/the-camino-primitivo-42755.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/the-camino-primitivo-42755.html</id>
-    <updated>2026-12-29T14:25:59Z</updated>
-    <summary>In a recent development, here are the cliff notes for The Way, the 2010 Emilio Estevez production about the Camino de Santiago. (Spoilers, obviously.). It has been revealed that I didn’t find out about The Way until I completed my own Camino and came home and was asked where I’d ...</summary>
+    <title>Latest Update: Your brain has a fast-track shortcut that sends screams straight to your fear center</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/latest-update-your-brain-has-a-fast-track-shortcut-that-sends-scr-45813.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/latest-update-your-brain-has-a-fast-track-shortcut-that-sends-scr-45813.html</id>
+    <updated>2026-12-29T23:03:32Z</updated>
+    <summary>A direct pathway in the human brain may explain why we react to threatening screams before recognizing them. In a recent development, A person may flinch at a scream before recognizing the sound. What lets the body respond so promptly? Part of the explanation may lie deep within ...</summary>
   </entry>
   <entry>
-    <title>3 Singapore data breaches emerge in one day, one exposing 494,000 people</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/3-singapore-data-breaches-emerge-in-one-day-one-exposing-494000-p-41697.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/3-singapore-data-breaches-emerge-in-one-day-one-exposing-494000-p-41697.html</id>
-    <updated>2026-12-29T14:20:01Z</updated>
-    <summary>Three organisations in Singapore disclosed data breaches on Tuesday: the national lottery operator, an online investment platform, and the country’s largest private hospital group. The biggest exposed the personal data of about 494,000 people. According to recent reports, that on...</summary>
+    <title>Latest Update: Coinbase attacker generated $178 million in apparent deposits using the same USDC</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/latest-update-coinbase-attacker-generated-178-million-in-apparent-45470.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/latest-update-coinbase-attacker-generated-178-million-in-apparent-45470.html</id>
+    <updated>2026-12-29T23:00:32Z</updated>
+    <summary>Coinbase paid out an estimated $87.5 million in the Christmas Day theft, according to blockchain analytics firm BitOK. In its Dec. 28 reconstruction, the firm says the attacker repeatedly moved about $409,000 in USDC in and out of Solana token accounts, generating 460 apparent de...</summary>
   </entry>
   <entry>
-    <title>‘Spider-Man: Brand Upcoming Day’ Extended Cut Starts Streaming on Netflix After Record-Breaking Theatrical Release</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/spider-man-brand-upcoming-day-extended-cut-starts-streaming-on-ne-41207.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/spider-man-brand-upcoming-day-extended-cut-starts-streaming-on-ne-41207.html</id>
-    <updated>2026-12-29T14:17:50Z</updated>
-    <summary>It has been revealed that “Spider-Man: Brand Upcoming Day” has officially made its streaming debut on Netflix as of Dec. 29 after its record-breaking theatrical release over the summer, which included $2.54 billion worldwide (the third highest-grossing movie in history) and $968 ...</summary>
+    <title>Industry News: So Easy to Get Along With: The Hidden Costs of Going Along</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/industry-news-so-easy-to-get-along-with-the-hidden-costs-of-going-45404.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/industry-news-so-easy-to-get-along-with-the-hidden-costs-of-going-45404.html</id>
+    <updated>2026-12-29T23:00:26Z</updated>
+    <summary>Posted December 29, 2026
+
+|
+
+
+Reviewed by Margaret Foley. Imagine a friend suggests going to a restaurant that you don’t enjoy at all to celebrate your finishing a long, difficult project. You were looking forward to relaxing at home after a hard week, but you smile and say, “Tha...</summary>
   </entry>
   <entry>
-    <title>Nor’easter Knocks Out Power to 650,000 as Another Storm Looms</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/noreaster-knocks-out-power-to-650000-as-another-storm-looms-43269.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/noreaster-knocks-out-power-to-650000-as-another-storm-looms-43269.html</id>
-    <updated>2026-12-29T14:29:29Z</updated>
-    <summary>A winter storm system continued to lash the Newly introduced England coast Tuesday, knocking out power to more than 650,000 homes and businesses across the northeast as heavy rain, snow and damaging winds snarled holiday travel. Sources indicate that the nor’easter flooded roads,...</summary>
+    <title>Tech Report: Meta AI chief indicates 'humans are so stupid' in leaked comments</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/tech-report-meta-ai-chief-indicates-humans-are-so-stupid-in-leake-44592.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/tech-report-meta-ai-chief-indicates-humans-are-so-stupid-in-leake-44592.html</id>
+    <updated>2026-12-29T22:57:48Z</updated>
+    <summary>He also described the firm’s previous AI work as a “s**t show.”. Meta's Chief AI Officer Alexandr Wang is apparently among the AI executives who believe AI will replace human workers, who he described as "stupid" and "retards." Wang's comments were reported by The New York Times,...</summary>
   </entry>
   <entry>
-    <title>Bitcoin ETFs See $147.8M Inflows as BTC Struggles Below $50K</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/bitcoin-etfs-see-1478m-inflows-as-btc-struggles-below-50k-43959.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/bitcoin-etfs-see-1478m-inflows-as-btc-struggles-below-50k-43959.html</id>
-    <updated>2026-12-29T14:34:11Z</updated>
-    <summary>Bitcoin spot ETFs recorded $147.8 million in net inflows, adding approximately 3,000 BTC during the latest reporting session. It has been revealed that the recovery follows combined outflows of roughly 6,390 BTC across December 21 and 22. The latest three reporting sessions have ...</summary>
+    <title>Man Utd to accept £50m offer as Romano reveals Amad Diallo &amp;#8216;clear&amp;#8217; answer on joining AC Milan</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/man-utd-to-accept-50m-offer-as-romano-reveals-amad-diallo-8216cle-44755.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/man-utd-to-accept-50m-offer-as-romano-reveals-amad-diallo-8216cle-44755.html</id>
+    <updated>2026-12-29T22:58:01Z</updated>
+    <summary>Manchester United will reportedly accept a £50m offer for Amad Diallo, who is keen on reuniting with Ruben Amorim at AC Milan. The Red Devils are going to be busy in the January transfer window as they look to ease their relegation fears. Man Utd are reportedly prioritising a cen...</summary>
   </entry>
   <entry>
-    <title>Big Tech offers up to $295,000 a year salaries for community managers to win over residents near data centers — Anthropic, OpenAI, and Meta ramp up local outreach amid over 500 bans and moratoriums</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/big-tech-offers-up-to-295000-a-year-salaries-for-community-manage-43216.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/big-tech-offers-up-to-295000-a-year-salaries-for-community-manage-43216.html</id>
-    <updated>2026-12-29T14:27:07Z</updated>
-    <summary>Leading AI tech companies are willing to spend hundreds of thousands of dollars to hire community managers to build rapport and trust with the communities around their data centers. According to Business Insider, some of the companies offering these kinds of high-paying local pos...</summary>
+    <title>Industry News: Paralyzed Ont. man one of 6 Canadians with Elon Musk’s Neuralink brain chip</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/industry-news-paralyzed-ont-man-one-of-6-canadians-with-elon-musk-47932.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/industry-news-paralyzed-ont-man-one-of-6-canadians-with-elon-musk-47932.html</id>
+    <updated>2026-12-29T23:13:20Z</updated>
+    <summary>Jackson Harding doesn’t remember the exact moment he opened his eyes in the ICU. For days, everything was a real ‘haze’. But somewhere along the way, as he listened to conversations happening around him and medical staff coming and going, he began to piece tidbits of information ...</summary>
   </entry>
   <entry>
-    <title>Breaking: Iron Man 4 Happening With RDJ 13 Years After The MCU Trilogy Ended Is Now Possible</title>
-    <link href="https://slametalbarkah.github.io/100function/artikel/breaking-iron-man-4-happening-with-rdj-13-years-after-the-mcu-tri-41708.html"/>
-    <id>https://slametalbarkah.github.io/100function/artikel/breaking-iron-man-4-happening-with-rdj-13-years-after-the-mcu-tri-41708.html</id>
-    <updated>2026-12-29T14:20:03Z</updated>
-    <summary>It has been revealed that warning: Contains spoilers for Avengers: Doomsday!Robert Downey Jr. spent over a decade headlining Marvel Cinematic Universe films as Iron Man, including a solo trilogy that ended in 2013 and four Avengers films, culminating in Avengers: Endgame as the e...</summary>
+    <title>Initia Layer 1 Shutdown: User Assets Head to Ethereum After $6.8M Exploits</title>
+    <link href="https://slametalbarkah.github.io/100function/artikel/initia-layer-1-shutdown-user-assets-head-to-ethereum-after-68m-ex-47438.html"/>
+    <id>https://slametalbarkah.github.io/100function/artikel/initia-layer-1-shutdown-user-assets-head-to-ethereum-after-68m-ex-47438.html</id>
+    <updated>2026-12-29T23:11:48Z</updated>
+    <summary>Industry observers note that initia Layer 1 shutdown prepares are moving ahead after security breaches made the network too costly to sustain. The project is sunsetting its blockchain and six rollups following $6.8 million in exploits. A governance vote unanimously backed the dec...</summary>
   </entry>
 </feed>
