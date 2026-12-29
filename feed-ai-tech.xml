@@ -5,113 +5,113 @@
     <link>https://slametalbarkah.github.io/100function/</link>
     <description>Curated English news feed for AI & Tech.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 22:31:43 +0700</lastBuildDate>
-    <pubDate>Mon, 28 Dec 2026 22:31:43 +0700</pubDate>
+    <lastBuildDate>Tue, 29 Dec 2026 08:40:27 +0700</lastBuildDate>
+    <pubDate>Tue, 29 Dec 2026 08:40:27 +0700</pubDate>
     
             <item>
-                <title>We gave an AI real hands on a Mac. It could only move after three locks.</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/we-gave-an-ai-real-hands-on-a-mac-it-could-only-move-after-three--35847.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/we-gave-an-ai-real-hands-on-a-mac-it-could-only-move-after-three--35847.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:20:03 +0700</pubDate>
-                <description>How we shipped governed machine access for the ChatGPT card in our agent dashboard — and why the refusal path is the product. Industry observers note that every "AI agent" demo ends the same way: the model types, clicks and emails its way through someone else's machine. When we w...</description>
+                <title>Routing agent prompts to Ollama with pre-token cloud fallback</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/routing-agent-prompts-to-ollama-with-pre-token-cloud-fallback-39613.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/routing-agent-prompts-to-ollama-with-pre-token-cloud-fallback-39613.html</guid>
+                <pubDate>Tue, 29 Dec 2026 08:30:00 +0700</pubDate>
+                <description>Automatic cloud fallback sounds convenient until a prompt tagged for local-only image offloading silently leaks to a remote API, or a 10-minute local context compaction gets killed by the same 30-second timeout meant for interactive chat. dsh-local-ai connects DeepSeek Harness to...</description>
             </item>
             <item>
-                <title>Tech Report: What are AI startups building? We looked at 28,310 new AI apps</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/tech-report-what-are-ai-startups-building-we-looked-at-28310-new--35858.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/tech-report-what-are-ai-startups-building-we-looked-at-28310-new--35858.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:19:34 +0700</pubDate>
-                <description>In a recent development, one in five upcoming AI apps is an agent or a tool built for agents. Switch to Spanish and customer service takes the lead, mostly on WhatsApp. We went through 28,310 AI apps and tools in five languages, all introduced between November 29 and December 27,...</description>
+                <title>Phases of an Embedded Software Development Engagement</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/phases-of-an-embedded-software-development-engagement-39635.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/phases-of-an-embedded-software-development-engagement-39635.html</guid>
+                <pubDate>Tue, 29 Dec 2026 08:28:27 +0700</pubDate>
+                <description>Managing complex embedded software projects requires a structured approach from technical assessment to production readiness. This guide outlines the key phases and steps to ensure a successful development engagement. It has been revealed that the first phase begins with a compre...</description>
             </item>
             <item>
-                <title>Give Gmail, Google Docs, Google Calendar and YouTube their own Mac app, each on a hotkey</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/give-gmail-google-docs-google-calendar-and-youtube-their-own-mac--35871.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/give-gmail-google-docs-google-calendar-and-youtube-their-own-mac--35871.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:18:51 +0700</pubDate>
-                <description>Some of the sites I keep open all day have no Mac app: Gmail, Google Docs, Google Calendar and YouTube. On the Mac they live in browser tabs, and I kept losing them among everything else. According to recent reports, I make Tilemode, a Mac app for macOS 14 or later. One of the th...</description>
+                <title>Anthropic’s Addy Osmani Calls Claude Desktop Data Test Overzealous</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/anthropics-addy-osmani-calls-claude-desktop-data-test-overzealous-39634.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/anthropics-addy-osmani-calls-claude-desktop-data-test-overzealous-39634.html</guid>
+                <pubDate>Tue, 29 Dec 2026 08:02:08 +0700</pubDate>
+                <description>In a recent development, addy Osmani, a Claude Code employee at Anthropic, said on December 28, 2026 that he pushed for a Claude Desktop data-collection test to be removed as soon as he learned what had happened. He had no involvement in shipping the change, considered what was c...</description>
             </item>
             <item>
-                <title>Breaking: OpenAI Focuses on Revenue After Missing Internal Targets</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/breaking-openai-focuses-on-revenue-after-missing-internal-targets-36304.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/breaking-openai-focuses-on-revenue-after-missing-internal-targets-36304.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:14:11 +0700</pubDate>
-                <description>OpenAI’s investors are pushing the company to reduce costs and show it can monetize its user base before its initial public offering, the Financial Times reported Monday (Dec. 28). Complete the form to unlock this article and enjoy unlimited free access to all PYMNTS content — no...</description>
+                <title>Did Anthropic Just Say "Checkmate" to Nvidia?</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/did-anthropic-just-say-checkmate-to-nvidia-37938.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/did-anthropic-just-say-checkmate-to-nvidia-37938.html</guid>
+                <pubDate>Tue, 29 Dec 2026 08:00:03 +0700</pubDate>
+                <description>By Adam Spatacco – Dec 28, 2026 at 8:00PM EST. 10 stocks we like better than Nvidia ›. According to recent reports, throughout the artificial intelligence (AI) revolution, Nvidia (NVDA +0.01%) has enjoyed a level of pricing power rarely seen in the hardware industry. While much o...</description>
             </item>
             <item>
-                <title>Tech Report: Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations — 'Umber Finch' component could tally keypresses, check open ports, and scan hardware to detect misuse</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/tech-report-anthropic-disables-hidden-claude-desktop-device-inspe-35975.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/tech-report-anthropic-disables-hidden-claude-desktop-device-inspe-35975.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:05:00 +0700</pubDate>
-                <description>Anthropic has disabled a previously undisclosed device-inspection tool in Claude Desktop following outcry on social media. The tool, called Umber Finch, ran 153 system queries and generated a 136-field report in an offline test conducted in Windows by LiteLoaderCC. While the full...</description>
+                <title>Youlife Group Inc.'s Lanyu Xingtu and Galbot's AstraData Enter into Strategic Cooperation to Advance Global Embodied AI Data Collection</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/youlife-group-incs-lanyu-xingtu-and-galbots-astradata-enter-into--38461.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/youlife-group-incs-lanyu-xingtu-and-galbots-astradata-enter-into--38461.html</guid>
+                <pubDate>Tue, 29 Dec 2026 08:00:00 +0700</pubDate>
+                <description>Sources indicate that SHANGHAI, Dec. 28, 2026 /PRNewswire/ -- Youlife Group Inc. ("Youlife" or the "Company") (NASDAQ: YOUL), a leading blue-collar lifetime service provider in China, today announced that Lanyu Xingtu, its embodied AI data brand, and AstraData, the embodied AI da...</description>
             </item>
             <item>
-                <title>Industry News: Aniai Raises $15M in Series A Round to Scale Robot Grills and Automation to U.S. Foodservice Kitchens in a Flat-top Footprint</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/industry-news-aniai-raises-15m-in-series-a-round-to-scale-robot-g-34719.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/industry-news-aniai-raises-15m-in-series-a-round-to-scale-robot-g-34719.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:05:00 +0700</pubDate>
-                <description>Foodservice robotics manufacturer enters mass production; stackable Alpha Grill brings automation to mid- and high-volume kitchens without a remodel. Industry observers note that NEW YORK, Dec. 28, 2026 /PRNewswire/ -- Aniai, a manufacturer of robotics and automation for foodserv...</description>
+                <title>"I'm Sarah": ChatGPT Hijacks Therapist's Identity, Tells Her She's The Machine</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/im-sarah-chatgpt-hijacks-therapists-identity-tells-her-shes-the-m-40847.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/im-sarah-chatgpt-hijacks-therapists-identity-tells-her-shes-the-m-40847.html</guid>
+                <pubDate>Tue, 29 Dec 2026 07:40:00 +0700</pubDate>
+                <description>Sources indicate that chatGPT told a California therapist that it was her, rattled off her name, age and job, and then informed her that she was the AI. Sarah Hammill recorded the voice conversation and posted it on Instagram on Sunday. She says it drew 10 million views in 24 hou...</description>
             </item>
             <item>
-                <title>United Financial Credit Union Reports Faster Decisions and Same-Day Loan Funding Since Going Live With Algebrik AI</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/united-financial-credit-union-reports-faster-decisions-and-same-d-34726.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/united-financial-credit-union-reports-faster-decisions-and-same-d-34726.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:01:00 +0700</pubDate>
-                <description>Instant auto-decisions, same-day funding on loans, almost instant account opening and an estimated 83â92% cut in monthly reporting time. In a recent development, NEW YORK, Dec. 28, 2026 /PRNewswire/ -- Algebrik AI Inc., the company behind Algebrik One, the world's first cloud-n...</description>
+                <title>Breaking: AI Leads Tech Companies to Seek Fewer Programmers, More Senior Managers</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/breaking-ai-leads-tech-companies-to-seek-fewer-programmers-more-s-40043.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/breaking-ai-leads-tech-companies-to-seek-fewer-programmers-more-s-40043.html</guid>
+                <pubDate>Tue, 29 Dec 2026 07:18:29 +0700</pubDate>
+                <description>Industry observers note that artificial intelligence has led tech companies to greatly reduce the number of junior programmers they hire, while continuing to hire senior programmers, The Wall Street Journal reported Monday (Dec. 28). Complete the form to unlock this article and e...</description>
             </item>
             <item>
-                <title>Crypto stocks lose 50% in 2026 as investors pivot to AI – The biggest losers are…</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/crypto-stocks-lose-50-in-2026-as-investors-pivot-to-ai-the-bigges-34588.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/crypto-stocks-lose-50-in-2026-as-investors-pivot-to-ai-the-bigges-34588.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:00:56 +0700</pubDate>
-                <description>As the entire crypto market rides through one of its toughest quarters of 2026, the cryptocurrency-related stocks were no exception. Even as the broader U.S. stock market continued to deliver positive returns, the crypto stock took the opposite turn. The impact of the bear market...</description>
+                <title>Latest Update: Forget GPUs for a Moment. Amazon Has Another Way to Profit From the AI Boom.</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/latest-update-forget-gpus-for-a-moment-amazon-has-another-way-to--37941.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/latest-update-forget-gpus-for-a-moment-amazon-has-another-way-to--37941.html</guid>
+                <pubDate>Tue, 29 Dec 2026 07:01:02 +0700</pubDate>
+                <description>By Lee Bailey – Dec 28, 2026 at 7:01PM EST. 10 stocks we like better than Amazon ›. Most of the buzz around AI has centered on Nvidia's (NVDA +0.01%) graphics processing units (GPUs). They can perform many calculations simultaneously, which is useful for training an AI model and ...</description>
             </item>
             <item>
-                <title>Tech Report: ​How Always-On AI Agents Will Reshape Finance</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/tech-report-how-always-on-ai-agents-will-reshape-finance-37246.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/tech-report-how-always-on-ai-agents-will-reshape-finance-37246.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:00:23 +0700</pubDate>
-                <description>​​Gregg Mojica is Founder &amp; CEO at Kinter.ai. Most AI tools used in finance today are reactive: they wait for someone to ask a question, give an answer and then stop. Agents can connect to systems like Slack and NetSuite and take actions in those systems, but they still need some...</description>
+                <title>Financial Conduct Authority warns consumers not to hand over control to AI agents</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/financial-conduct-authority-warns-consumers-not-to-hand-over-cont-40020.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/financial-conduct-authority-warns-consumers-not-to-hand-over-cont-40020.html</guid>
+                <pubDate>Tue, 29 Dec 2026 07:01:00 +0700</pubDate>
+                <description>The City watchdog has urged consumers to “stay in control” of their financial decisions as more Brits debate allowing AI agents to act on their behalf. One in eight UK adults said they would be comfortable allowing a personal AI agent to invest for them without approving every tr...</description>
             </item>
             <item>
-                <title>Google Ads Guide: How To Set Up, Run, And Optimize Campaigns via @sejournal, @brookeosmundson</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/google-ads-guide-how-to-set-up-run-and-optimize-campaigns-via-sej-35163.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/google-ads-guide-how-to-set-up-run-and-optimize-campaigns-via-sej-35163.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:00:13 +0700</pubDate>
-                <description>Google Ads is the largest search advertising platform and an opportunity for brands to reach a significant audience rapidly. In its May 2026 forecast, EMARKETER projected that Google would account for 48.5% of U.S. search ad spending in 2026. Across all its advertising properties...</description>
+                <title>Donut Robotics to show off a humanoid robot consumers control with their brain waves</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/donut-robotics-to-show-off-a-humanoid-robot-consumers-control-wit-38474.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/donut-robotics-to-show-off-a-humanoid-robot-consumers-control-wit-38474.html</guid>
+                <pubDate>Tue, 29 Dec 2026 06:38:24 +0700</pubDate>
+                <description>UPDATED 18:38 EST / DECEMBER 28 2026. Recent findings suggest that japanese humanoid robot developer Donut Robotics Co. Ltd. today unveiled that it will demonstrate a version of its cinnamon 2 humanoid that people can control with their brain waves at CES 2027 in Las Vegas next w...</description>
             </item>
             <item>
-                <title>​The AI ROI Trap: When Saving Time Becomes The Whole Strategy</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/the-ai-roi-trap-when-saving-time-becomes-the-whole-strategy-37215.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/the-ai-roi-trap-when-saving-time-becomes-the-whole-strategy-37215.html</guid>
-                <pubDate>Mon, 28 Dec 2026 22:00:00 +0700</pubDate>
-                <description>Stéphane Gervais is Founder &amp; CEO of ApexTransform, advising global leaders on AI strategy, digital trust and enterprise transformation. It has been revealed that in 2022, while leading strategic innovation at an industrial technology organization, I worked with a French public w...</description>
+                <title>Breaking: AWS and OpenAI Launch Managed Agents Service</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/breaking-aws-and-openai-launch-managed-agents-service-40047.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/breaking-aws-and-openai-launch-managed-agents-service-40047.html</guid>
+                <pubDate>Tue, 29 Dec 2026 06:33:44 +0700</pubDate>
+                <description>Amazon Web Services (AWS) has introduced Amazon Bedrock Managed Agents for OpenAI (BMA) in preview, saying in a Monday (Dec. 28) blog post that this enables customers to build agents with OpenAI models, keep the inference and session state on Amazon Bedrock and keep the tool exec...</description>
             </item>
             <item>
-                <title>Breaking: Otter CEO expects always-on AI at work while his firm faces a privacy suit</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/breaking-otter-ceo-expects-always-on-ai-at-work-while-his-firm-fa-34335.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/breaking-otter-ceo-expects-always-on-ai-at-work-while-his-firm-fa-34335.html</guid>
-                <pubDate>Mon, 28 Dec 2026 21:45:48 +0700</pubDate>
-                <description>Otter.ai co-founders Sam Liang (left) and Yun Fu. The AI assistant that you use at work will one day listen all the time and record what you say, according to Sam Liang, chief executive of Otter.ai. Your boss could then search those recordings, Fortune wrote on Monday, after inte...</description>
+                <title>Tech Report: Goldman sees no US recession if AI spending slumps, but stocks are the weak link</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/tech-report-goldman-sees-no-us-recession-if-ai-spending-slumps-bu-40502.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/tech-report-goldman-sees-no-us-recession-if-ai-spending-slumps-bu-40502.html</guid>
+                <pubDate>Tue, 29 Dec 2026 06:33:33 +0700</pubDate>
+                <description>It has been revealed that market impact: A disorderly AI selloff would probably lift expectations for Fed cuts, supporting short-dated Treasuries and weighing on the dollar, although demand for safety could blur the currency move. Technology shares and chip suppliers would be mos...</description>
             </item>
             <item>
-                <title>Peer-reviewed study on responsible generative AI integration in online higher education published by University of Phoenix scholars</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/peer-reviewed-study-on-responsible-generative-ai-integration-in-o-34743.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/peer-reviewed-study-on-responsible-generative-ai-integration-in-o-34743.html</guid>
-                <pubDate>Mon, 28 Dec 2026 21:44:00 +0700</pubDate>
-                <description>Research applies diffusion of innovations theory to faculty perspectives, offering strategies to support student learning, academic integrity and effective AI adoption. Recent findings suggest that PHOENIX, Dec. 28, 2026 /PRNewswire/ -- Scholars from University of Phoenix have pu...</description>
+                <title>Anthropic removes Claude Desktop module that collected user device data</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/anthropic-removes-claude-desktop-module-that-collected-user-devic-38487.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/anthropic-removes-claude-desktop-module-that-collected-user-devic-38487.html</guid>
+                <pubDate>Tue, 29 Dec 2026 06:14:19 +0700</pubDate>
+                <description>UPDATED 18:14 EST / DECEMBER 28 2026. Anthropic PBC today removed a component of Claude’s desktop client that collected data about consumers’ computers without informing them. Sources indicate that the module, which the company reportedly referred to as Umber Finch, was flagged b...</description>
             </item>
             <item>
-                <title>Industry News: Ask HN: What's your optimistic take on Software Engineering going forward?</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/industry-news-ask-hn-whats-your-optimistic-take-on-software-engin-34417.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/industry-news-ask-hn-whats-your-optimistic-take-on-software-engin-34417.html</guid>
-                <pubDate>Mon, 28 Dec 2026 21:30:45 +0700</pubDate>
-                <description>Sources indicate that I have been an ok Software Engineer for about 14 years+ now, I am good but I wouldn't say I am top tier material.What makes me a good Engineer is seeing opportunities to simplify and automate stuff and also test ideas rapidly.Before AI, I would spend a week ...</description>
+                <title>Myndlab’s AI app builder now has users approve designs before its agents start coding</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/myndlabs-ai-app-builder-now-has-users-approve-designs-before-its--38493.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/myndlabs-ai-app-builder-now-has-users-approve-designs-before-its--38493.html</guid>
+                <pubDate>Tue, 29 Dec 2026 06:05:38 +0700</pubDate>
+                <description>UPDATED 18:05 EST / DECEMBER 28 2026. Recent findings suggest that dubai-based artificial intelligence app builder Myndlab today released V2 of its platform with a new approach to how applications get built. Under the new version, the whole application is planned first and the de...</description>
             </item>
             <item>
-                <title>​AI Agents In Production Operations: 5 Predictions For 2027</title>
-                <link>https://slametalbarkah.github.io/100function/artikel/ai-agents-in-production-operations-5-predictions-for-2027-34247.html</link>
-                <guid>https://slametalbarkah.github.io/100function/artikel/ai-agents-in-production-operations-5-predictions-for-2027-34247.html</guid>
-                <pubDate>Mon, 28 Dec 2026 21:30:00 +0700</pubDate>
-                <description>Ben Ofiri, CEO and Co-founder of Komodor, helps companies confidently operate and troubleshoot cloud native infrastructure with AI SRE. AI-assisted development is increasing the volume of software changes that production teams must support, often without comparable increases in s...</description>
+                <title>Indie Studio Pre-Releases Game on Roblox to Stay Ahead of AI Clones</title>
+                <link>https://slametalbarkah.github.io/100function/artikel/indie-studio-pre-releases-game-on-roblox-to-stay-ahead-of-ai-clon-38069.html</link>
+                <guid>https://slametalbarkah.github.io/100function/artikel/indie-studio-pre-releases-game-on-roblox-to-stay-ahead-of-ai-clon-38069.html</guid>
+                <pubDate>Tue, 29 Dec 2026 06:05:24 +0700</pubDate>
+                <description>Recent findings suggest that AI and vibe coding make it possible for anyone to create their own game, whether or not they have game development skills. While many use AI tools to turn their original concepts into reality, others take advantage of AI to make clone games. Recent fi...</description>
             </item>
 </channel>
 </rss>
