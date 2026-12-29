@@ -5,360 +5,360 @@
   "feed_url": "https://slametalbarkah.github.io/100function/feed.json",
   "items": [
     {
-      "id": "39619",
-      "url": "https://slametalbarkah.github.io/100function/artikel/a-maintainer-asked-what-evidence-i-had-that-my-change-was-better--39619.html",
-      "title": "A maintainer asked what evidence I had that my change was better. I had none",
-      "content_text": "Sources indicate that in August I added two sentences to the tool descriptions in Jaeger's MCP server. An agent reads those descriptions to decide which tool to call. I wanted it to know which call is heavy and which one is light. The first sentence was for the tool that returns full span details:. Prefer a small, targeted set of span IDs; requesting an entire trace's spans produces a large response. It has been revealed that the second was for the tool that returns the outline of a trace. I add",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Froshansingh.systems%2Fblog%2Fdevto-cover9.png%3Fv%3Dd9d92bc7",
-      "date_published": "2026-12-29T08:30:00+07:00",
+      "id": "44023",
+      "url": "https://slametalbarkah.github.io/100function/artikel/latest-update-abc-awards-100000-in-cardiac-electrophysiology-fell-44023.html",
+      "title": "Latest Update: ABC Awards $100,000 in Cardiac Electrophysiology Fellowship Funding",
+      "content_text": "Ndausung Udongwo, MD, and Simon Feseha, MD, will each receive $50,000 to support advanced subspecialty training at the University of Kansas and the University of Colorado, respectively. WASHINGTON, Dec. 29, 2026 /PRNewswire/ -- The Association of Black Cardiologists (ABC) has selected two physicians to receive its 2027â2028 Cardiac Electrophysiology (EP) Fellowship Support Award: Ndausung Udongwo, MD, an assistant professor of cardiology at Morehouse School of Medicine (MSM), and Simon Feseha,",
+      "image": "https://mmx.prnewswire.com/media/MS2059085/Association-of-Black-Cardiologists-Image.jpg?id=OA3145534&p=facebook",
+      "date_published": "2026-12-29T21:32:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "39613",
-      "url": "https://slametalbarkah.github.io/100function/artikel/routing-agent-prompts-to-ollama-with-pre-token-cloud-fallback-39613.html",
-      "title": "Routing agent prompts to Ollama with pre-token cloud fallback",
-      "content_text": "Automatic cloud fallback sounds convenient until a prompt tagged for local-only image offloading silently leaks to a remote API, or a 10-minute local context compaction gets killed by the same 30-second timeout meant for interactive chat. dsh-local-ai connects DeepSeek Harness to local Ollama and OpenAI-compatible servers (LM Studio, vLLM, llama.cpp --server) while drawing hard lines around fallback timing, compaction deadlines, concurrency queues, and approval-gated model mutations. Industry ob",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2FPerryLink%2Fperrylink-devto-covers%2Fmain%2Fcovers%2Fbatch-01%2F08-dsh-local-ai.png",
-      "date_published": "2026-12-29T08:30:00+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "39625",
-      "url": "https://slametalbarkah.github.io/100function/artikel/how-we-published-5-remote-mcp-servers-to-the-official-mcp-registr-39625.html",
-      "title": "How We Published 5 Remote MCP Servers to the Official MCP Registry Without GitHub (Ed25519 HTTP Auth + BYOK)",
-      "content_text": "Most tutorials for the Official Model Context Protocol (MCP) Registry (registry.modelcontextprotocol.io) assume you are publishing under io.github./* using mcp-publisher login github. When we shipped K-MCP Cloud — 5 production Streamable HTTP MCP servers on Cloudflare Workers exposing 52 Korean business, tax, customs, real-estate, and MFDS regulatory tools — we wanted two things:. Here is the exact, working flow we used to publish all 5 remote servers with HTTP 200 directly against the Official ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ftt424h0eivbtsy8sgo5s.png",
-      "date_published": "2026-12-29T08:29:41+07:00",
+      "id": "44420",
+      "url": "https://slametalbarkah.github.io/100function/artikel/leaders-dont-ignore-the-experts-you-already-have-44420.html",
+      "title": "Leaders, Don't Ignore The Experts You Already Have",
+      "content_text": "Heather Baker, president and publisher of AY Media Group, is an award-winning journalist with 30 years building audience trust. Would you take an expert’s advice more seriously if you had to fly them in?​. Sources indicate that I have spent 30 years in publishing, marketing and advertising in Arkansas. As president and publisher of AY Media Group, I have worked with businesses across the state to figure out who they need to reach, what those customers care about and where to put their money. I h",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6a4fa4ea5f5e098077ad5bcd/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "date_published": "2026-12-29T21:30:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "39631",
-      "url": "https://slametalbarkah.github.io/100function/artikel/latest-update-fixing-youdao-dictionary-wordbook-encoding-gb18030u-39631.html",
-      "title": "Latest Update: Fixing Youdao Dictionary Wordbook Encoding (GB18030/UTF-8), Broken XML Entities, and Anki TSV Migration with Zero-Dependency Python",
-      "content_text": "If you study English, Japanese, or technical literature with Youdao Dictionary (dict.youdao.com), you have probably exported a personal wordbook to move it into Anki or clean it up in Excel — and immediately hit one of three classic data bugs:. Below is the exact zero-dependency Python 3 pipeline I use to detect encodings automatically, sanitize Youdao XML, deduplicate noisy wordlists, and generate clean Anki TSV / UTF-8 BOM CSV / printable A4 study sheets — plus a few cross-platform macOS/Windo",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fordr1x35gja5m694wk9o.png",
-      "date_published": "2026-12-29T08:28:38+07:00",
+      "id": "44410",
+      "url": "https://slametalbarkah.github.io/100function/artikel/why-your-compliance-program-shouldnt-have-an-audit-season-44410.html",
+      "title": "Why Your Compliance Program Shouldn’t Have An Audit Season",
+      "content_text": "Girish Redekar is Co-founder and CEO of Sprinto, building the future of trust for high-growth companies. It’s the first week of March, and SOC 2 fieldwork starts in three weeks. Someone opens a spreadsheet of the controls the auditor will test and starts working backward. The October access review that slipped gets done now. An engineering manager gets a message asking him to explain a production change he approved in July and no longer remembers. Nobody in that room is cutting corners. I’ve bee",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6b32d1570a23a4975d0a698b/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "date_published": "2026-12-29T21:30:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "39635",
-      "url": "https://slametalbarkah.github.io/100function/artikel/phases-of-an-embedded-software-development-engagement-39635.html",
-      "title": "Phases of an Embedded Software Development Engagement",
-      "content_text": "Managing complex embedded software projects requires a structured approach from technical assessment to production readiness. This guide outlines the key phases and steps to ensure a successful development engagement. It has been revealed that the first phase begins with a comprehensive technical assessment. This stage is crucial for identifying potential risks and ensuring hardware compatibility. The output includes a risk register and a hardware compatibility review. Additionally, this phase i",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fkzk6h9geya0rb8ybbdr7.png",
-      "date_published": "2026-12-29T08:28:27+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "39645",
-      "url": "https://slametalbarkah.github.io/100function/artikel/practical-esp32-power-methods-for-different-use-cases-39645.html",
-      "title": "Practical ESP32 Power Methods for Different Use Cases",
-      "content_text": "Recent findings suggest that selecting the appropriate power method for your ESP32 project depends on the specific use case, whether it's for bench development, panel-mounted industrial installations, or battery-powered field devices. Each scenario requires different components and considerations to ensure reliable operation. Recent findings suggest that for development and prototyping, powering an ESP32 via USB is the simplest method. It requires no additional components or complex wiring. Howe",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fewf9krjbfapszhkbpty3.png",
-      "date_published": "2026-12-29T08:25:19+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "37887",
-      "url": "https://slametalbarkah.github.io/100function/artikel/tech-report-giants-vs-lions-live-updates-inactives-where-to-watch-37887.html",
-      "title": "Tech Report: Giants vs. Lions live updates, inactives, where to watch: Detroit, Upcoming York battle for NFC division leads with Amon-Ra St. Brown ruled active",
-      "content_text": "Industry observers note that the Fresh York Giants and Detroit Lions will close out Week 16 with an NFC showdown on \"Monday Night Football.\" Kickoff is set for 8:15 p.m. ET at Ford Field in Detroit, and the game will air on ABC and ESPN. In a recent development, the Giants (8-5-1) remain atop the NFC East — but just barely, as the Washington Commanders continue to climb the ranks, now at 7-7-1. The defense is coming off a strong showing against the Cleveland Browns in Week 15, forcing three turn",
-      "image": "https://s.yimg.com/lo/mysterio/api/806ec9f1e2d7cb87c3d72de72c8cca47c74e13d559db390100b0d44d033ae348/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F92d87f26-aabd-44ce-8925-8e9d16486e8a",
-      "date_published": "2026-12-29T08:23:34+07:00",
-      "language": "en",
-      "tags": [
-        "Gadgets"
-      ]
-    },
-    {
-      "id": "38760",
-      "url": "https://slametalbarkah.github.io/100function/artikel/industry-news-breakthrough-drug-targets-the-harmful-protein-behin-38760.html",
-      "title": "Industry News: Breakthrough Drug Targets the Harmful Protein Behind a Devastating Genetic Disease",
-      "content_text": "Scientists have developed an experimental drug that could protect against organ damage caused by a rare, devastating genetic disorder. An experimental drug that selectively destroys a harmful protein has prevented liver damage in mice with a rare, fatal genetic disorder. Rather than attempting to correct the mutation responsible for the disease, the treatment harnesses the cell’s own protein disposal machinery to eliminate its destructive effects. Sources indicate that developed by researchers a",
+      "id": "44027",
+      "url": "https://slametalbarkah.github.io/100function/artikel/wand-ai-acquires-quantillium-to-accelerate-autonomous-financial-i-44027.html",
+      "title": "Wand AI Acquires Quantillium to Accelerate Autonomous Financial Intelligence and Expand Its AI Workforce Capabilities",
+      "content_text": "Acquisition combines global financial data infrastructure with Wand AI's autonomous agent platform, enabling financial institutions and enterprises to deploy AI workers capable of performing complex financial research, analysis, decision-support workflows, and autonomous investments. PALO ALTO, Calif., Dec. 29, 2026 /PRNewswire/ -- Wand AI, a pioneer in autonomous AI labor infrastructure and the operating system for the emerging hybrid workforce, today declared the acquisition of Quantillium, a ",
       "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
-      "date_published": "2026-12-29T08:22:15+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "40550",
-      "url": "https://slametalbarkah.github.io/100function/artikel/robbins-llp-urges-ptlo-stockholders-to-contact-the-firm-for-infor-40550.html",
-      "title": "Robbins LLP Urges PTLO Stockholders to Contact the Firm for Information About the Portillo's Inc. Class Action Lawsuit",
-      "content_text": "SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors it has filed a class action lawsuit on behalf of all purchasers of Portillo's Inc. (\"Portillo's\") (NASDAQ: PTLO) common stock between September 19, 2023 and May 4, 2026, inclusive (the \"Class Period\"). The complaint, filed in the Northern District of Illinois, alleges violations of sections 10(b) and 20(a) of the Securities Exchange Act of 1934 and U.S. Securities and Exchange Commission Rule 10b-5",
-      "image": "https://mmx.prnewswire.com/media/MS559099/Robbins-LLP-Logo.jpg?id=OA3145097&p=facebook",
-      "date_published": "2026-12-29T08:21:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "38012",
-      "url": "https://slametalbarkah.github.io/100function/artikel/the-rookie-season-9-officially-confirms-a-major-crossover-event-38012.html",
-      "title": "‘The Rookie’ Season 9 Officially Confirms a Major Crossover Event",
-      "content_text": "If the intention behind the final few minutes of the eighth season of The Rookie was to leave fans worrying about whether or not Tim Bradford and Lucy Chen would make it out of their ordeal alive, somebody at ABC might want to have a quiet word with the publicity department. Having gone to the trouble of kidnapping the pair of them almost immediately after Tim had asked Lucy to marry him, the network has subsequently been quite happy to tell everybody about the lovely time the two of them are go",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/the-rookie-john-nolan-nathan-fillion.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-29T08:20:18+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "39278",
-      "url": "https://slametalbarkah.github.io/100function/artikel/empty-nest-move-the-kids-share-of-your-budget-into-your-401k-39278.html",
-      "title": "Empty Nest? Move the Kids’ Share of Your Budget Into Your 401(k)",
-      "content_text": "When your last child moves out, add up what you were spending on the kids and raise your 401(k) contribution by that amount before you get used to having the extra money. From the year you turn 50, a higher contribution limit makes room for it. Then decide whether your house is bigger than you need. When the kids leave home, married couples with a 401(k) at work raise their contributions by less than 1% of pay, Boston College’s Center for Retirement Research found in 2016. Most of what they’d sp",
-      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/empty-nest-dump-truck-pouring-gold-coins.webp",
-      "date_published": "2026-12-29T08:20:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "38463",
-      "url": "https://slametalbarkah.github.io/100function/artikel/hackers-breach-ansible-galaxy-automation-workflow-registry-38463.html",
-      "title": "Hackers breach Ansible Galaxy automation workflow registry",
-      "content_text": "UPDATED 20:19 EST / DECEMBER 28 2026. Hackers have breached a platform that users of Ansible, a popular infrastructure management platform, rely on to share automation workflows. In a recent development, the incident was made public today by Lava Labs Inc., a provider of cybersecurity software for data center operators. The disclosure comes two days after the startup first discovered the breach. Lava believes that the cyberattack began more than two weeks earlier, on Dec. 7. Industry observers n",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/code-1.png",
-      "date_published": "2026-12-29T08:19:53+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "37535",
-      "url": "https://slametalbarkah.github.io/100function/artikel/neons-jeff-deutchman-to-exit-studio-after-nearly-a-decade-37535.html",
-      "title": "Neon’s Jeff Deutchman to Exit Studio After Nearly a Decade",
-      "content_text": "Jeff Deutchman, president of acquisition, production and development at Neon, is set to step down from his role at the end of the year after almost a decade at the studio, Variety has confirmed. “After ten remarkable years, I’ve decided to leave Neon,” Deutchman revealed in a statement. “Overseeing the company’s acquisitions and production slate through every chapter of Neon’s growth has been an unforgettable privilege. I’m enormously proud of what we built together and deeply grateful to Tom an",
-      "image": "https://variety.com/wp-content/uploads/2026/12/MixCollage-28-Dec-2026-06-53-PM-8297.jpg?crop=0px%2C0px%2C1200px%2C675px&resize=1000%2C563",
-      "date_published": "2026-12-29T08:18:31+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "40554",
-      "url": "https://slametalbarkah.github.io/100function/artikel/nuscale-power-corporation-class-action-reminder-robbins-llp-encou-40554.html",
-      "title": "NuScale Power Corporation Class Action Reminder - Robbins LLP Encourages SMR Investors to Contact the Firm for Information About Their Rights",
-      "content_text": "SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all persons who purchased or otherwise acquired NuScale Power Corporation (NYSE: SMR) securities between February 27, 2026 and September 10, 2026, inclusive (the \"Class Period\"). NuScale purports to redefine nuclear power through the development of proprietary small module reactors (\"SMRs\") and associated technology that purportedly will deliver safe, scal",
-      "image": "https://mmx.prnewswire.com/media/MS559099/Robbins-LLP-Logo.jpg?id=OA3145085&p=facebook",
-      "date_published": "2026-12-29T08:16:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "38007",
-      "url": "https://slametalbarkah.github.io/100function/artikel/yellowstone-star-confirms-why-he-lost-key-role-in-russell-crowe-w-38007.html",
-      "title": "Yellowstone Star Confirms Why He Lost Key Role In Russell Crowe Western",
-      "content_text": "A Yellowstone star reveals why he lost an important role in Russell Crowe's 3:10 to Yuma. Industry observers note that the Western film directed by James Mangold was released in 2007 and features Crowe in the role of Ben Wade, a ruthless leader of an outlaw gang who is pursued by rancher Dan Evans (Christian Bale). The cast also features Peter Fonda as bounty hunter Byron McElroy, Ben Foster as Wade's brutal right-hand man, Charlie Prince, Gretchen Mol as Dan's wife, Alice Evans, Logan Lerman as",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/wes-bentley-and-josh-holloway-shaking-hands-in-yellowstone.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-29T08:15:49+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "38015",
-      "url": "https://slametalbarkah.github.io/100function/artikel/industry-news-paramounts-27-episode-dark-fantasy-thriller-masterp-38015.html",
-      "title": "Industry News: Paramount+’s 27-Episode Dark Fantasy Thriller Masterpiece Delivers S-Tier Visuals & Mythology",
-      "content_text": "Paramount+’s 27-episode dark fantasy thriller combines stunning gothic visuals with rich supernatural mythology inspired by classic horror literature. Released in 2014 on Showtime, this modern masterpiece blends folk horror, supernatural thriller, and dark fantasy elements to create a uniquely immersive series with exceptional worldbuilding led by one of Josh Hartnett's career-best performances. If you enjoy gothic-themed series like Carnival Row and Taboo, make sure to check out this outstandin",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/penny-dreadful-josh-hartnett.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-29T08:15:21+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "38965",
-      "url": "https://slametalbarkah.github.io/100function/artikel/tech-report-mrbeasts-squid-game-video-earned-him-370-per-1000-vie-38965.html",
-      "title": "Tech Report: MrBeast’s Squid Game video earned him $3.70 per 1,000 views",
-      "content_text": "YouTube‘s RPM is a bit like its recommendation algorithm: No one on the outside really knows how things work internally–and for creators, YMMV. RPM (which stands for “Revenue Per Mile” and is the amount of AdSense creators get paid per 1,000 views after YouTube’s 45% cut) is always calculated using the same formula, but there are limitless factors that can affect just how much they’re earning. One creator’s RPM might be wildly different from another’s. (We’ll get into that more below, with data ",
-      "image": "https://www.tubefilter.com/wp-content/uploads/2026/12/estimated.jpg",
-      "date_published": "2026-12-29T08:11:58+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "37937",
-      "url": "https://slametalbarkah.github.io/100function/artikel/sandisk-stock-was-a-laggard-today-does-that-make-it-a-sell-37937.html",
-      "title": "Sandisk Stock Was a Laggard Today, Does That Make it a Sell?",
-      "content_text": "By Eric Volkman – Dec 28, 2026 at 8:11PM EST. 10 stocks we like better than Sandisk ›. There were better stock investments than Sandisk (SNDK +0.27%) as the stock market began its final trading week of this year. Shares of the veteran flash memory maker generally traded down on Monday, before staging a modest late-session rally. That left them with only a 0.3% gain on the day; this from a stock that has seen some impressive pops lately. That weakness wasn't the company's fault; rather, it was fe",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F69889bfd6951baebc319ec530ba779f26e77295f-1290x860.jpg&w=1200&op=resize",
-      "date_published": "2026-12-29T08:11:54+07:00",
-      "language": "en",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "38739",
-      "url": "https://slametalbarkah.github.io/100function/artikel/scientists-searching-the-high-andes-at-night-with-ultraviolet-lam-38739.html",
-      "title": "Scientists searching the high Andes at night with ultraviolet lamps found a new scorpion species",
-      "content_text": "A newly discovered scorpion species in Chile's Andes appears to live nowhere else on Earth, thriving only in harsh, volcanic terrain around 4,000 meters (13,000 feet) above sea level. A small yellowish scorpion lives on volcanic slopes in the far north of Chile, about 13,000 feet (4,000 meters) up in the Andes. It has been revealed that until December 2026 it had no scientific name. Researchers have now described it as a latest species, Brachistosternus ascotan. So far the scorpion is known from",
-      "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/26192929/5731-scorpions-uv.jpg",
-      "date_published": "2026-12-29T08:11:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "40558",
-      "url": "https://slametalbarkah.github.io/100function/artikel/robbins-llp-urges-mdln-stockholders-who-lost-money-investing-in-m-40558.html",
-      "title": "Robbins LLP Urges MDLN Stockholders Who Lost Money Investing in Medline Inc. to Contact the Firm for Information About Leading the Class Action",
-      "content_text": "Industry observers note that SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all persons who purchased or otherwise acquired Medline Inc. (NASDAQ: MDLN) Class A common stock between December 16, 2025 and August 4, 2026, inclusive (the \"Class Period\"). Medline is the largest provider of medical-surgical (\"med-surg\") products and supply chain solutions in the United States. The complaint alleges that Medl",
-      "image": "https://mmx.prnewswire.com/media/MS559099/Robbins-LLP-Logo.jpg?id=OA3145077&p=facebook",
-      "date_published": "2026-12-29T08:10:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "40561",
-      "url": "https://slametalbarkah.github.io/100function/artikel/robbins-llp-urges-mntk-stockholders-who-lost-money-investing-in-m-40561.html",
-      "title": "Robbins LLP Urges MNTK Stockholders Who Lost Money Investing in Montauk Renewables, Inc. to Contact the Firm for Information About Leading the Class Action",
-      "content_text": "Sources indicate that SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all persons who purchased or otherwise acquired Montauk Renewables, Inc. (NASDAQ: MNTK) securities between August 5, 2026 and November 9, 2026, inclusive (the \"Class Period\"). Montauk is a renewable energy company that engages in recovery and processing of biogas from landfills and other non-fossil fuel sources. The complaint alleges ",
-      "image": "https://mmx.prnewswire.com/media/MS559099/Robbins-LLP-Logo.jpg?id=OA3145084&p=facebook",
-      "date_published": "2026-12-29T08:08:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "40564",
-      "url": "https://slametalbarkah.github.io/100function/artikel/breaking-sun-home-saunas-warranty-now-covers-up-to-7-years-of-par-40564.html",
-      "title": "Breaking: Sun Home Saunas Warranty Now Covers Up to 7 Years of Parts and Labor on Infrared Heaters",
-      "content_text": "Sun Home extends repair labor coverage from 90 days to the full warranty term of each covered part on Eclipse, Pod and Luminar saunas. According to recent reports, SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Sun Home Saunas now covers parts and professional repair labor for up to seven years on the infrared heaters and cabinetry of its Eclipse, Pod and Luminar saunas. The written warranty applies to U.S. residential orders placed on or after January 1, 2027. Recent findings suggest that the Luminar",
-      "image": "https://mmx.prnewswire.com/media/MS1802259/Sun-Home-Saunas-Logo.jpg?id=OA3145141&p=facebook",
-      "date_published": "2026-12-29T08:03:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "39634",
-      "url": "https://slametalbarkah.github.io/100function/artikel/anthropics-addy-osmani-calls-claude-desktop-data-test-overzealous-39634.html",
-      "title": "Anthropic’s Addy Osmani Calls Claude Desktop Data Test Overzealous",
-      "content_text": "In a recent development, addy Osmani, a Claude Code employee at Anthropic, said on December 28, 2026 that he pushed for a Claude Desktop data-collection test to be removed as soon as he learned what had happened. He had no involvement in shipping the change, considered what was collected overzealous and asked Anthropic to hold a much higher bar for developer experience. His appeal was a personal request, not an announcement of a new organization standard. The criticism came after Osmani confirme",
-      "image": "https://www.unite.ai/wp-content/uploads/2026/12/anthropics-addy-osmani-calls-claude-desktop-data-test-overzealous.webp",
-      "date_published": "2026-12-29T08:02:08+07:00",
+      "date_published": "2026-12-29T21:30:00+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "38364",
-      "url": "https://slametalbarkah.github.io/100function/artikel/us-dollar-indexs-824-rally-faces-a-key-test-what-it-means-for-bit-38364.html",
-      "title": "U.S. Dollar Index’s 8.24% rally faces a KEY test – What it means for Bitcoin",
-      "content_text": "Is the market heading into 2027 with a potential DXY reversal? No doubt, recent crypto weakness has closely aligned with dollar strength. The DXY index has risen by 8.24%, marking the best yearly increase since the 8.4% rise in 2022. But in 2023, a depreciating dollar was accompanied by a 112% rebound in the crypto, emphasizing the negative correlation between the two. According to AMBCrypto, this makes the latest DXY trend particularly important. As the chart below shows, the Dollar Index was o",
-      "image": "https://ambcrypto.com/wp-content/uploads/2026/12/Ritika-29-e1798448614816.jpg",
-      "date_published": "2026-12-29T08:00:24+07:00",
+      "id": "43963",
+      "url": "https://slametalbarkah.github.io/100function/artikel/peter-schiff-warns-bitcoin-investors-to-prepare-for-a-drop-below--43963.html",
+      "title": "Peter Schiff Warns Bitcoin Investors to Prepare for a Drop Below $40K",
+      "content_text": "Well-known Bitcoin doomer Peter Schiff has once again dunked on the OG cryptocurrency, saying it could fall below $40,000 in the first quarter of 2027. According to him, BTC’s current price is unlikely to provide lasting support after the asset’s recent decline, and it could, for the first time ever, go three years in a row in the red. Support is a price where buyers tend to step in, while resistance is where rallies tend to stall, and Schiff, in his latest podcast, described $50,000 as BTC’s ma",
+      "image": "https://cryptopotato.com/wp-content/uploads/2024/04/Peter_Schiff-1.jpg",
+      "date_published": "2026-12-29T21:25:46+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "38027",
-      "url": "https://slametalbarkah.github.io/100function/artikel/5-nintendo-wii-classics-that-deserve-switch-2-ports-in-2027-38027.html",
-      "title": "5 Nintendo Wii Classics That Deserve Switch 2 Ports In 2027",
-      "content_text": "In a recent development, the Nintendo Wii was a revolutionary piece of hardware, and its ideas are still guiding Nintendo consoles today. While none of its successors relied on motion controls to the same degree, the Wii U, Switch, and Nintendo Switch 2 have all featured motion control options, and some of their best games have followed in the wake of titles released on the Wii. 20 years later, it's high time for some of the Wii's best games to return on modern hardware. Games like Super Mario G",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/2006-video-game-masterpieces-midna-link-zelda-twilight-princess.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-29T08:00:21+07:00",
+      "id": "43557",
+      "url": "https://slametalbarkah.github.io/100function/artikel/industry-news-etoro-resumes-withdrawals-but-some-crypto-transfers-43557.html",
+      "title": "Industry News: eToro Resumes Withdrawals but Some Crypto Transfers Face Delays",
+      "content_text": "It has been revealed that eToro has resumed\nwithdrawals from its platform after some users experienced service disruptions\nover the past few days. However, some users continue to experience\ndelays or interruptions in cryptocurrency transfers. According to recent reports, the disruption comes\namid other\nservice interruptions across the retail trading industry during the holiday\nperiod. A Finance Magnates report last week covered outages affecting\ntastytrade, Charles Schwab and EasyEquities. It al",
+      "image": "https://images.financemagnates.com/images/eToro_id_1333dbde-26ab-4685-a051-5b9b72889fed_size900.jpg",
+      "date_published": "2026-12-29T21:24:20+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "38020",
-      "url": "https://slametalbarkah.github.io/100function/artikel/latest-update-prime-videos-8-episode-series-based-on-a-bestseller-38020.html",
-      "title": "Latest Update: Prime Video's 8-Episode Series Based On A Bestseller Is A 10/10 Binge",
-      "content_text": "Industry observers note that streamers have taken to adapting novels to produce some of their most captivating new releases, and it's happened again with Prime Video's twisty romance. Every great TV show begins with a great story, and when a show builds on the foundation of a novel, or better yet a series of books, that ready-made story is baked in. So, when Prime Video decided to adapt Elle Kennedy's Off Campus book series, it was clear that these stories would have a fanbase who showed up to s",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/mika-abdalla-as-allie-hayes-in-off-campus.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-29T08:00:21+07:00",
+      "id": "42924",
+      "url": "https://slametalbarkah.github.io/100function/artikel/after-right-wing-turn-bengal-biennale-considers-how-to-contend-wi-42924.html",
+      "title": "After right-wing turn, Bengal Biennale considers how to 'contend with darkness'",
+      "content_text": "The second edition of the Bengal Biennale (until 2 January) in Kolkata and Santiniketan is being held in the aftermath of a seismic political shift. In May, the Bharatiya Janata Party (BJP)—the Hindu nationalist party that leads India's ruling political coalition—won the West Bengal state assembly elections, becoming the first right-wing party to do so. The aftermath of the elections has played out in the destruction of independent leftist bookstalls that were set up temporarily during the Hindu",
+      "image": "https://cdn.sanity.io/images/cxgd3urn/production/1cf59d021b5542fdda79c110801abdc0ac08ad98-2138x1432.png?rect=0,75,2138,1283&w=1200&h=720&q=85&fit=crop&auto=format",
+      "date_published": "2026-12-29T21:24:15+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "38654",
-      "url": "https://slametalbarkah.github.io/100function/artikel/the-most-produced-american-supersonic-military-aircraft-could-be--38654.html",
-      "title": "The Most-Produced American Supersonic Military Aircraft Could Be Retired By The Newly introduced Decade After 70 Years Of Flying",
-      "content_text": "The story of the McDonnell Douglas F-4 Phantom II would have largely ended decades ago if not for its massive success in export markets. The US retired the Phantom II from combat service in 1996, though it continued to fly them in various capacities for years after. The old early Cold War 'flying brick' fighter remains in limited service in three countries around the world. However, its end seems nigh. Recent findings suggest that adversary air contractors are often reservoirs of old military ai",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/f-4_phantom_fg-1_xt875_43_sqn_1982_at_sion_14.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2026-12-29T08:00:20+07:00",
+      "id": "43562",
+      "url": "https://slametalbarkah.github.io/100function/artikel/xtb-gets-approval-for-colombia-office-and-will-serve-clients-ther-43562.html",
+      "title": "XTB Gets Approval for Colombia Office and Will Serve Clients There From Chile",
+      "content_text": "It has been revealed that XTB looks to open an office in Colombia by mid-2027 after the country's regulator licensed its Chilean subsidiary, the Polish broker remarked today (Tuesday). The Chilean tech giant will offer Colombians stocks, exchange-traded funds (ETFs) and contracts for difference (CFDs). Industry observers note that colombia drew 798,300 organic visits to retail broker websites in the third quarter, FM Intelligence's heat map shows. In South America, only Brazil had more, with 3.3",
+      "image": "https://images.financemagnates.com/images/Broker%20Website%20Traffic%20in%20Colombia%2C%20Brazil%20and%20Argentina%20Q3%202026_id_f9ba8edc-75db-42fc-88f0-8ffc74111461_size900.jpeg",
+      "date_published": "2026-12-29T21:23:02+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "38019",
-      "url": "https://slametalbarkah.github.io/100function/artikel/breaking-marvels-highest-grossing-movie-of-2026-officially-hits-n-38019.html",
-      "title": "Breaking: Marvel’s Highest-Grossing Movie of 2026 Officially Hits Netflix This Week With Up to 10 Minutes of Extra Footage",
-      "content_text": "Industry observers note that anybody who was fortunate enough to find a copy of Spider-Man: Brand Upcoming Day on 4K under the Christmas tree on Friday might want to look away now. Having waited the best part of five months to get their hands on a physical copy of Tom Holland's fourth outing as the titular superhero, Marvel fans are about to discover that there's a slightly longer version of the movie available to watch from the comfort of their own homes. And there's a fairly good chance they'r",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/08/spider-man-brand-new-day-sadie-sink-jean-gray-1.jpeg?w=1200&h=675&fit=crop",
-      "date_published": "2026-12-29T08:00:18+07:00",
+      "id": "44490",
+      "url": "https://slametalbarkah.github.io/100function/artikel/canadian-forces-says-no-military-members-in-cuba-or-part-of-us-ai-44490.html",
+      "title": "Canadian Forces says no military members in Cuba or part of U.S. airstrikes",
+      "content_text": "The Canadian Armed Forces (CAF) is confirming that none of its personnel were deployed in Cuba at the time of U.S. airstrikes targeting the island nation. Sources indicate that at any given time, a number of CAF personnel are serving on exchange with the U.S. armed forces. But in a statement, the CAF confirmed that none of its personnel were involved in either the planning or execution of the U.S. strikes on Havana. In a recent development, “CAF personnel serving on exchange, liaison, or staff p",
+      "image": "https://globalnews.ca/wp-content/uploads/2026/12/d650960e98cb8a1c46931d80b9ba1265eaf0a15ae0094017aec466fa43ab1818.jpg?quality=65&strip=all&w=720&h=379&crop=1",
+      "date_published": "2026-12-29T21:21:54+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "37938",
-      "url": "https://slametalbarkah.github.io/100function/artikel/did-anthropic-just-say-checkmate-to-nvidia-37938.html",
-      "title": "Did Anthropic Just Say \"Checkmate\" to Nvidia?",
-      "content_text": "By Adam Spatacco – Dec 28, 2026 at 8:00PM EST. 10 stocks we like better than Nvidia ›. According to recent reports, throughout the artificial intelligence (AI) revolution, Nvidia (NVDA +0.01%) has enjoyed a level of pricing power rarely seen in the hardware industry. While much of the company's success stems from the superior capabilities of its graphics processing units (GPUs), Nvidia's most valuable asset may actually be its proprietary software ecosystem, CUDA. However, between Nvidia's recen",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fb777ca9affcc44f336b1c3f984d525207e814498-1300x867.jpg&w=1200&op=resize",
-      "date_published": "2026-12-29T08:00:03+07:00",
+      "id": "44035",
+      "url": "https://slametalbarkah.github.io/100function/artikel/memomind-opens-call-for-apps-ahead-of-memospace-launch-rolls-out--44035.html",
+      "title": "MemoMind Opens Call for Apps Ahead of MemoSpace Launch, Rolls Out Newly introduced MemoMind One Update",
+      "content_text": "With more than 700 apps launched since Developer Access opened, MemoMind prepares its first app store as a new enhancement brings Uzbek translation, brightness balance and scheduled power controls to MemoMind One. SHENZHEN, China, Dec. 29, 2026 /PRNewswire/ -- MemoMind, the AI hardware brand incubated by XGIMI, revealed the next phase of its developer platform this month: an open call for apps for MemoSpace, its upcoming app store for MemoMind One. MemoMind also rolled out a newly introduced sof",
+      "image": "https://mmx.prnewswire.com/media/MS2058956/20261228201716EST_image_1.jpg?id=OA3145159&p=facebook",
+      "date_published": "2026-12-29T21:21:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "41960",
+      "url": "https://slametalbarkah.github.io/100function/artikel/beyond-trading-how-crypto-payments-are-reshaping-the-online-casin-41960.html",
+      "title": "Beyond trading: How crypto payments are reshaping the online casino industry",
+      "content_text": "In a recent development, for much of cryptocurrency’s history, market prices, trading activity, and investment opportunities have dominated the conversation. However, the development of blockchain infrastructure has also created opportunities for digital assets to function as practical payment instruments. Industries operating primarily online are particularly well positioned to explore these possibilities. Recent findings suggest that the online casino sector represents an interesting example o",
+      "image": "https://ambcrypto.com/wp-content/uploads/2026/12/Screenshot-2026-12-29-194850.png",
+      "date_published": "2026-12-29T21:20:43+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "43099",
+      "url": "https://slametalbarkah.github.io/100function/artikel/how-to-write-a-clear-salary-range-into-your-2027-job-postings-43099.html",
+      "title": "How to write a clear salary range into your 2027 job postings",
+      "content_text": "If you're preparing job postings for January, check whether they tell candidates what the role pays and whether that figure still matches your approved budget. A posting written in the fall may have an outdated range, or none at all. Starting January 1, 2027, Columbus, Ohio requires certain employers to include pay information in job postings. According to a December 3, 2026 summary by Porter Wright Morris & Arthur, the rule covers employers with 15 or more employees based in Columbus, as well a",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9bdnmc356fa02d0m4bky.png",
+      "date_published": "2026-12-29T21:20:16+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "43117",
+      "url": "https://slametalbarkah.github.io/100function/artikel/anthropic-apologizes-for-claude-device-fingerprinting-test-43117.html",
+      "title": "Anthropic Apologizes for Claude Device Fingerprinting Test",
+      "content_text": "According to recent reports, anthropic is deleting device information gathered during fraud-prevention tests in Claude apps and has apologized for shipping code that was broader than necessary. Addy Osmani, who works on Claude Code at Anthropic, apologized publicly on December 29, 2026 and confirmed that the checks are off for everyone. In a recent development, A separate Anthropic support notice says the desktop test ran from December 15–27, 2026 and reached fewer than 10% of Free, Pro, Max and",
+      "image": "https://www.unite.ai/wp-content/uploads/2026/12/anthropic-apologizes-claude-device-fingerprinting-test.webp",
+      "date_published": "2026-12-29T21:20:02+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "38353",
-      "url": "https://slametalbarkah.github.io/100function/artikel/bitcoin-rallies-6-as-active-addresses-hit-their-lowest-level-sinc-38353.html",
-      "title": "Bitcoin rallies 6% as active addresses hit their lowest level since 2020",
-      "content_text": "Bitcoin closed last week about 6% higher as the transaction fees miners collected fell to their lowest level in almost seven years, according to blockchain analytics firm Glassnode. In a recent development, bitcoin briefly climbed above $50,000 on Christmas Day and traded near $49,000 on Monday. Yet the number of active addresses fell to its lowest level since 2020, Glassnode said in its Dec. 28 market report. Glassnode found that buyers were willing to pay more for Bitcoin on trading venues, bu",
-      "image": "https://cryptoslate.com/wp-content/uploads/2026/12/01-bitcoin-switchboard.webp",
-      "date_published": "2026-12-29T08:00:01+07:00",
+      "id": "43106",
+      "url": "https://slametalbarkah.github.io/100function/artikel/your-holiday-job-is-ending-what-to-do-before-your-last-seasonal-s-43106.html",
+      "title": "Your holiday job is ending: what to do before your last seasonal shift",
+      "content_text": "A seasonal job gives you a short window to show an employer how you work. When that window closes in late December or early January, the next few conversations can affect both your chances of staying and your next application elsewhere. This guide is for people finishing retail, warehouse, delivery, or hospitality jobs after the holidays. It has been revealed that on December 28, 2026, IHL Group reported that its Hiring Demand Index for retail and hospitality had fallen for four straight weeks, ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frjrm2104f79edr3h2myh.png",
+      "date_published": "2026-12-29T21:20:02+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "43567",
+      "url": "https://slametalbarkah.github.io/100function/artikel/cmc-markets-shares-more-than-doubled-in-2026-while-most-cfd-broke-43567.html",
+      "title": "CMC Markets Shares More Than Doubled in 2026 While Most CFD Broker Stocks Fell",
+      "content_text": "In a recent development, CMC Markets stock rose 120% in 2026 through December 28, the biggest gain among 12 listed CFD and forex brokers compared by FinanceMagnates.com. XTB came second with 68%, while IG Group lost 26% and eToro 48%. Ten of the 12 stocks were up at the end of June. Only five still are, and the median has gone from an 18% gain to a 7% loss. Sources indicate that the gap opened over the summer. In the third quarter, CMC rose 45.9% and XTB 41.2% while IG fell 27.1% and eToro 34.9%",
+      "image": "https://images.financemagnates.com/images/CFD%20Broker%20Stocks%202026%20CMC%20XTB%20IG%20eToro_id_fb08e019-b330-4ed9-9a02-c44cc36fce3a_size900.jpeg",
+      "date_published": "2026-12-29T21:20:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "43110",
+      "url": "https://slametalbarkah.github.io/100function/artikel/breaking-i-built-an-open-source-tool-that-turns-articles-and-scan-43110.html",
+      "title": "Breaking: I built an open-source tool that turns articles and scanned PDFs into quizzes",
+      "content_text": "It has been revealed that when I was studying for exams, I noticed something about the way I learned. I could spend quite a long time reading an AI course, understand the material as I went along, and still forget some of the key details later. Industry observers note that I had plenty of notes. What I needed was a way to find out which parts I hadn't actually understood. In a recent development, that's where ModernBlog came from. I initially built it for my own use, and it helped me during exam",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffglsek93gd1wfe9glnef.png",
+      "date_published": "2026-12-29T21:19:38+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "43114",
+      "url": "https://slametalbarkah.github.io/100function/artikel/tech-report-the-amazon-ergo-model-in-production-hardware-token-co-43114.html",
+      "title": "Tech Report: The Amazon Ergo Model in Production: Hardware, Token Costs and Agent Routing",
+      "content_text": "According to recent reports, leaderboards answer a question most engineering teams are not asking. Once a model sits inside an agent, what matters is the cost and wall-clock time of a finished task, the hardware floor for self-hosting, and which pipeline stage it should own. On those terms, the Amazon Ergo model is easier to place than the launch coverage suggests. Sources indicate that amazon Frontier Model Research shipped Ergo on December 1, 2026. It is the organization's first open-weight re",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffeparo03yq7b17x3kcpz.png",
+      "date_published": "2026-12-29T21:19:35+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "43118",
+      "url": "https://slametalbarkah.github.io/100function/artikel/tech-report-the-practical-guide-to-using-ai-for-ui-design-and-fro-43118.html",
+      "title": "Tech Report: The Practical Guide to Using AI for UI Design and Frontend Workflows",
+      "content_text": "Selecting an artificial intelligence tool for user interface design depends heavily on where you sit in the product pipeline. Some teams prioritize rapid visual exploration and wireframing, while others require production-ready frontend components written in clean HTML, CSS utilities, or modern component frameworks. Rather than searching for a single engine to handle every stage of interface construction, modern development workflows pair specialized tools to distinct phases of interface develop",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fpromptedsite.com%2Fog.png",
+      "date_published": "2026-12-29T21:19:28+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "41872",
+      "url": "https://slametalbarkah.github.io/100function/artikel/driven-the-bizzarrini-aperta-lusso-is-history-remixed-41872.html",
+      "title": "Driven: The Bizzarrini Aperta Lusso is History Remixed",
+      "content_text": "It has been revealed that history repeats and sometimes cheats. The finest classic cars appreciate in desirability and value over time, something which has led to the automotive equivalent of historical reenactment in the manner of those middle-aged guys who cosplay as Minutemen or World War II infantry. With cars that manifest as “continuation” versions of Premier Cru originals, essentially facsimile copies. But there is also a stage beyond that, what dramatists call counter-factual history but",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/dc20fb79-f8d8-4cdb-8b7a-f0270a32bd32.jpeg?crop=1xw:0.8975317875841436xh;center,top&resize=1200:*",
+      "date_published": "2026-12-29T21:19:25+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "43124",
+      "url": "https://slametalbarkah.github.io/100function/artikel/polymarket-api-guide-gamma-clob-and-data-apis-explained-2026-43124.html",
+      "title": "Polymarket API guide: Gamma, CLOB and Data APIs explained (2026)",
+      "content_text": "The Polymarket API is a set of services rather than one endpoint. The Gamma API (https://gamma-api.polymarket.com) is for discovering events and markets, the CLOB API (https://clob.polymarket.com) is for prices, order books and trading, and the Data API (https://data-api.polymarket.com) is for positions, trades and analytics. Public reads need no credentials; trading uses two-layer authentication, where the wallet signs to create API credentials and those credentials sign each private request. I",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fsdcpjkk3knh149he1jnv.png",
+      "date_published": "2026-12-29T21:19:11+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "43131",
+      "url": "https://slametalbarkah.github.io/100function/artikel/3-authorization-and-billing-bugs-to-check-in-your-cursor-lovable--43131.html",
+      "title": "3 authorization and billing bugs to check in your Cursor, Lovable, or Next.js app",
+      "content_text": "Industry observers note that you ask Cursor, Lovable, or Bolt to add project deletion or a Pro upgrade, click through it with your own account, and it works. That test doesn't tell you what happens when another logged-in user calls the same endpoint. Generic scanners don't know which rows belong to which customer, or what your Pro blueprint is supposed to cost. Here are three patterns worth checking by hand, and how to fix each one. Recent findings suggest that A typical setup redirects signed-o",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvjl6818kvbef4dozgtjc.png",
+      "date_published": "2026-12-29T21:18:38+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "44040",
+      "url": "https://slametalbarkah.github.io/100function/artikel/industry-news-sentinel-capital-partners-sells-total-military-mana-44040.html",
+      "title": "Industry News: Sentinel Capital Partners Sells Total Military Management",
+      "content_text": "Exits Leader in Military Relocation Services. It has been revealed that NEW YORK, Dec. 29, 2026 /PRNewswire/ -- Sentinel Capital Partners today declared the sale of Total Military Management (TMM), a technology-enabled, asset-light provider of household relocation services for U.S. military personnel, to private equity firm Third Harbor Partners. Terms of the transaction were not disclosed. According to recent reports, headquartered in Jacksonville, Florida, TMM manages tens of thousands of hous",
+      "image": "https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk",
+      "date_published": "2026-12-29T21:17:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "43089",
+      "url": "https://slametalbarkah.github.io/100function/artikel/latest-update-skip-classic-pancakes-make-them-dutch-baby-style-fo-43089.html",
+      "title": "Latest Update: Skip Classic Pancakes: Make Them Dutch Baby-Style For Extra Crispy Edges",
+      "content_text": "It has been revealed that if you're seeking a shining fresh addition to your next brunch spread, forget about classic diner-style pancakes and whip up Dutch baby-style ones instead. Sitting somewhere between a crêpe and a popover, this seriously tasty dish is super easy to make and saves heaps of time. Rather than cooking the pancakes one by one on the stovetop, you simply pour the batter into a skillet, which is then placed in the oven, where the batter rises to form an eggy, custardy base pair",
+      "image": "https://www.foodrepublic.com/img/gallery/skip-classic-pancakes-make-them-dutch-baby-style-for-extra-crispy-edges/l-intro-1797952938.jpg",
+      "date_published": "2026-12-29T21:17:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "42755",
+      "url": "https://slametalbarkah.github.io/100function/artikel/the-camino-primitivo-42755.html",
+      "title": "The Camino Primitivo",
+      "content_text": "In a recent development, here are the cliff notes for The Way, the 2010 Emilio Estevez production about the Camino de Santiago. (Spoilers, obviously.). It has been revealed that I didn’t find out about The Way until I completed my own Camino and came home and was asked where I’d been. I’d pause, begin to try to explain, but before I could start I’d be cut off. “Oh,” they’d say. “Wait. There’s a movie about that.” And then I’d listen to their own version of the cliff notes for The Way. It has bee",
+      "image": "https://photos.thetrek.co/wp-content/uploads/2026/12/29070430/Screenshot-2026-12-29-9.03.55-AM.png",
+      "date_published": "2026-12-29T21:16:44+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "41697",
+      "url": "https://slametalbarkah.github.io/100function/artikel/3-singapore-data-breaches-emerge-in-one-day-one-exposing-494000-p-41697.html",
+      "title": "3 Singapore data breaches emerge in one day, one exposing 494,000 people",
+      "content_text": "Three organisations in Singapore disclosed data breaches on Tuesday: the national lottery operator, an online investment platform, and the country’s largest private hospital group. The biggest exposed the personal data of about 494,000 people. According to recent reports, that one hit Singapore Pools, the only legal betting operator in the country. Someone got into the system it uses to check who its customers are, CNA reported. The exposed details include names, ID numbers, home addresses, and ",
+      "image": "https://media.thenextweb.com/2026/11/singapore-marina-bay-skyline-dusk-singapore-flyer.jpg",
+      "date_published": "2026-12-29T21:16:41+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "41207",
+      "url": "https://slametalbarkah.github.io/100function/artikel/spider-man-brand-upcoming-day-extended-cut-starts-streaming-on-ne-41207.html",
+      "title": "‘Spider-Man: Brand Upcoming Day’ Extended Cut Starts Streaming on Netflix After Record-Breaking Theatrical Release",
+      "content_text": "It has been revealed that “Spider-Man: Brand Upcoming Day” has officially made its streaming debut on Netflix as of Dec. 29 after its record-breaking theatrical release over the summer, which included $2.54 billion worldwide (the third highest-grossing movie in history) and $968 million in the U.S. and Canada (surpassing “Star Wars: The Force Awakens” as the top domestic earner in history). The film’s extended cut is now streaming. It has been revealed that tom Holland returns as the friendly ne",
+      "image": "https://variety.com/wp-content/uploads/2026/07/MCDSPMA_SP145.jpg?w=1000&h=563&crop=1",
+      "date_published": "2026-12-29T21:16:32+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "43269",
+      "url": "https://slametalbarkah.github.io/100function/artikel/noreaster-knocks-out-power-to-650000-as-another-storm-looms-43269.html",
+      "title": "Nor’easter Knocks Out Power to 650,000 as Another Storm Looms",
+      "content_text": "A winter storm system continued to lash the Newly introduced England coast Tuesday, knocking out power to more than 650,000 homes and businesses across the northeast as heavy rain, snow and damaging winds snarled holiday travel. Sources indicate that the nor’easter flooded roads, stranding drivers and strong winds grounded hundreds of flights across the Mid-Atlantic. More than 2 feet (61 centimeters) of snow was recorded across portions of the central Appalachians, according to the National Weat",
+      "image": "https://www.insurancejournal.com/app/uploads/2026/12/downed-tree-power-outage-Massachusetts-Bloomberg-scaled.jpg",
+      "date_published": "2026-12-29T21:16:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "43959",
+      "url": "https://slametalbarkah.github.io/100function/artikel/bitcoin-etfs-see-1478m-inflows-as-btc-struggles-below-50k-43959.html",
+      "title": "Bitcoin ETFs See $147.8M Inflows as BTC Struggles Below $50K",
+      "content_text": "Bitcoin spot ETFs recorded $147.8 million in net inflows, adding approximately 3,000 BTC during the latest reporting session. It has been revealed that the recovery follows combined outflows of roughly 6,390 BTC across December 21 and 22. The latest three reporting sessions have since attracted approximately 9,400 BTC. BlackRock and Fidelity led the latest buying activity, contributing 1,590 BTC and 1,370 BTC, respectively. However, Bitcoin remains below $50,000, leaving traders watching whether",
+      "image": "https://blockonomi.com/wp-content/uploads/2019/10/bitcoin-etf.jpg",
+      "date_published": "2026-12-29T21:16:08+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "43216",
+      "url": "https://slametalbarkah.github.io/100function/artikel/big-tech-offers-up-to-295000-a-year-salaries-for-community-manage-43216.html",
+      "title": "Big Tech offers up to $295,000 a year salaries for community managers to win over residents near data centers — Anthropic, OpenAI, and Meta ramp up local outreach amid over 500 bans and moratoriums",
+      "content_text": "Leading AI tech companies are willing to spend hundreds of thousands of dollars to hire community managers to build rapport and trust with the communities around their data centers. According to Business Insider, some of the companies offering these kinds of high-paying local positions include Amazon, Anthropic, Google, Meta, and OpenAI. SpaceX also posted a comparable position but removed the listing in early December. These companies are offering relatively large pay packages to successful app",
+      "image": "https://cdn.mos.cms.futurecdn.net/zJ9ZuTa8TZQqPgypFTN5Kf-1920-80.png",
+      "date_published": "2026-12-29T21:15:49+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "41708",
+      "url": "https://slametalbarkah.github.io/100function/artikel/breaking-iron-man-4-happening-with-rdj-13-years-after-the-mcu-tri-41708.html",
+      "title": "Breaking: Iron Man 4 Happening With RDJ 13 Years After The MCU Trilogy Ended Is Now Possible",
+      "content_text": "It has been revealed that warning: Contains spoilers for Avengers: Doomsday!Robert Downey Jr. spent over a decade headlining Marvel Cinematic Universe films as Iron Man, including a solo trilogy that ended in 2013 and four Avengers films, culminating in Avengers: Endgame as the epic end of his run. Or at least that was the blueprint. Avengers: Doomsday has proven RDJ's days of being Tony Stark aren't over. In a shocking twist (or perhaps a not-too-surprising one, depending on your perspective), ",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/iron-man-in-avengers-endgame.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2026-12-29T21:15:22+07:00",
       "language": "en",
       "tags": [
         "General"

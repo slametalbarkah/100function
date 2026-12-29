@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: The Amazon Ergo Model in Production: Hardware, Token Costs and Agent Routing</title>
+    <meta name="description" content="According to recent reports, leaderboards answer a question most engineering teams are not asking. Once a model sits inside an agent, what matters is the c">
+    <meta name="keywords" content="tech, amazon, ergo, model, production, hardware">
+    <link rel="canonical" href="https://slametalbarkah.github.io/100function/artikel/tech-report-the-amazon-ergo-model-in-production-hardware-token-co-43114.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Tech Report: The Amazon Ergo Model in Production: Hardware, Token Costs and Agent Routing">
+    <meta property="og:description" content="According to recent reports, leaderboards answer a question most engineering teams are not asking. Once a model sits inside an agent, what matters is the c">
+    <meta property="og:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffeparo03yq7b17x3kcpz.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/100function/artikel/tech-report-the-amazon-ergo-model-in-production-hardware-token-co-43114.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-29T21:26:53+07:00">
+    <meta name="pubdate" content="2026-12-29T21:19:35+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: The Amazon Ergo Model in Production: Hardware, Token Costs and Agent Routing", "image": ["https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffeparo03yq7b17x3kcpz.png"], "datePublished": "2026-12-29T21:19:35+07:00", "dateModified": "2026-12-29T21:26:53+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/100function/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/100function/artikel/tech-report-the-amazon-ergo-model-in-production-hardware-token-co-43114.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/100function/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/100function/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Tech Report: The Amazon Ergo Model in Production: Hardware, Token Costs and Agent Routing", "item": "https://slametalbarkah.github.io/100function/artikel/tech-report-the-amazon-ergo-model-in-production-hardware-token-co-43114.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Tech Report: The Amazon Ergo Model in Production: Hardware, Token Costs and Agen?", "acceptedAnswer": {"@type": "Answer", "text": "According to recent reports, leaderboards answer a question most engineering teams are not asking. Once a model sits inside an agent, what matters is the cost and wall-clock time of a finished task, the hardware floor for self-hosting, and which pipeline stage it should own. On those terms, the Amaz"}}, {"@type": "Question", "name": "What are the key details about Tech Report: The Amazon Ergo Model in Production: Hardware, Token Costs and Agen?", "acceptedAnswer": {"@type": "Answer", "text": "Sources indicate that amazon Frontier Model Research shipped Ergo on December 1, 2026. It is the organization's first open-weight release, a successor to Nova, aimed at software engineering and long-horizon agents. Here is how I would evaluate it as a component."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-29T21:19:35+07:00">
+    <meta property="article:modified_time" content="2026-12-29T21:26:53+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tech Report: The Amazon Ergo Model in Production: Hardware, Token Costs and Agent Routing">
+    <meta name="twitter:description" content="According to recent reports, leaderboards answer a question most engineering teams are not asking. Once a model sits inside an agent, what matters is the c">
+    <meta name="twitter:image" content="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffeparo03yq7b17x3kcpz.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: The Amazon Ergo Model in Production: Hardware, Token Costs and Agent Routing</h1>
+        <div class="meta-line">🌐 Source: <strong>Dev</strong> &bull; 📅 <time datetime="2026-12-29T21:19:35+07:00">29 Dec 2026, 21:19 (16 mins ago)</time> &bull; ⏱️ 5 min read (928 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Tech Report: The Amazon Ergo Model in Production: Hardware, Token Costs and Agent Routing%20https://slametalbarkah.github.io/100function/artikel/tech-report-the-amazon-ergo-model-in-production-hardware-token-co-43114.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Tech Report: The Amazon Ergo Model in Production: Hardware, Token Costs and Agent Routing&url=https://slametalbarkah.github.io/100function/artikel/tech-report-the-amazon-ergo-model-in-production-hardware-token-co-43114.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>According to recent reports, leaderboards answer a question most engineering teams are not asking.</li><li style='margin-bottom:6px;'>Sources indicate that amazon Frontier Model Research shipped Ergo on December 1, 2026.</li><li style='margin-bottom:6px;'>Ergo is a mixture-of-experts transformer.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-43114"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-43114"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-43114"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Tech Report: The Amazon Ergo Model in Production: Hardware, Token Costs and Agent Routing" loading="lazy" src="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffeparo03yq7b17x3kcpz.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-43114">According to recent reports, leaderboards answer a question most engineering teams are not asking. Once a model sits inside an agent, what matters is the cost and wall-clock time of a finished task, the hardware floor for self-hosting, and which pipeline stage it should own. On those terms, the Amazon Ergo model is easier to place than the launch coverage suggests.</p>
+<p>Sources indicate that amazon Frontier Model Research shipped Ergo on December 1, 2026. It is the organization's first open-weight release, a successor to Nova, aimed at software engineering and long-horizon agents. Here is how I would evaluate it as a component.</p>
+<p>Ergo is a mixture-of-experts transformer. Every MoE layer has one always-on shared expert and a pool of 256 routed ones, and a gating network picks 8 from the pool for each token. So roughly 55B of about 1.1T weights do the work on any forward pass.</p>
+<p>According to recent reports, sparsity cuts arithmetic per token, so compute resembles a dense 55B model, but it does nothing for residency: the gate can choose any expert next, so every weight must stay in accelerator memory. Proposal capacity around 1.1T, not 55B.</p>
+<p>Other properties that shape your code:.</p>
+<p>It has been revealed that open weights do not make a model laptop-friendly. The default 4-bit checkpoint is 626 GB, and the SGLang cookbook's minimum is four GB300s, or eight Vera Rubin, B200, B300 or GB200 cards. The MXFP8 checkpoint (about 1.17 TB) doubles the GPU count to eight, and the 2.22 TB BF16 base needs sixteen. The MX formats require Blackwell or newer, so a Hopper fleet is out. The smallest listed option, a pair of DGX Station desktops, limits context to 32K, discarding most of the long-context benefit.</p>
+<p>On AWS, one trn3.48xlarge Trainium3 instance serves it. SGLang and vLLM had day-one support, but with no GGUF quantization, Ollama and LM Studio users were left out.</p>
+<p>The KV cache also grows with sequence length, so long sessions need extra headroom, and self-hosters own auth, patching and safety evaluation.</p>
+<p>It has been revealed that the license lets you ship Ergo in commercial products, tune it and pass it on, but legal should read one clause: API resellers of Ergo inference or fine-tuning whose company revenue exceeds $20 million over 12 months need a separate deal with Amazon. Internal use and in-product features are exempt.</p>
+<p>According to recent reports, start managed. With global cross-Region routing, Bedrock bills input at $1 and output at $3 per million tokens, while cache hits on input drop to three cents per million. Pinning to U.S. Regions costs 10% extra ($1.10 in, $3.30 out), and no single-Region endpoint existed at launch. Turbo mode (Trainium3SR, quoted at 2,200 tokens/s) is in limited preview and unpriced.</p>
+<p id="sec-mid-43114">Two line items dominate an agent bill.</p>
+<p>In a recent development, cached input. Agents replay history every turn. As an illustration, a loop that resends 100K tokens of context 40 times burns 4M input tokens: about $4.00 at the standard rate, or about $0.12 from cache. Put the stable prefix first so it stays cacheable.</p>
+<p>Output. Ergo thinks on every call, so trivial requests still emit reasoning tokens. Artificial Analysis logged 171 million output tokens on its index run versus a 107 million median for open-weight peers, and called Ergo somewhat pricey for an open model at its scale. Lower the effort on simple steps or send them elsewhere.</p>
+<p>In a recent development, amazon ran most published numbers itself, rivals included, and nobody outside Amazon can rerun FMR-Bench. What holds up:.</p>
+<p>In a recent development, efficiency is the real story. Against Kimi, Artificial Analysis found Ergo needed under half the time and under half the cost per index task (14.2 versus 35.3 minutes, $1.65 versus $3.68), with fewer hallucinations. Against closed models, DeSantis claims a 3.5x speedup over Opus 5.5 for one tenth the spend. Treat that as a vendor number until you reproduce it.</p>
+<p>For the full comparison tables and the Bedrock versus self-hosting breakdown, see this in-depth look at how the Amazon Ergo model works and benchmarks.</p>
+<p>Industry observers note that the numbers argue for routing, not replacement; Amazon's engineers reportedly pick Ergo when speed and per-task spend come first and lean on Claude elsewhere. In an orchestrated agent, that is a per-node choice:.</p>
+<p>Recent findings suggest that picture an agent porting a few dozen SQL transformations between warehouse dialects. A frontier model derives conversion rules from the hardest files, and a small model splits the rest into trivial renames and real rewrites. Ergo takes the rewrites, running the data tests and retrying on failures, where most tokens and minutes go. The frontier model samples results before merge, and the test loop absorbs Ergo's weaker first-pass accuracy.</p>
+<p>Before shifting traffic, build an eval set from completed work with known-correct outcomes, holding most of it back from prompt tuning. Change only the model ID (global.amazon.ergo-1.0, or the us. prefix when data must stay in U.S. Regions), keep tools, retries and timeouts fixed, and set max tokens to 8,192 or higher, as Amazon advises. Amazon also documents wiring for Claude Code (through a LiteLLM proxy), Codex CLI and OpenCode.</p>
+<p id="sec-end-43114">Track pass rate, wall-clock time and total spend across retries per task type, and have an engineer read every diff, since green tests do not prove correctness. Route only the categories where Ergo matches your current pass rate at lower cost, and rerun the suite with each newly introduced release. At Width.ai we build agent stacks around this per-step swap, since new models arrive faster than pipelines can be rebuilt.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="routing-agent-prompts-to-ollama-with-pre-token-cloud-fallback-39613.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Routing agent prompts to Ollama with pre-token cloud fallback</a></li><li><a href="tech-report-china-plans-to-ban-bitcoin-mining-hardware-production-43221.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: China plans to ban Bitcoin mining hardware production, sales, and storage — world&#x27;s three largest Bitcoin miner suppliers may have to shift more output overseas</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://dev.to/mattpayne/the-amazon-ergo-model-in-production-hardware-token-costs-and-agent-routing-5d96" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="breaking-i-built-an-open-source-tool-that-turns-articles-and-scan-43110.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #43110. Breaking: I built an open-source tool that turns articl</a></div>
+        <div><a href="tech-report-the-practical-guide-to-using-ai-for-ui-design-and-fro-43118.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #43118. Tech Report: The Practical Guide to Using AI for UI Des &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="tech-report-china-plans-to-ban-bitcoin-mining-hardware-production-43221.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #43221. Tech Report: China plans to ban Bitcoin mining hardware production, sales, and storage — world's three largest Bitcoin miner suppliers may have to shift more output overseas
+        </a>
+        
+        <a href="routing-agent-prompts-to-ollama-with-pre-token-cloud-fallback-39613.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #39613. Routing agent prompts to Ollama with pre-token cloud fallback
+        </a>
+        
+        <a href="tech-report-jeff-bezos-is-worth-382-billion-but-his-amazon-salary-42053.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #42053. Tech Report: Jeff Bezos is worth $382 billion, but his Amazon salary was just $80,000 a year. He says taking any more would have felt ‘icky’
+        </a>
+        
+        <a href="tech-report-us-metros-with-the-longest-commutes-each-extra-mile-c-39287.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #39287. Tech Report: U.S. Metros With the Longest Commutes – Each Extra Mile Costs About $30 a Month
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="latest-update-abc-awards-100000-in-cardiac-electrophysiology-fell-44023.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #44023. Latest Update: ABC Awards $100,000 in Cardiac Electrophysiology Fellowship Funding</a></li><li style="margin-bottom:5px;"><a href="leaders-dont-ignore-the-experts-you-already-have-44420.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #44420. Leaders, Don&#x27;t Ignore The Experts You Already Have</a></li><li style="margin-bottom:5px;"><a href="why-your-compliance-program-shouldnt-have-an-audit-season-44410.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #44410. Why Your Compliance Program Shouldn’t Have An Audit Season</a></li><li style="margin-bottom:5px;"><a href="wand-ai-acquires-quantillium-to-accelerate-autonomous-financial-i-44027.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #44027. Wand AI Acquires Quantillium to Accelerate Autonomous Financial Intelligence and Expand Its AI Workforce Capabilities</a></li><li style="margin-bottom:5px;"><a href="peter-schiff-warns-bitcoin-investors-to-prepare-for-a-drop-below--43963.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #43963. Peter Schiff Warns Bitcoin Investors to Prepare for a Drop Below $40K</a></li><li style="margin-bottom:5px;"><a href="industry-news-etoro-resumes-withdrawals-but-some-crypto-transfers-43557.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #43557. Industry News: eToro Resumes Withdrawals but Some Crypto Transfers Face Delays</a></li><li style="margin-bottom:5px;"><a href="after-right-wing-turn-bengal-biennale-considers-how-to-contend-wi-42924.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #42924. After right-wing turn, Bengal Biennale considers how to &#x27;contend with darkness&#x27;</a></li><li style="margin-bottom:5px;"><a href="xtb-gets-approval-for-colombia-office-and-will-serve-clients-ther-43562.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #43562. XTB Gets Approval for Colombia Office and Will Serve Clients There From Chile</a></li><li style="margin-bottom:5px;"><a href="canadian-forces-says-no-military-members-in-cuba-or-part-of-us-ai-44490.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #44490. Canadian Forces says no military members in Cuba or part of U.S. airstrikes</a></li><li style="margin-bottom:5px;"><a href="memomind-opens-call-for-apps-ahead-of-memospace-launch-rolls-out--44035.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #44035. MemoMind Opens Call for Apps Ahead of MemoSpace Launch, Rolls Out Newly introduced MemoMind One Update</a></li><li style="margin-bottom:5px;"><a href="beyond-trading-how-crypto-payments-are-reshaping-the-online-casin-41960.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #41960. Beyond trading: How crypto payments are reshaping the online casino industry</a></li><li style="margin-bottom:5px;"><a href="how-to-write-a-clear-salary-range-into-your-2027-job-postings-43099.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #43099. How to write a clear salary range into your 2027 job postings</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

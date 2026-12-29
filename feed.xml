@@ -8,218 +8,221 @@
     <link>https://slametalbarkah.github.io/100function/</link>
     <description>Hourly curated English technology, automotive, and business news.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 08:40:27 +0700</lastBuildDate>
-    <pubDate>Tue, 29 Dec 2026 08:40:27 +0700</pubDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:36:43 +0700</lastBuildDate>
+    <pubDate>Tue, 29 Dec 2026 21:36:43 +0700</pubDate>
     
         <item>
-            <title>A maintainer asked what evidence I had that my change was better. I had none</title>
-            <link>https://slametalbarkah.github.io/100function/artikel/a-maintainer-asked-what-evidence-i-had-that-my-change-was-better--39619.html</link>
-            <guid>https://slametalbarkah.github.io/100function/artikel/a-maintainer-asked-what-evidence-i-had-that-my-change-was-better--39619.html</guid>
-            <pubDate>Tue, 29 Dec 2026 08:30:00 +0700</pubDate>
-            <description>Sources indicate that in August I added two sentences to the tool descriptions in Jaeger's MCP server. An agent reads those descriptions to decide which tool to call. I wanted it to know which call is heavy and which one is light. The first sentence was for the tool that returns ...</description>
+            <title>Latest Update: ABC Awards $100,000 in Cardiac Electrophysiology Fellowship Funding</title>
+            <link>https://slametalbarkah.github.io/100function/artikel/latest-update-abc-awards-100000-in-cardiac-electrophysiology-fell-44023.html</link>
+            <guid>https://slametalbarkah.github.io/100function/artikel/latest-update-abc-awards-100000-in-cardiac-electrophysiology-fell-44023.html</guid>
+            <pubDate>Tue, 29 Dec 2026 21:32:00 +0700</pubDate>
+            <description>Ndausung Udongwo, MD, and Simon Feseha, MD, will each receive $50,000 to support advanced subspecialty training at the University of Kansas and the University of Colorado, respectively. WASHINGTON, Dec. 29, 2026 /PRNewswire/ -- The Association of Black Cardiologists (ABC) has sel...</description>
         </item>
         <item>
-            <title>Routing agent prompts to Ollama with pre-token cloud fallback</title>
-            <link>https://slametalbarkah.github.io/100function/artikel/routing-agent-prompts-to-ollama-with-pre-token-cloud-fallback-39613.html</link>
-            <guid>https://slametalbarkah.github.io/100function/artikel/routing-agent-prompts-to-ollama-with-pre-token-cloud-fallback-39613.html</guid>
-            <pubDate>Tue, 29 Dec 2026 08:30:00 +0700</pubDate>
-            <description>Automatic cloud fallback sounds convenient until a prompt tagged for local-only image offloading silently leaks to a remote API, or a 10-minute local context compaction gets killed by the same 30-second timeout meant for interactive chat. dsh-local-ai connects DeepSeek Harness to...</description>
+            <title>Leaders, Don't Ignore The Experts You Already Have</title>
+            <link>https://slametalbarkah.github.io/100function/artikel/leaders-dont-ignore-the-experts-you-already-have-44420.html</link>
+            <guid>https://slametalbarkah.github.io/100function/artikel/leaders-dont-ignore-the-experts-you-already-have-44420.html</guid>
+            <pubDate>Tue, 29 Dec 2026 21:30:00 +0700</pubDate>
+            <description>Heather Baker, president and publisher of AY Media Group, is an award-winning journalist with 30 years building audience trust. Would you take an expert’s advice more seriously if you had to fly them in?​. Sources indicate that I have spent 30 years in publishing, marketing and a...</description>
         </item>
         <item>
-            <title>How We Published 5 Remote MCP Servers to the Official MCP Registry Without GitHub (Ed25519 HTTP Auth + BYOK)</title>
-            <link>https://slametalbarkah.github.io/100function/artikel/how-we-published-5-remote-mcp-servers-to-the-official-mcp-registr-39625.html</link>
-            <guid>https://slametalbarkah.github.io/100function/artikel/how-we-published-5-remote-mcp-servers-to-the-official-mcp-registr-39625.html</guid>
-            <pubDate>Tue, 29 Dec 2026 08:29:41 +0700</pubDate>
-            <description>Most tutorials for the Official Model Context Protocol (MCP) Registry (registry.modelcontextprotocol.io) assume you are publishing under io.github./* using mcp-publisher login github. When we shipped K-MCP Cloud — 5 production Streamable HTTP MCP servers on Cloudflare Workers exp...</description>
+            <title>Why Your Compliance Program Shouldn’t Have An Audit Season</title>
+            <link>https://slametalbarkah.github.io/100function/artikel/why-your-compliance-program-shouldnt-have-an-audit-season-44410.html</link>
+            <guid>https://slametalbarkah.github.io/100function/artikel/why-your-compliance-program-shouldnt-have-an-audit-season-44410.html</guid>
+            <pubDate>Tue, 29 Dec 2026 21:30:00 +0700</pubDate>
+            <description>Girish Redekar is Co-founder and CEO of Sprinto, building the future of trust for high-growth companies. It’s the first week of March, and SOC 2 fieldwork starts in three weeks. Someone opens a spreadsheet of the controls the auditor will test and starts working backward. The Oct...</description>
         </item>
         <item>
-            <title>Latest Update: Fixing Youdao Dictionary Wordbook Encoding (GB18030/UTF-8), Broken XML Entities, and Anki TSV Migration with Zero-Dependency Python</title>
-            <link>https://slametalbarkah.github.io/100function/artikel/latest-update-fixing-youdao-dictionary-wordbook-encoding-gb18030u-39631.html</link>
-            <guid>https://slametalbarkah.github.io/100function/artikel/latest-update-fixing-youdao-dictionary-wordbook-encoding-gb18030u-39631.html</guid>
-            <pubDate>Tue, 29 Dec 2026 08:28:38 +0700</pubDate>
-            <description>If you study English, Japanese, or technical literature with Youdao Dictionary (dict.youdao.com), you have probably exported a personal wordbook to move it into Anki or clean it up in Excel — and immediately hit one of three classic data bugs:. Below is the exact zero-dependency ...</description>
+            <title>Wand AI Acquires Quantillium to Accelerate Autonomous Financial Intelligence and Expand Its AI Workforce Capabilities</title>
+            <link>https://slametalbarkah.github.io/100function/artikel/wand-ai-acquires-quantillium-to-accelerate-autonomous-financial-i-44027.html</link>
+            <guid>https://slametalbarkah.github.io/100function/artikel/wand-ai-acquires-quantillium-to-accelerate-autonomous-financial-i-44027.html</guid>
+            <pubDate>Tue, 29 Dec 2026 21:30:00 +0700</pubDate>
+            <description>Acquisition combines global financial data infrastructure with Wand AI's autonomous agent platform, enabling financial institutions and enterprises to deploy AI workers capable of performing complex financial research, analysis, decision-support workflows, and autonomous investme...</description>
         </item>
         <item>
-            <title>Phases of an Embedded Software Development Engagement</title>
-            <link>https://slametalbarkah.github.io/100function/artikel/phases-of-an-embedded-software-development-engagement-39635.html</link>
-            <guid>https://slametalbarkah.github.io/100function/artikel/phases-of-an-embedded-software-development-engagement-39635.html</guid>
-            <pubDate>Tue, 29 Dec 2026 08:28:27 +0700</pubDate>
-            <description>Managing complex embedded software projects requires a structured approach from technical assessment to production readiness. This guide outlines the key phases and steps to ensure a successful development engagement. It has been revealed that the first phase begins with a compre...</description>
+            <title>Peter Schiff Warns Bitcoin Investors to Prepare for a Drop Below $40K</title>
+            <link>https://slametalbarkah.github.io/100function/artikel/peter-schiff-warns-bitcoin-investors-to-prepare-for-a-drop-below--43963.html</link>
+            <guid>https://slametalbarkah.github.io/100function/artikel/peter-schiff-warns-bitcoin-investors-to-prepare-for-a-drop-below--43963.html</guid>
+            <pubDate>Tue, 29 Dec 2026 21:25:46 +0700</pubDate>
+            <description>Well-known Bitcoin doomer Peter Schiff has once again dunked on the OG cryptocurrency, saying it could fall below $40,000 in the first quarter of 2027. According to him, BTC’s current price is unlikely to provide lasting support after the asset’s recent decline, and it could, for...</description>
         </item>
         <item>
-            <title>Practical ESP32 Power Methods for Different Use Cases</title>
-            <link>https://slametalbarkah.github.io/100function/artikel/practical-esp32-power-methods-for-different-use-cases-39645.html</link>
-            <guid>https://slametalbarkah.github.io/100function/artikel/practical-esp32-power-methods-for-different-use-cases-39645.html</guid>
-            <pubDate>Tue, 29 Dec 2026 08:25:19 +0700</pubDate>
-            <description>Recent findings suggest that selecting the appropriate power method for your ESP32 project depends on the specific use case, whether it's for bench development, panel-mounted industrial installations, or battery-powered field devices. Each scenario requires different components a...</description>
+            <title>Industry News: eToro Resumes Withdrawals but Some Crypto Transfers Face Delays</title>
+            <link>https://slametalbarkah.github.io/100function/artikel/industry-news-etoro-resumes-withdrawals-but-some-crypto-transfers-43557.html</link>
+            <guid>https://slametalbarkah.github.io/100function/artikel/industry-news-etoro-resumes-withdrawals-but-some-crypto-transfers-43557.html</guid>
+            <pubDate>Tue, 29 Dec 2026 21:24:20 +0700</pubDate>
+            <description>It has been revealed that eToro has resumed
+withdrawals from its platform after some users experienced service disruptions
+over the past few days. However, some users continue to experience
+delays or interruptions in cryptocurrency transfers. According to recent reports, the disr...</description>
         </item>
         <item>
-            <title>Tech Report: Giants vs. Lions live updates, inactives, where to watch: Detroit, Upcoming York battle for NFC division leads with Amon-Ra St. Brown ruled active</title>
-            <link>https://slametalbarkah.github.io/100function/artikel/tech-report-giants-vs-lions-live-updates-inactives-where-to-watch-37887.html</link>
-            <guid>https://slametalbarkah.github.io/100function/artikel/tech-report-giants-vs-lions-live-updates-inactives-where-to-watch-37887.html</guid>
-            <pubDate>Tue, 29 Dec 2026 08:23:34 +0700</pubDate>
-            <description>Industry observers note that the Fresh York Giants and Detroit Lions will close out Week 16 with an NFC showdown on "Monday Night Football." Kickoff is set for 8:15 p.m. ET at Ford Field in Detroit, and the game will air on ABC and ESPN. In a recent development, the Giants (8-5-1...</description>
+            <title>After right-wing turn, Bengal Biennale considers how to 'contend with darkness'</title>
+            <link>https://slametalbarkah.github.io/100function/artikel/after-right-wing-turn-bengal-biennale-considers-how-to-contend-wi-42924.html</link>
+            <guid>https://slametalbarkah.github.io/100function/artikel/after-right-wing-turn-bengal-biennale-considers-how-to-contend-wi-42924.html</guid>
+            <pubDate>Tue, 29 Dec 2026 21:24:15 +0700</pubDate>
+            <description>The second edition of the Bengal Biennale (until 2 January) in Kolkata and Santiniketan is being held in the aftermath of a seismic political shift. In May, the Bharatiya Janata Party (BJP)—the Hindu nationalist party that leads India's ruling political coalition—won the West Ben...</description>
         </item>
         <item>
-            <title>Industry News: Breakthrough Drug Targets the Harmful Protein Behind a Devastating Genetic Disease</title>
-            <link>https://slametalbarkah.github.io/100function/artikel/industry-news-breakthrough-drug-targets-the-harmful-protein-behin-38760.html</link>
-            <guid>https://slametalbarkah.github.io/100function/artikel/industry-news-breakthrough-drug-targets-the-harmful-protein-behin-38760.html</guid>
-            <pubDate>Tue, 29 Dec 2026 08:22:15 +0700</pubDate>
-            <description>Scientists have developed an experimental drug that could protect against organ damage caused by a rare, devastating genetic disorder. An experimental drug that selectively destroys a harmful protein has prevented liver damage in mice with a rare, fatal genetic disorder. Rather t...</description>
+            <title>XTB Gets Approval for Colombia Office and Will Serve Clients There From Chile</title>
+            <link>https://slametalbarkah.github.io/100function/artikel/xtb-gets-approval-for-colombia-office-and-will-serve-clients-ther-43562.html</link>
+            <guid>https://slametalbarkah.github.io/100function/artikel/xtb-gets-approval-for-colombia-office-and-will-serve-clients-ther-43562.html</guid>
+            <pubDate>Tue, 29 Dec 2026 21:23:02 +0700</pubDate>
+            <description>It has been revealed that XTB looks to open an office in Colombia by mid-2027 after the country's regulator licensed its Chilean subsidiary, the Polish broker remarked today (Tuesday). The Chilean tech giant will offer Colombians stocks, exchange-traded funds (ETFs) and contracts...</description>
         </item>
         <item>
-            <title>Robbins LLP Urges PTLO Stockholders to Contact the Firm for Information About the Portillo's Inc. Class Action Lawsuit</title>
-            <link>https://slametalbarkah.github.io/100function/artikel/robbins-llp-urges-ptlo-stockholders-to-contact-the-firm-for-infor-40550.html</link>
-            <guid>https://slametalbarkah.github.io/100function/artikel/robbins-llp-urges-ptlo-stockholders-to-contact-the-firm-for-infor-40550.html</guid>
-            <pubDate>Tue, 29 Dec 2026 08:21:00 +0700</pubDate>
-            <description>SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors it has filed a class action lawsuit on behalf of all purchasers of Portillo's Inc. ("Portillo's") (NASDAQ: PTLO) common stock between September 19, 2023 and May 4, 2026, inclusive (...</description>
+            <title>Canadian Forces says no military members in Cuba or part of U.S. airstrikes</title>
+            <link>https://slametalbarkah.github.io/100function/artikel/canadian-forces-says-no-military-members-in-cuba-or-part-of-us-ai-44490.html</link>
+            <guid>https://slametalbarkah.github.io/100function/artikel/canadian-forces-says-no-military-members-in-cuba-or-part-of-us-ai-44490.html</guid>
+            <pubDate>Tue, 29 Dec 2026 21:21:54 +0700</pubDate>
+            <description>The Canadian Armed Forces (CAF) is confirming that none of its personnel were deployed in Cuba at the time of U.S. airstrikes targeting the island nation. Sources indicate that at any given time, a number of CAF personnel are serving on exchange with the U.S. armed forces. But in...</description>
         </item>
         <item>
-            <title>‘The Rookie’ Season 9 Officially Confirms a Major Crossover Event</title>
-            <link>https://slametalbarkah.github.io/100function/artikel/the-rookie-season-9-officially-confirms-a-major-crossover-event-38012.html</link>
-            <guid>https://slametalbarkah.github.io/100function/artikel/the-rookie-season-9-officially-confirms-a-major-crossover-event-38012.html</guid>
-            <pubDate>Tue, 29 Dec 2026 08:20:18 +0700</pubDate>
-            <description>If the intention behind the final few minutes of the eighth season of The Rookie was to leave fans worrying about whether or not Tim Bradford and Lucy Chen would make it out of their ordeal alive, somebody at ABC might want to have a quiet word with the publicity department. Havi...</description>
+            <title>MemoMind Opens Call for Apps Ahead of MemoSpace Launch, Rolls Out Newly introduced MemoMind One Update</title>
+            <link>https://slametalbarkah.github.io/100function/artikel/memomind-opens-call-for-apps-ahead-of-memospace-launch-rolls-out--44035.html</link>
+            <guid>https://slametalbarkah.github.io/100function/artikel/memomind-opens-call-for-apps-ahead-of-memospace-launch-rolls-out--44035.html</guid>
+            <pubDate>Tue, 29 Dec 2026 21:21:00 +0700</pubDate>
+            <description>With more than 700 apps launched since Developer Access opened, MemoMind prepares its first app store as a new enhancement brings Uzbek translation, brightness balance and scheduled power controls to MemoMind One. SHENZHEN, China, Dec. 29, 2026 /PRNewswire/ -- MemoMind, the AI ha...</description>
         </item>
         <item>
-            <title>Empty Nest? Move the Kids’ Share of Your Budget Into Your 401(k)</title>
-            <link>https://slametalbarkah.github.io/100function/artikel/empty-nest-move-the-kids-share-of-your-budget-into-your-401k-39278.html</link>
-            <guid>https://slametalbarkah.github.io/100function/artikel/empty-nest-move-the-kids-share-of-your-budget-into-your-401k-39278.html</guid>
-            <pubDate>Tue, 29 Dec 2026 08:20:00 +0700</pubDate>
-            <description>When your last child moves out, add up what you were spending on the kids and raise your 401(k) contribution by that amount before you get used to having the extra money. From the year you turn 50, a higher contribution limit makes room for it. Then decide whether your house is b...</description>
+            <title>Beyond trading: How crypto payments are reshaping the online casino industry</title>
+            <link>https://slametalbarkah.github.io/100function/artikel/beyond-trading-how-crypto-payments-are-reshaping-the-online-casin-41960.html</link>
+            <guid>https://slametalbarkah.github.io/100function/artikel/beyond-trading-how-crypto-payments-are-reshaping-the-online-casin-41960.html</guid>
+            <pubDate>Tue, 29 Dec 2026 21:20:43 +0700</pubDate>
+            <description>In a recent development, for much of cryptocurrency’s history, market prices, trading activity, and investment opportunities have dominated the conversation. However, the development of blockchain infrastructure has also created opportunities for digital assets to function as pra...</description>
         </item>
         <item>
-            <title>Hackers breach Ansible Galaxy automation workflow registry</title>
-            <link>https://slametalbarkah.github.io/100function/artikel/hackers-breach-ansible-galaxy-automation-workflow-registry-38463.html</link>
-            <guid>https://slametalbarkah.github.io/100function/artikel/hackers-breach-ansible-galaxy-automation-workflow-registry-38463.html</guid>
-            <pubDate>Tue, 29 Dec 2026 08:19:53 +0700</pubDate>
-            <description>UPDATED 20:19 EST / DECEMBER 28 2026. Hackers have breached a platform that users of Ansible, a popular infrastructure management platform, rely on to share automation workflows. In a recent development, the incident was made public today by Lava Labs Inc., a provider of cybersec...</description>
+            <title>How to write a clear salary range into your 2027 job postings</title>
+            <link>https://slametalbarkah.github.io/100function/artikel/how-to-write-a-clear-salary-range-into-your-2027-job-postings-43099.html</link>
+            <guid>https://slametalbarkah.github.io/100function/artikel/how-to-write-a-clear-salary-range-into-your-2027-job-postings-43099.html</guid>
+            <pubDate>Tue, 29 Dec 2026 21:20:16 +0700</pubDate>
+            <description>If you're preparing job postings for January, check whether they tell candidates what the role pays and whether that figure still matches your approved budget. A posting written in the fall may have an outdated range, or none at all. Starting January 1, 2027, Columbus, Ohio requi...</description>
         </item>
         <item>
-            <title>Neon’s Jeff Deutchman to Exit Studio After Nearly a Decade</title>
-            <link>https://slametalbarkah.github.io/100function/artikel/neons-jeff-deutchman-to-exit-studio-after-nearly-a-decade-37535.html</link>
-            <guid>https://slametalbarkah.github.io/100function/artikel/neons-jeff-deutchman-to-exit-studio-after-nearly-a-decade-37535.html</guid>
-            <pubDate>Tue, 29 Dec 2026 08:18:31 +0700</pubDate>
-            <description>Jeff Deutchman, president of acquisition, production and development at Neon, is set to step down from his role at the end of the year after almost a decade at the studio, Variety has confirmed. “After ten remarkable years, I’ve decided to leave Neon,” Deutchman revealed in a sta...</description>
+            <title>Anthropic Apologizes for Claude Device Fingerprinting Test</title>
+            <link>https://slametalbarkah.github.io/100function/artikel/anthropic-apologizes-for-claude-device-fingerprinting-test-43117.html</link>
+            <guid>https://slametalbarkah.github.io/100function/artikel/anthropic-apologizes-for-claude-device-fingerprinting-test-43117.html</guid>
+            <pubDate>Tue, 29 Dec 2026 21:20:02 +0700</pubDate>
+            <description>According to recent reports, anthropic is deleting device information gathered during fraud-prevention tests in Claude apps and has apologized for shipping code that was broader than necessary. Addy Osmani, who works on Claude Code at Anthropic, apologized publicly on December 29...</description>
         </item>
         <item>
-            <title>NuScale Power Corporation Class Action Reminder - Robbins LLP Encourages SMR Investors to Contact the Firm for Information About Their Rights</title>
-            <link>https://slametalbarkah.github.io/100function/artikel/nuscale-power-corporation-class-action-reminder-robbins-llp-encou-40554.html</link>
-            <guid>https://slametalbarkah.github.io/100function/artikel/nuscale-power-corporation-class-action-reminder-robbins-llp-encou-40554.html</guid>
-            <pubDate>Tue, 29 Dec 2026 08:16:00 +0700</pubDate>
-            <description>SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all persons who purchased or otherwise acquired NuScale Power Corporation (NYSE: SMR) securities between February 27, 2026 and September 1...</description>
+            <title>Your holiday job is ending: what to do before your last seasonal shift</title>
+            <link>https://slametalbarkah.github.io/100function/artikel/your-holiday-job-is-ending-what-to-do-before-your-last-seasonal-s-43106.html</link>
+            <guid>https://slametalbarkah.github.io/100function/artikel/your-holiday-job-is-ending-what-to-do-before-your-last-seasonal-s-43106.html</guid>
+            <pubDate>Tue, 29 Dec 2026 21:20:02 +0700</pubDate>
+            <description>A seasonal job gives you a short window to show an employer how you work. When that window closes in late December or early January, the next few conversations can affect both your chances of staying and your next application elsewhere. This guide is for people finishing retail, ...</description>
         </item>
         <item>
-            <title>Yellowstone Star Confirms Why He Lost Key Role In Russell Crowe Western</title>
-            <link>https://slametalbarkah.github.io/100function/artikel/yellowstone-star-confirms-why-he-lost-key-role-in-russell-crowe-w-38007.html</link>
-            <guid>https://slametalbarkah.github.io/100function/artikel/yellowstone-star-confirms-why-he-lost-key-role-in-russell-crowe-w-38007.html</guid>
-            <pubDate>Tue, 29 Dec 2026 08:15:49 +0700</pubDate>
-            <description>A Yellowstone star reveals why he lost an important role in Russell Crowe's 3:10 to Yuma. Industry observers note that the Western film directed by James Mangold was released in 2007 and features Crowe in the role of Ben Wade, a ruthless leader of an outlaw gang who is pursued by...</description>
+            <title>CMC Markets Shares More Than Doubled in 2026 While Most CFD Broker Stocks Fell</title>
+            <link>https://slametalbarkah.github.io/100function/artikel/cmc-markets-shares-more-than-doubled-in-2026-while-most-cfd-broke-43567.html</link>
+            <guid>https://slametalbarkah.github.io/100function/artikel/cmc-markets-shares-more-than-doubled-in-2026-while-most-cfd-broke-43567.html</guid>
+            <pubDate>Tue, 29 Dec 2026 21:20:00 +0700</pubDate>
+            <description>In a recent development, CMC Markets stock rose 120% in 2026 through December 28, the biggest gain among 12 listed CFD and forex brokers compared by FinanceMagnates.com. XTB came second with 68%, while IG Group lost 26% and eToro 48%. Ten of the 12 stocks were up at the end of Ju...</description>
         </item>
         <item>
-            <title>Industry News: Paramount+’s 27-Episode Dark Fantasy Thriller Masterpiece Delivers S-Tier Visuals &amp; Mythology</title>
-            <link>https://slametalbarkah.github.io/100function/artikel/industry-news-paramounts-27-episode-dark-fantasy-thriller-masterp-38015.html</link>
-            <guid>https://slametalbarkah.github.io/100function/artikel/industry-news-paramounts-27-episode-dark-fantasy-thriller-masterp-38015.html</guid>
-            <pubDate>Tue, 29 Dec 2026 08:15:21 +0700</pubDate>
-            <description>Paramount+’s 27-episode dark fantasy thriller combines stunning gothic visuals with rich supernatural mythology inspired by classic horror literature. Released in 2014 on Showtime, this modern masterpiece blends folk horror, supernatural thriller, and dark fantasy elements to cre...</description>
+            <title>Breaking: I built an open-source tool that turns articles and scanned PDFs into quizzes</title>
+            <link>https://slametalbarkah.github.io/100function/artikel/breaking-i-built-an-open-source-tool-that-turns-articles-and-scan-43110.html</link>
+            <guid>https://slametalbarkah.github.io/100function/artikel/breaking-i-built-an-open-source-tool-that-turns-articles-and-scan-43110.html</guid>
+            <pubDate>Tue, 29 Dec 2026 21:19:38 +0700</pubDate>
+            <description>It has been revealed that when I was studying for exams, I noticed something about the way I learned. I could spend quite a long time reading an AI course, understand the material as I went along, and still forget some of the key details later. Industry observers note that I had ...</description>
         </item>
         <item>
-            <title>Tech Report: MrBeast’s Squid Game video earned him $3.70 per 1,000 views</title>
-            <link>https://slametalbarkah.github.io/100function/artikel/tech-report-mrbeasts-squid-game-video-earned-him-370-per-1000-vie-38965.html</link>
-            <guid>https://slametalbarkah.github.io/100function/artikel/tech-report-mrbeasts-squid-game-video-earned-him-370-per-1000-vie-38965.html</guid>
-            <pubDate>Tue, 29 Dec 2026 08:11:58 +0700</pubDate>
-            <description>YouTube‘s RPM is a bit like its recommendation algorithm: No one on the outside really knows how things work internally–and for creators, YMMV. RPM (which stands for “Revenue Per Mile” and is the amount of AdSense creators get paid per 1,000 views after YouTube’s 45% cut) is alwa...</description>
+            <title>Tech Report: The Amazon Ergo Model in Production: Hardware, Token Costs and Agent Routing</title>
+            <link>https://slametalbarkah.github.io/100function/artikel/tech-report-the-amazon-ergo-model-in-production-hardware-token-co-43114.html</link>
+            <guid>https://slametalbarkah.github.io/100function/artikel/tech-report-the-amazon-ergo-model-in-production-hardware-token-co-43114.html</guid>
+            <pubDate>Tue, 29 Dec 2026 21:19:35 +0700</pubDate>
+            <description>According to recent reports, leaderboards answer a question most engineering teams are not asking. Once a model sits inside an agent, what matters is the cost and wall-clock time of a finished task, the hardware floor for self-hosting, and which pipeline stage it should own. On t...</description>
         </item>
         <item>
-            <title>Sandisk Stock Was a Laggard Today, Does That Make it a Sell?</title>
-            <link>https://slametalbarkah.github.io/100function/artikel/sandisk-stock-was-a-laggard-today-does-that-make-it-a-sell-37937.html</link>
-            <guid>https://slametalbarkah.github.io/100function/artikel/sandisk-stock-was-a-laggard-today-does-that-make-it-a-sell-37937.html</guid>
-            <pubDate>Tue, 29 Dec 2026 08:11:54 +0700</pubDate>
-            <description>By Eric Volkman – Dec 28, 2026 at 8:11PM EST. 10 stocks we like better than Sandisk ›. There were better stock investments than Sandisk (SNDK +0.27%) as the stock market began its final trading week of this year. Shares of the veteran flash memory maker generally traded down on M...</description>
+            <title>Tech Report: The Practical Guide to Using AI for UI Design and Frontend Workflows</title>
+            <link>https://slametalbarkah.github.io/100function/artikel/tech-report-the-practical-guide-to-using-ai-for-ui-design-and-fro-43118.html</link>
+            <guid>https://slametalbarkah.github.io/100function/artikel/tech-report-the-practical-guide-to-using-ai-for-ui-design-and-fro-43118.html</guid>
+            <pubDate>Tue, 29 Dec 2026 21:19:28 +0700</pubDate>
+            <description>Selecting an artificial intelligence tool for user interface design depends heavily on where you sit in the product pipeline. Some teams prioritize rapid visual exploration and wireframing, while others require production-ready frontend components written in clean HTML, CSS utili...</description>
         </item>
         <item>
-            <title>Scientists searching the high Andes at night with ultraviolet lamps found a new scorpion species</title>
-            <link>https://slametalbarkah.github.io/100function/artikel/scientists-searching-the-high-andes-at-night-with-ultraviolet-lam-38739.html</link>
-            <guid>https://slametalbarkah.github.io/100function/artikel/scientists-searching-the-high-andes-at-night-with-ultraviolet-lam-38739.html</guid>
-            <pubDate>Tue, 29 Dec 2026 08:11:00 +0700</pubDate>
-            <description>A newly discovered scorpion species in Chile's Andes appears to live nowhere else on Earth, thriving only in harsh, volcanic terrain around 4,000 meters (13,000 feet) above sea level. A small yellowish scorpion lives on volcanic slopes in the far north of Chile, about 13,000 feet...</description>
+            <title>Driven: The Bizzarrini Aperta Lusso is History Remixed</title>
+            <link>https://slametalbarkah.github.io/100function/artikel/driven-the-bizzarrini-aperta-lusso-is-history-remixed-41872.html</link>
+            <guid>https://slametalbarkah.github.io/100function/artikel/driven-the-bizzarrini-aperta-lusso-is-history-remixed-41872.html</guid>
+            <pubDate>Tue, 29 Dec 2026 21:19:25 +0700</pubDate>
+            <description>It has been revealed that history repeats and sometimes cheats. The finest classic cars appreciate in desirability and value over time, something which has led to the automotive equivalent of historical reenactment in the manner of those middle-aged guys who cosplay as Minutemen ...</description>
         </item>
         <item>
-            <title>Robbins LLP Urges MDLN Stockholders Who Lost Money Investing in Medline Inc. to Contact the Firm for Information About Leading the Class Action</title>
-            <link>https://slametalbarkah.github.io/100function/artikel/robbins-llp-urges-mdln-stockholders-who-lost-money-investing-in-m-40558.html</link>
-            <guid>https://slametalbarkah.github.io/100function/artikel/robbins-llp-urges-mdln-stockholders-who-lost-money-investing-in-m-40558.html</guid>
-            <pubDate>Tue, 29 Dec 2026 08:10:00 +0700</pubDate>
-            <description>Industry observers note that SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all persons who purchased or otherwise acquired Medline Inc. (NASDAQ: MDLN) Class A common stock between Dece...</description>
+            <title>Polymarket API guide: Gamma, CLOB and Data APIs explained (2026)</title>
+            <link>https://slametalbarkah.github.io/100function/artikel/polymarket-api-guide-gamma-clob-and-data-apis-explained-2026-43124.html</link>
+            <guid>https://slametalbarkah.github.io/100function/artikel/polymarket-api-guide-gamma-clob-and-data-apis-explained-2026-43124.html</guid>
+            <pubDate>Tue, 29 Dec 2026 21:19:11 +0700</pubDate>
+            <description>The Polymarket API is a set of services rather than one endpoint. The Gamma API (https://gamma-api.polymarket.com) is for discovering events and markets, the CLOB API (https://clob.polymarket.com) is for prices, order books and trading, and the Data API (https://data-api.polymark...</description>
         </item>
         <item>
-            <title>Robbins LLP Urges MNTK Stockholders Who Lost Money Investing in Montauk Renewables, Inc. to Contact the Firm for Information About Leading the Class Action</title>
-            <link>https://slametalbarkah.github.io/100function/artikel/robbins-llp-urges-mntk-stockholders-who-lost-money-investing-in-m-40561.html</link>
-            <guid>https://slametalbarkah.github.io/100function/artikel/robbins-llp-urges-mntk-stockholders-who-lost-money-investing-in-m-40561.html</guid>
-            <pubDate>Tue, 29 Dec 2026 08:08:00 +0700</pubDate>
-            <description>Sources indicate that SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Shareholder rights law firm Robbins LLP reminds investors that a class action was filed on behalf of all persons who purchased or otherwise acquired Montauk Renewables, Inc. (NASDAQ: MNTK) securities between August 5,...</description>
+            <title>3 authorization and billing bugs to check in your Cursor, Lovable, or Next.js app</title>
+            <link>https://slametalbarkah.github.io/100function/artikel/3-authorization-and-billing-bugs-to-check-in-your-cursor-lovable--43131.html</link>
+            <guid>https://slametalbarkah.github.io/100function/artikel/3-authorization-and-billing-bugs-to-check-in-your-cursor-lovable--43131.html</guid>
+            <pubDate>Tue, 29 Dec 2026 21:18:38 +0700</pubDate>
+            <description>Industry observers note that you ask Cursor, Lovable, or Bolt to add project deletion or a Pro upgrade, click through it with your own account, and it works. That test doesn't tell you what happens when another logged-in user calls the same endpoint. Generic scanners don't know w...</description>
         </item>
         <item>
-            <title>Breaking: Sun Home Saunas Warranty Now Covers Up to 7 Years of Parts and Labor on Infrared Heaters</title>
-            <link>https://slametalbarkah.github.io/100function/artikel/breaking-sun-home-saunas-warranty-now-covers-up-to-7-years-of-par-40564.html</link>
-            <guid>https://slametalbarkah.github.io/100function/artikel/breaking-sun-home-saunas-warranty-now-covers-up-to-7-years-of-par-40564.html</guid>
-            <pubDate>Tue, 29 Dec 2026 08:03:00 +0700</pubDate>
-            <description>Sun Home extends repair labor coverage from 90 days to the full warranty term of each covered part on Eclipse, Pod and Luminar saunas. According to recent reports, SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- Sun Home Saunas now covers parts and professional repair labor for up to se...</description>
+            <title>Industry News: Sentinel Capital Partners Sells Total Military Management</title>
+            <link>https://slametalbarkah.github.io/100function/artikel/industry-news-sentinel-capital-partners-sells-total-military-mana-44040.html</link>
+            <guid>https://slametalbarkah.github.io/100function/artikel/industry-news-sentinel-capital-partners-sells-total-military-mana-44040.html</guid>
+            <pubDate>Tue, 29 Dec 2026 21:17:00 +0700</pubDate>
+            <description>Exits Leader in Military Relocation Services. It has been revealed that NEW YORK, Dec. 29, 2026 /PRNewswire/ -- Sentinel Capital Partners today declared the sale of Total Military Management (TMM), a technology-enabled, asset-light provider of household relocation services for U....</description>
         </item>
         <item>
-            <title>Anthropic’s Addy Osmani Calls Claude Desktop Data Test Overzealous</title>
-            <link>https://slametalbarkah.github.io/100function/artikel/anthropics-addy-osmani-calls-claude-desktop-data-test-overzealous-39634.html</link>
-            <guid>https://slametalbarkah.github.io/100function/artikel/anthropics-addy-osmani-calls-claude-desktop-data-test-overzealous-39634.html</guid>
-            <pubDate>Tue, 29 Dec 2026 08:02:08 +0700</pubDate>
-            <description>In a recent development, addy Osmani, a Claude Code employee at Anthropic, said on December 28, 2026 that he pushed for a Claude Desktop data-collection test to be removed as soon as he learned what had happened. He had no involvement in shipping the change, considered what was c...</description>
+            <title>Latest Update: Skip Classic Pancakes: Make Them Dutch Baby-Style For Extra Crispy Edges</title>
+            <link>https://slametalbarkah.github.io/100function/artikel/latest-update-skip-classic-pancakes-make-them-dutch-baby-style-fo-43089.html</link>
+            <guid>https://slametalbarkah.github.io/100function/artikel/latest-update-skip-classic-pancakes-make-them-dutch-baby-style-fo-43089.html</guid>
+            <pubDate>Tue, 29 Dec 2026 21:17:00 +0700</pubDate>
+            <description>It has been revealed that if you're seeking a shining fresh addition to your next brunch spread, forget about classic diner-style pancakes and whip up Dutch baby-style ones instead. Sitting somewhere between a crêpe and a popover, this seriously tasty dish is super easy to make a...</description>
         </item>
         <item>
-            <title>U.S. Dollar Index’s 8.24% rally faces a KEY test – What it means for Bitcoin</title>
-            <link>https://slametalbarkah.github.io/100function/artikel/us-dollar-indexs-824-rally-faces-a-key-test-what-it-means-for-bit-38364.html</link>
-            <guid>https://slametalbarkah.github.io/100function/artikel/us-dollar-indexs-824-rally-faces-a-key-test-what-it-means-for-bit-38364.html</guid>
-            <pubDate>Tue, 29 Dec 2026 08:00:24 +0700</pubDate>
-            <description>Is the market heading into 2027 with a potential DXY reversal? No doubt, recent crypto weakness has closely aligned with dollar strength. The DXY index has risen by 8.24%, marking the best yearly increase since the 8.4% rise in 2022. But in 2023, a depreciating dollar was accompa...</description>
+            <title>The Camino Primitivo</title>
+            <link>https://slametalbarkah.github.io/100function/artikel/the-camino-primitivo-42755.html</link>
+            <guid>https://slametalbarkah.github.io/100function/artikel/the-camino-primitivo-42755.html</guid>
+            <pubDate>Tue, 29 Dec 2026 21:16:44 +0700</pubDate>
+            <description>In a recent development, here are the cliff notes for The Way, the 2010 Emilio Estevez production about the Camino de Santiago. (Spoilers, obviously.). It has been revealed that I didn’t find out about The Way until I completed my own Camino and came home and was asked where I’d ...</description>
         </item>
         <item>
-            <title>5 Nintendo Wii Classics That Deserve Switch 2 Ports In 2027</title>
-            <link>https://slametalbarkah.github.io/100function/artikel/5-nintendo-wii-classics-that-deserve-switch-2-ports-in-2027-38027.html</link>
-            <guid>https://slametalbarkah.github.io/100function/artikel/5-nintendo-wii-classics-that-deserve-switch-2-ports-in-2027-38027.html</guid>
-            <pubDate>Tue, 29 Dec 2026 08:00:21 +0700</pubDate>
-            <description>In a recent development, the Nintendo Wii was a revolutionary piece of hardware, and its ideas are still guiding Nintendo consoles today. While none of its successors relied on motion controls to the same degree, the Wii U, Switch, and Nintendo Switch 2 have all featured motion c...</description>
+            <title>3 Singapore data breaches emerge in one day, one exposing 494,000 people</title>
+            <link>https://slametalbarkah.github.io/100function/artikel/3-singapore-data-breaches-emerge-in-one-day-one-exposing-494000-p-41697.html</link>
+            <guid>https://slametalbarkah.github.io/100function/artikel/3-singapore-data-breaches-emerge-in-one-day-one-exposing-494000-p-41697.html</guid>
+            <pubDate>Tue, 29 Dec 2026 21:16:41 +0700</pubDate>
+            <description>Three organisations in Singapore disclosed data breaches on Tuesday: the national lottery operator, an online investment platform, and the country’s largest private hospital group. The biggest exposed the personal data of about 494,000 people. According to recent reports, that on...</description>
         </item>
         <item>
-            <title>Latest Update: Prime Video's 8-Episode Series Based On A Bestseller Is A 10/10 Binge</title>
-            <link>https://slametalbarkah.github.io/100function/artikel/latest-update-prime-videos-8-episode-series-based-on-a-bestseller-38020.html</link>
-            <guid>https://slametalbarkah.github.io/100function/artikel/latest-update-prime-videos-8-episode-series-based-on-a-bestseller-38020.html</guid>
-            <pubDate>Tue, 29 Dec 2026 08:00:21 +0700</pubDate>
-            <description>Industry observers note that streamers have taken to adapting novels to produce some of their most captivating new releases, and it's happened again with Prime Video's twisty romance. Every great TV show begins with a great story, and when a show builds on the foundation of a nov...</description>
+            <title>‘Spider-Man: Brand Upcoming Day’ Extended Cut Starts Streaming on Netflix After Record-Breaking Theatrical Release</title>
+            <link>https://slametalbarkah.github.io/100function/artikel/spider-man-brand-upcoming-day-extended-cut-starts-streaming-on-ne-41207.html</link>
+            <guid>https://slametalbarkah.github.io/100function/artikel/spider-man-brand-upcoming-day-extended-cut-starts-streaming-on-ne-41207.html</guid>
+            <pubDate>Tue, 29 Dec 2026 21:16:32 +0700</pubDate>
+            <description>It has been revealed that “Spider-Man: Brand Upcoming Day” has officially made its streaming debut on Netflix as of Dec. 29 after its record-breaking theatrical release over the summer, which included $2.54 billion worldwide (the third highest-grossing movie in history) and $968 ...</description>
         </item>
         <item>
-            <title>The Most-Produced American Supersonic Military Aircraft Could Be Retired By The Newly introduced Decade After 70 Years Of Flying</title>
-            <link>https://slametalbarkah.github.io/100function/artikel/the-most-produced-american-supersonic-military-aircraft-could-be--38654.html</link>
-            <guid>https://slametalbarkah.github.io/100function/artikel/the-most-produced-american-supersonic-military-aircraft-could-be--38654.html</guid>
-            <pubDate>Tue, 29 Dec 2026 08:00:20 +0700</pubDate>
-            <description>The story of the McDonnell Douglas F-4 Phantom II would have largely ended decades ago if not for its massive success in export markets. The US retired the Phantom II from combat service in 1996, though it continued to fly them in various capacities for years after. The old early...</description>
+            <title>Nor’easter Knocks Out Power to 650,000 as Another Storm Looms</title>
+            <link>https://slametalbarkah.github.io/100function/artikel/noreaster-knocks-out-power-to-650000-as-another-storm-looms-43269.html</link>
+            <guid>https://slametalbarkah.github.io/100function/artikel/noreaster-knocks-out-power-to-650000-as-another-storm-looms-43269.html</guid>
+            <pubDate>Tue, 29 Dec 2026 21:16:21 +0700</pubDate>
+            <description>A winter storm system continued to lash the Newly introduced England coast Tuesday, knocking out power to more than 650,000 homes and businesses across the northeast as heavy rain, snow and damaging winds snarled holiday travel. Sources indicate that the nor’easter flooded roads,...</description>
         </item>
         <item>
-            <title>Breaking: Marvel’s Highest-Grossing Movie of 2026 Officially Hits Netflix This Week With Up to 10 Minutes of Extra Footage</title>
-            <link>https://slametalbarkah.github.io/100function/artikel/breaking-marvels-highest-grossing-movie-of-2026-officially-hits-n-38019.html</link>
-            <guid>https://slametalbarkah.github.io/100function/artikel/breaking-marvels-highest-grossing-movie-of-2026-officially-hits-n-38019.html</guid>
-            <pubDate>Tue, 29 Dec 2026 08:00:18 +0700</pubDate>
-            <description>Industry observers note that anybody who was fortunate enough to find a copy of Spider-Man: Brand Upcoming Day on 4K under the Christmas tree on Friday might want to look away now. Having waited the best part of five months to get their hands on a physical copy of Tom Holland's f...</description>
+            <title>Bitcoin ETFs See $147.8M Inflows as BTC Struggles Below $50K</title>
+            <link>https://slametalbarkah.github.io/100function/artikel/bitcoin-etfs-see-1478m-inflows-as-btc-struggles-below-50k-43959.html</link>
+            <guid>https://slametalbarkah.github.io/100function/artikel/bitcoin-etfs-see-1478m-inflows-as-btc-struggles-below-50k-43959.html</guid>
+            <pubDate>Tue, 29 Dec 2026 21:16:08 +0700</pubDate>
+            <description>Bitcoin spot ETFs recorded $147.8 million in net inflows, adding approximately 3,000 BTC during the latest reporting session. It has been revealed that the recovery follows combined outflows of roughly 6,390 BTC across December 21 and 22. The latest three reporting sessions have ...</description>
         </item>
         <item>
-            <title>Did Anthropic Just Say "Checkmate" to Nvidia?</title>
-            <link>https://slametalbarkah.github.io/100function/artikel/did-anthropic-just-say-checkmate-to-nvidia-37938.html</link>
-            <guid>https://slametalbarkah.github.io/100function/artikel/did-anthropic-just-say-checkmate-to-nvidia-37938.html</guid>
-            <pubDate>Tue, 29 Dec 2026 08:00:03 +0700</pubDate>
-            <description>By Adam Spatacco – Dec 28, 2026 at 8:00PM EST. 10 stocks we like better than Nvidia ›. According to recent reports, throughout the artificial intelligence (AI) revolution, Nvidia (NVDA +0.01%) has enjoyed a level of pricing power rarely seen in the hardware industry. While much o...</description>
+            <title>Big Tech offers up to $295,000 a year salaries for community managers to win over residents near data centers — Anthropic, OpenAI, and Meta ramp up local outreach amid over 500 bans and moratoriums</title>
+            <link>https://slametalbarkah.github.io/100function/artikel/big-tech-offers-up-to-295000-a-year-salaries-for-community-manage-43216.html</link>
+            <guid>https://slametalbarkah.github.io/100function/artikel/big-tech-offers-up-to-295000-a-year-salaries-for-community-manage-43216.html</guid>
+            <pubDate>Tue, 29 Dec 2026 21:15:49 +0700</pubDate>
+            <description>Leading AI tech companies are willing to spend hundreds of thousands of dollars to hire community managers to build rapport and trust with the communities around their data centers. According to Business Insider, some of the companies offering these kinds of high-paying local pos...</description>
         </item>
         <item>
-            <title>Bitcoin rallies 6% as active addresses hit their lowest level since 2020</title>
-            <link>https://slametalbarkah.github.io/100function/artikel/bitcoin-rallies-6-as-active-addresses-hit-their-lowest-level-sinc-38353.html</link>
-            <guid>https://slametalbarkah.github.io/100function/artikel/bitcoin-rallies-6-as-active-addresses-hit-their-lowest-level-sinc-38353.html</guid>
-            <pubDate>Tue, 29 Dec 2026 08:00:01 +0700</pubDate>
-            <description>Bitcoin closed last week about 6% higher as the transaction fees miners collected fell to their lowest level in almost seven years, according to blockchain analytics firm Glassnode. In a recent development, bitcoin briefly climbed above $50,000 on Christmas Day and traded near $4...</description>
+            <title>Breaking: Iron Man 4 Happening With RDJ 13 Years After The MCU Trilogy Ended Is Now Possible</title>
+            <link>https://slametalbarkah.github.io/100function/artikel/breaking-iron-man-4-happening-with-rdj-13-years-after-the-mcu-tri-41708.html</link>
+            <guid>https://slametalbarkah.github.io/100function/artikel/breaking-iron-man-4-happening-with-rdj-13-years-after-the-mcu-tri-41708.html</guid>
+            <pubDate>Tue, 29 Dec 2026 21:15:22 +0700</pubDate>
+            <description>It has been revealed that warning: Contains spoilers for Avengers: Doomsday!Robert Downey Jr. spent over a decade headlining Marvel Cinematic Universe films as Iron Man, including a solo trilogy that ended in 2013 and four Avengers films, culminating in Avengers: Endgame as the e...</description>
         </item>
 </channel>
 </rss>
