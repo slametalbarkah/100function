@@ -5,360 +5,360 @@
   "feed_url": "https://slametalbarkah.github.io/100function/feed.json",
   "items": [
     {
-      "id": "66974",
-      "url": "https://slametalbarkah.github.io/100function/artikel/hyperscale-data-inc-gpus-stock-drops-as-michigan-data-center-land-66974.html",
-      "title": "Hyperscale Data Inc. (GPUS) Stock: Drops as Michigan Data Center Lands Fresh NVIDIA Servers",
-      "content_text": "An existing cloud customer has installed its first NVIDIA B300 servers at Hyperscale Data’s Michigan data center. The fresh hardware joins NVIDIA H200 deployments at the facility. Meanwhile, Hyperscale Data Inc. (GPUS) shares fell 0.84% to $0.1182 before recovering 0.25% to $0.1185 after hours. Alliance Cloud Services (ACS), an indirect wholly owned subsidiary of Hyperscale Data, hosts the customer’s computing infrastructure in Michigan. The manufacturer confirmed the addition of the B300 server",
-      "image": "https://blockonomi.com/wp-content/uploads/2026/08/Hyperscale-Data-2.webp",
-      "date_published": "2027-01-01T06:14:03+07:00",
-      "language": "en",
-      "tags": [
-        "Hardware & Chips"
-      ]
-    },
-    {
-      "id": "67461",
-      "url": "https://slametalbarkah.github.io/100function/artikel/us-ban-on-chinese-vehicles-wont-impact-canada-officials-say-67461.html",
-      "title": "U.S. ban on Chinese vehicles won’t impact Canada, officials say",
-      "content_text": "Industry observers note that U.S. President Donald Trump has signed a bill that will ban Chinese vehicles from the country for at least 15 years. But Canadian officials say the move does not change Ottawa’s existing quota agreement with China and Canadians driving Chinese-made vehicles should still be allowed to cross the border. Recent findings suggest that the law, which Trump signed Wednesday, will ban the import, manufacture and sale of vehicles linked to China, Russia, Iran or North Korea, ",
-      "image": "https://globalnews.ca/wp-content/uploads/2026/12/Trump-3-e1798758291787.jpg?quality=65&strip=all&w=720&h=379&crop=1",
-      "date_published": "2027-01-01T06:05:12+07:00",
+      "id": "70177",
+      "url": "https://slametalbarkah.github.io/100function/artikel/wlds-price-disconnect-binance-lifes-telegram-frenzy-and-arbitrums-70177.html",
+      "title": "WLD’s Price Disconnect, Binance Life’s Telegram Frenzy, and Arbitrum’s Dormant Tokens: Crypto’s Latest Red Flags",
+      "content_text": "An unusual disconnect in Worldcoin (WLD) was flagged by Santiment, where a sharp rise in token price came with surprisingly little growth in actual network activity. The anomaly highlighted that WLD had gained 40.8% between December 15 and December 24, while daily active addresses increased from just 488 to 557. Sources indicate that santiment explained that it treats this price-network activity divergence as a warning sign, particularly when a rally is not accompanied by a meaningful increase i",
+      "image": "https://cryptopotato.com/wp-content/uploads/2023/09/Caution_Warning.jpg",
+      "date_published": "2027-01-01T11:55:30+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "66333",
-      "url": "https://slametalbarkah.github.io/100function/artikel/php-82-is-out-of-support-and-with-it-507-of-wordpress-sites-who-s-66333.html",
-      "title": "PHP 8.2 is out of support, and with it 50.7% of WordPress sites. Who still patches yours?",
-      "content_text": "In a recent development, wordPress.org figures read on December 31, 2026, 23:04 UTC. They move a little every day. Dates and packages by distribution checked on December 31, 2026, at about 14:10 UTC. Short answer: December 31, 2026 is the last day of security support for PHP 8.2. Add 8.2 to the versions that had already ended, and the share of WordPress sites on a PHP that the PHP project no longer fixes goes from 29.3% to 50.7%. That does not mean 50.7% of WordPress sites are unpatched. Some Li",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fowv7pk99m9isn65ualp0.png",
-      "date_published": "2027-01-01T06:04:27+07:00",
+      "id": "69443",
+      "url": "https://slametalbarkah.github.io/100function/artikel/test-social-campaign-links-before-sending-traffic-to-your-store-69443.html",
+      "title": "Test Social Campaign Links Before Sending Traffic to Your Store",
+      "content_text": "It has been revealed that A campaign URL can work on desktop and lose its tracking parameters in a social app, after a redirect, or when the storefront switches markets. Check the landing page, redirect path, and attribution event for each placement before launch. The fixture in this article uses instagram as the source, social as the medium, spring-collection as the campaign and bio as the placement. These are sample values. Record the allowed spelling in a shared campaign sheet, especially if ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnwwd35iiy0vtcblkbfmj.jpg",
+      "date_published": "2027-01-01T11:51:45+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "66338",
-      "url": "https://slametalbarkah.github.io/100function/artikel/how-to-use-docker-compose-secrets-when-node-doesnt-run-as-root-66338.html",
-      "title": "How to use Docker Compose secrets when Node doesn't run as root",
-      "content_text": "Docker Compose secrets put a value in a file at /run/secrets/, where a container can read it. Whether your app can read it depends on the file's mode and on the machine. Keep the files 0644 inside a 0700 folder and a non-root Node process can read them on Linux too. With mode 0600, the same Compose file and the same container user gave two answers:. docker compose up on a Mac (size and date columns removed). docker compose up on Linux (size and date columns removed). Sources indicate that the se",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Ffullstack.school%2Fdevto%2Fcover%2Fdocker-compose-secrets.png",
-      "date_published": "2027-01-01T06:01:15+07:00",
+      "id": "69448",
+      "url": "https://slametalbarkah.github.io/100function/artikel/monkeyai-model-editor-build-fixtures-for-missing-grant-lists-69448.html",
+      "title": "MonkeyAI Model Editor: Build Fixtures for Missing Grant Lists",
+      "content_text": "Sources indicate that if you are writing QA fixtures for the MonkeyAI model editor, a single \"empty grants\" case is not enough. The editor treats each authorization list independently and reads enabled separately, so a useful fixture set separates three inputs: groupIds, memberIds, and enabled. The takeaway: calculate the expected editor state from the mapping, compare the editor against that state, and do not use the same fixture as proof of server-side model access. At the cited commit, the mo",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmac6n04na7ih0gm0fl8a.png",
+      "date_published": "2027-01-01T11:51:36+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "65016",
-      "url": "https://slametalbarkah.github.io/100function/artikel/500m-at-risk-ethereum-researcher-warns-privacy-protocol-people-to-65016.html",
-      "title": "$500M at risk? Ethereum researcher warns privacy protocol people to ‘evacuate’",
-      "content_text": "Sources indicate that ethereum Foundation researcher Justin Drake has issued a warning that cryptocurrency holdings of almost $500 million in privacy-focused protocols may be vulnerable. This, due to a possible flaw in the cryptographic technology securing these platforms. Recent findings suggest that this includes Tornado Cash, RAILGUN, and Privacy Pools. Drake believes that with artificial intelligence almost clouding the market, discovering mathematical weaknesses in encryption systems could ",
-      "image": "https://ambcrypto.com/wp-content/uploads/2026/12/500M-at-Risk-in-Privacy-Protocols-e1798719946548.webp",
-      "date_published": "2027-01-01T06:00:53+07:00",
+      "id": "69453",
+      "url": "https://slametalbarkah.github.io/100function/artikel/monkeyai-model-toggle-check-for-grant-list-drift-69453.html",
+      "title": "MonkeyAI Model Toggle: Check for Grant-List Drift",
+      "content_text": "Changing only enabled on a team model looks like a single-field edit. In MonkeyAI's model editor, it can also change the shape of the authorization object. The editor maps authorization.group_ids to groupIds and authorization.user_ids to memberIds, substitutes [] when either list is missing, and reads enabled separately (models-page.tsx, lines 319–325). Those lines describe editor state; they do not show what a save request contains or how the server decides access. Sources indicate that before ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fobl7508f5kccy3iuapuk.png",
+      "date_published": "2027-01-01T11:50:40+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "66346",
-      "url": "https://slametalbarkah.github.io/100function/artikel/website-hosting-checklist-for-upcoming-bloggers-66346.html",
-      "title": "Website Hosting Checklist for Upcoming Bloggers",
-      "content_text": "Originally published on geekblender.com. A website hosting checklist helps you choose a reliable plan before you launch your first blog. Start with the service your site needs, not the biggest discount or the most expensive package. For practical search and publishing checks once the site is running, see our guide to technical seo for bloggers. The right proposal leaves room for growth without paying for resources you cannot use yet. Sources indicate that your hosting plan contributes to site sp",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fgwwpy001gh8udyetwc8c.png",
-      "date_published": "2027-01-01T06:00:43+07:00",
+      "id": "69456",
+      "url": "https://slametalbarkah.github.io/100function/artikel/clearing-grant-lists-is-not-disabling-a-monkeyai-model-69456.html",
+      "title": "Clearing Grant Lists Is Not Disabling a MonkeyAI Model",
+      "content_text": "Industry observers note that A plausible shortcut when reviewing a model-access ticket is to treat the grant lists as an on/off switch. In MonkeyAI's model editor, enabled is separate from the group and member grant lists. A ticket that indicates \"deactivate this model\" while only clearing those lists can therefore be approved under a false label: the editor-visible grants are removed, but the enabled field is untouched. The practical rule is to identify which field the edit changes before calli",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmb0bcssrt6ynxbg2ripc.png",
+      "date_published": "2027-01-01T11:50:21+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "66350",
-      "url": "https://slametalbarkah.github.io/100function/artikel/microsofts-15-ai-warnings-for-2027-vs-its-452b-data-center-ledger-66350.html",
-      "title": "Microsoft's 15 AI Warnings for 2027 vs Its $45.2B Data-Center Ledger: Safety Alarm or Tollbooth?",
-      "content_text": "Stacking Mustafa Suleyman's Dec 29 '15 Predictions for AI in 2027' beside Microsoft's $45.2B Q1 capex and $677B backlog to unpack the Safety Tollbooth, 3 builder rules, and Public Bet #13. Forty eight hours before twenty twenty seven began, Microsoft AI chief Mustafa Suleyman published fifteen dramatic warnings for the coming year. He predicted a hundred times more compute, strict identity checks on leading model interfaces, and even a direct tax on tokens. Yet his own boss, Satya Nadella, just ",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flc8a371xgtjjofwe4i9s.png",
-      "date_published": "2027-01-01T06:00:30+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "64729",
-      "url": "https://slametalbarkah.github.io/100function/artikel/no-gangster-series-does-visuals-style-like-the-bbcs-36-episode-cr-64729.html",
-      "title": "No Gangster Series Does Visuals & Style Like The BBC's 36-Episode Crime Epic",
-      "content_text": "While a lot of gangster demonstrates are all style and no substance, one iconic BBC series managed to marry both in an incredible six-season run. Gangster shows can vary in tone, setting, and style from lavish period dramas like Boardwalk Empire to gritty, grounded, and pointedly un-glamorous contemporary crime shows like The Wire, and that is only counting the shows the late, great Michael K. Williams starred in. The reality is that the gangster show as a genre is as varied a beast as sci-fi de",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/cillian-murphy-s-tommy-in-peaky-blinders-8e3d75abda50bcae0fff88dcb8356e9f.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-01T06:00:22+07:00",
+      "id": "69464",
+      "url": "https://slametalbarkah.github.io/100function/artikel/enabled-but-no-listed-grantee-check-a-model-editor-by-hand-69464.html",
+      "title": "Enabled but No Listed Grantee: Check a Model Editor by Hand",
+      "content_text": "A hypothetical support ticket is familiar in self-hosted AI workspaces: an admin sees a model's enabled toggle on and notes the model is available; the member cannot find it. One checkable cause is not a broken client: the editor can show the model as enabled while listing no authorized members or groups. The takeaway: keep the enabled flag separate from the authorization lists, compute what the editor lists for that specific member, and do not treat editor state as proof of the server's access ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fmuj9ahxmi8nyg1yxiuty.png",
+      "date_published": "2027-01-01T11:48:21+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "65288",
-      "url": "https://slametalbarkah.github.io/100function/artikel/the-7-oldest-united-states-air-force-bases-their-strategic-roles-65288.html",
-      "title": "The 7 Oldest United States Air Force Bases & Their Strategic Roles",
-      "content_text": "Industry observers note that the United States Air Force was only recently surpassed by the Space Force in 2019, making it the youngest of the Department of Defense's (DOD) service branches. Branching off from the US Army in 1947, it began as the US Army Air Corps in 1926. Industry observers note that the Air Force has evolved over the 99 years since then, to become one of the most influential and highest-funded branches of the Armed Forces. In this review, we will examine the seven oldest air b",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2025/11/strategyairforce.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-01T06:00:21+07:00",
+      "id": "69471",
+      "url": "https://slametalbarkah.github.io/100function/artikel/monkeyai-model-editor-enabled-flag-and-grant-lists-are-separate-69471.html",
+      "title": "MonkeyAI Model Editor: Enabled Flag and Grant Lists Are Separate",
+      "content_text": "An admin who wants to stop a team model from being used often faces a small but consequential choice: switch enabled off, clear the member and group authorization lists, or do both. Those edits are not interchangeable in the editor state, and the editor state is not the server's access decision. Sources indicate that in the cited model-editor code, authorization.group_ids maps to groupIds, authorization.user_ids maps to memberIds, each missing list is projected as an empty array, and the model's",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8bx6yw894ltd9kjijfz2.png",
+      "date_published": "2027-01-01T11:48:07+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "64720",
-      "url": "https://slametalbarkah.github.io/100function/artikel/ted-lasso-and-silo-cant-match-apple-tvs-near-perfect-2026-hit-64720.html",
-      "title": "‘Ted Lasso’ and ‘Silo’ Can’t Match Apple TV’s Near-Perfect 2026 Hit",
-      "content_text": "In a recent development, 2026 is coming to a close, and it was a fine year for Apple TV. The streaming service, which is still behind giants like HBO Max, Netflix, and Prime Video, is earning plaudits for its high-quality series, many of which made their way into the cultural zeitgeist this year. Streaming aggregator JustWatch declared their most popular series of the year, and Apple landed four in its top 10. Their top series, however, may not be what you're expecting. According to recent repor",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/ted-lasso-season-4-finale.jpg?w=1200&h=675&fit=crop",
-      "date_published": "2027-01-01T06:00:18+07:00",
-      "language": "en",
-      "tags": [
-        "Gadgets"
-      ]
-    },
-    {
-      "id": "66358",
-      "url": "https://slametalbarkah.github.io/100function/artikel/what-a-manual-wcag-audit-checks-on-websites-and-web-apps-66358.html",
-      "title": "What a Manual WCAG Audit Checks on Websites and Web Apps",
-      "content_text": "In a manual WCAG audit, a person uses your website or web app with only a keyboard, with a screen reader, at higher zoom levels and on different screen sizes. The tester completes whole tasks and records each barrier against the Web Content Accessibility Guidelines (WCAG). Automated scanners are still part of a good audit, but they only evaluate what can be tested with programmed rules. To show the difference, consider a hypothetical project management web app where a user signs in, filters task",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F27c8csvr4t7qwupv9tyh.png",
-      "date_published": "2027-01-01T06:00:12+07:00",
+      "id": "69478",
+      "url": "https://slametalbarkah.github.io/100function/artikel/modernising-insurance-policy-servicing-without-replacing-the-core-69478.html",
+      "title": "Modernising insurance policy servicing without replacing the core system",
+      "content_text": "By Sukanya Dey, Content Team at Neutrinos. A customer who changes address expects to update their insurer once. Inside the insurer, that request may arrive through a web form, a call centre or a broker email. An employee then opens the policy administration system, checks the policy, applies the change and sends a confirmation. If the customer holds several policies on different core systems, the employee may repeat the process for each one. Industry observers note that replacing the core system",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fv1dpxf0s4asdelq51ywi.jpg",
+      "date_published": "2027-01-01T11:48:06+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "66363",
-      "url": "https://slametalbarkah.github.io/100function/artikel/the-skynet-alibi-a-year-of-ai-doomaganda-66363.html",
-      "title": "The Skynet Alibi: A Year of AI Doomaganda",
-      "content_text": "Personal opinion by Krystal Neely (Kode_Animator). STOP LETTING THEM DRIVE THE FUCKING NARRATIVE. Industry observers note that on December 26 I was bitching to Mega, my ChatGPT assistant, about how much AI doom hype we’d been fed all year. She proceeded to explain what twelve months of that would sound like to somebody who doesn’t work with AI. It has been revealed that she’d just taken everything out of the one video we were discussing and fed it back to me as a year in review. Nice try. Go get",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9f5ehikkn2ezu7zpsxt2.png",
-      "date_published": "2027-01-01T06:00:08+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "65376",
-      "url": "https://slametalbarkah.github.io/100function/artikel/why-dolphins-keep-getting-stranded-on-cape-cod-one-of-the-worlds--65376.html",
-      "title": "Why dolphins keep getting stranded on Cape Cod, one of the world’s hotspots for mass strandings",
-      "content_text": "According to recent reports, why does Cape Cod experience so many mass dolphin strandings? Discover how tides, coastal geography and social bonds put entire groups at risk. Recent findings suggest that every year, rescuers on Cape Cod race across mudflats to reach dolphins left stranded by a falling tide. Sometimes it is one animal, and sometimes it is dozens at once. The peninsula in Massachusetts is a global hotspot for mass strandings, when groups of whales or dolphins beach themselves togeth",
-      "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/22090700/dolphins-%C2%A9-Ig0rZh.jpg",
-      "date_published": "2027-01-01T06:00:00+07:00",
+      "id": "69481",
+      "url": "https://slametalbarkah.github.io/100function/artikel/github-redirect-uri-1-february-2027-fix-sign-in-69481.html",
+      "title": "GitHub redirect URI 1 February 2027: fix sign-in",
+      "content_text": "It has been revealed that if your app lets people sign in with GitHub, check the address GitHub sends them back to. GitHub redirect URI 1 February 2027 is the date GitHub starts rejecting OAuth authorization requests that use a redirect URI containing a URL fragment, so a callback with a # in it can break sign-in on that date. Your sign-in may work today and fail after the date with no change from you. GitHub claims that, starting 1 February 2027, it will reject OAuth authorization requests that",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F1gzana3dle78xupugzb5.png",
+      "date_published": "2027-01-01T11:47:49+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "65127",
-      "url": "https://slametalbarkah.github.io/100function/artikel/breaking-datadog-confirms-leaked-employee-credentials-gave-hacker-65127.html",
-      "title": "Breaking: Datadog confirms leaked employee credentials gave hackers access to partner accounts",
-      "content_text": "UPDATED 17:59 EST / DECEMBER 31 2026. In a recent development, observability and security platform company Datadog Inc. today confirmed that the leaked credentials of an employee gave hackers access to accounts belonging to a small number of its partners. Citing The Information, which first broke the news, Reuters reported that Datadog sent a security notice about the incident to at least one partner on Wednesday. The notice reportedly said an unauthorized party had used an application key store",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/datadogbreach.png",
-      "date_published": "2027-01-01T05:59:21+07:00",
+      "id": "69488",
+      "url": "https://slametalbarkah.github.io/100function/artikel/2026-69488.html",
+      "title": "2026...",
+      "content_text": "It has become sort of a tradition to write a \"reflections\" post about the past year every new year. I have been doing this since 2025, and here we are in 2027, the third time I am writing one. It has been revealed that time is a beautiful thing. Every time I have written this, it has not been the same person writing. Time brings change, and I have changed. I've met latest people, gotten into relationships and friendships, built products I am proud of, learnt life lessons, become bolder, become a",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fs2mjxpijwkr1evhspqm7.jpg",
+      "date_published": "2027-01-01T11:47:39+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "64240",
-      "url": "https://slametalbarkah.github.io/100function/artikel/industry-news-shakira-thalia-chayanne-and-more-latin-artists-shar-64240.html",
-      "title": "Industry News: Shakira, Thalia, Chayanne and More Latin Artists Share Their Wishes for 2027",
-      "content_text": "With just hours left before 2026 comes to an end, multiple Latin artists have taken to social media to share their reflections on the year they experienced and their wishes for 2027. For many, 2026 was a year filled with tours, music releases and new projects, but also one of personal growth and challenges. Here’s how some of them bid farewell to 2026 on Thursday (Dec. 31), and what they’re looking forward to in the year ahead. In a recent development, shakira shared a series of photos on Instag",
-      "image": "https://www.billboard.com/wp-content/uploads/2026/07/P1071R97-e1783337285167.jpg?w=1024",
-      "date_published": "2027-01-01T05:55:40+07:00",
+      "id": "68028",
+      "url": "https://slametalbarkah.github.io/100function/artikel/breaking-fantasy-will-never-be-the-same-after-hbos-new-dungeons-d-68028.html",
+      "title": "Breaking: Fantasy Will Never Be The Same After HBO's New Dungeons & Dragons Series",
+      "content_text": "In a recent development, when Game of Thrones premiered in 2011, HBO changed fantasy TV forever. The network's huge financial investment in its George R.R. Martin adaptation paid off, as GoT gripped the cultural zeitgeist throughout its 8-season run and elevated fantasy from a niche interest genre to must-watch television. What’s more, the series proved that audiences were hungry for dark, gritty, morally-grey and tonally mature series that blended the fantastical and magical with TV-MA content.",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/the-adventurign-party-in-honor-among-thieves-ad107b9d9616ba732d93075e5edaeadb.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-01T11:46:21+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "64747",
-      "url": "https://slametalbarkah.github.io/100function/artikel/every-avengers-vs-x-men-fight-in-doomsday-ranked-64747.html",
-      "title": "Every Avengers vs X-Men Fight In Doomsday, Ranked",
-      "content_text": "Recent findings suggest that warning! This post contains SPOILERS for Avengers: Doomsday. One of the most exciting parts of Avengers: Doomsday is the opportunity to finally see the MCU's Avengers collide with the X-Men of the Fox Universe. Although Marvel Studios has intends to debut a upcoming roster of X-Men in 2028, the final films of the current Multiverse Saga is an excellent vehicle to give classic X-Men actors one last ride with some of the coolest cinematic showdowns. According to recent",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/gambit-in-doomsday.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-01T05:55:21+07:00",
+      "id": "68024",
+      "url": "https://slametalbarkah.github.io/100function/artikel/netflixs-7-episode-mystery-miniseries-from-a-horror-legend-is-a-1-68024.html",
+      "title": "Netflix's 7-Episode Mystery Miniseries From A Horror Legend Is A 10/10 Weekend Binge",
+      "content_text": "Recent findings suggest that some incredible horror shows and movies are driven by well-timed jump scares. However, not every horror masterpiece relies on jump scares to instill chills and thrills in viewers. Falling in the latter category, one of Netflix's best horror shows is a distinct addition to the genre as it only features a few major jump scare moments. Despite this, it is a perfectly bingeable series with no dull moments. It has been revealed that unlike most shows and movies created by",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/2c0bb795-f88e-4124-9ba8-379f657df2d4-9559bfaa475810b2dc10590faaca56e6.jpeg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-01T11:46:21+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "64930",
-      "url": "https://slametalbarkah.github.io/100function/artikel/were-living-longer-who-will-care-for-our-aging-minds-64930.html",
-      "title": "We're Living Longer. Who Will Care for Our Aging Minds?",
-      "content_text": "Posted December 31, 2026\n\n|\n\n\nReviewed by Margaret Foley. According to recent reports, when I began directing UCLA’s geriatric psychiatry fellowship program in 1988, I was excited about the future of my subspecialty. It was the heyday of the neuroscience of aging; research on Alzheimer’s disease was picking up pace; fresh medications were being used to treat geriatric depression; and young doctors were gaining awareness of the mental health needs of older adults. Baby boomers like me were approa",
-      "image": "https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/teaser_image/blog_entry/2026-12/worried_elderly_man_in_doctor_s_office.png.jpg?itok=HFiJl_tl",
-      "date_published": "2027-01-01T05:54:56+07:00",
+      "id": "70205",
+      "url": "https://slametalbarkah.github.io/100function/artikel/breaking-marketing-maven-public-relations-ranks-among-californias-70205.html",
+      "title": "Breaking: Marketing Maven Public Relations Ranks Among California's Top 30 PR Firms on Clutch",
+      "content_text": "Client reviews highlight the agency's work securing media coverage and supporting campaigns from launch through follow-up. LOS ANGELES, Dec. 31, 2026 /PRNewswire/ -- Marketing Maven Public Relations, a public relations and digital marketing agency, confirmed today that it ranked No. 30 on Clutch's November 2026 Leaders Matrix for California public relations firms. The agency holds a 4.8 out of 5 rating across seven client reviews on the business-to-business platform. Clutch evaluates firms in it",
+      "image": "https://mmx.prnewswire.com/media/MS2059850/Lindsay-Carnett-by-Solhaus-Media-Hi-Res-2.jpg?id=OA3147804&p=facebook",
+      "date_published": "2027-01-01T11:45:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "64727",
-      "url": "https://slametalbarkah.github.io/100function/artikel/5-apple-tv-thriller-demonstrates-with-no-bad-seasons-ranked-64727.html",
-      "title": "5 Apple TV Thriller Demonstrates With No Bad Seasons, Ranked",
-      "content_text": "Recent findings suggest that chris is a UK-based film and TV writer, editor and occasional filmmaker. For more than a decade, he has written news, reviews and features covering movies, television and pop culture. He has also made short films and worked in video production, giving him experience on both sides of the screen. Chris runs the We Love Movies More Than You TikTok channel and has a particular interest in overlooked and short-lived TV demonstrates. Industry observers note that over the y",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/slow-horses-season-6-jack-lowden-1.jpeg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-01T05:52:18+07:00",
-      "language": "en",
-      "tags": [
-        "Gadgets"
-      ]
-    },
-    {
-      "id": "66975",
-      "url": "https://slametalbarkah.github.io/100function/artikel/stellantis-nv-stla-stock-falls-as-automaker-exits-812m-battery-ve-66975.html",
-      "title": "Stellantis N.V. (STLA) Stock: Falls as Automaker Exits $812M Battery Venture",
-      "content_text": "Stellantis N.V. (STLA) stock fell after the automaker agreed to exit a major American battery manufacturing venture. Shares dropped 0.99% to $3.00 before shedding another 0.41% to $2.9877 in after-hours trading. The $812 million deal supports a shift toward vehicles with stronger customer demand. Sources indicate that stellantis agreed on December 30 to sell its 49% stake in StarPlus Energy to Samsung SDI. The transaction will give the South Korean battery manufacturer full ownership of the join",
-      "image": "https://blockonomi.com/wp-content/uploads/2026/07/Stellantis-1.webp",
-      "date_published": "2027-01-01T05:52:17+07:00",
-      "language": "en",
-      "tags": [
-        "EV & Auto"
-      ]
-    },
-    {
-      "id": "65909",
-      "url": "https://slametalbarkah.github.io/100function/artikel/use-dating-apps-free-first-if-you-pay-buy-one-month-not-six-65909.html",
-      "title": "Use Dating Apps Free First – If You Pay, Buy One Month, Not Six",
-      "content_text": "Sources indicate that don’t pay for a dating app until its free version highlights you which limit gets in your way. Then buy one month of the cheapest plan that lifts it, on the one app that’s getting you dates. Turn off auto-renewal the same day, since you keep the paid features until the month ends. Recent findings suggest that you can match and chat on Tinder, Hinge, and Bumble without paying. A subscription mostly removes limits, such as a cap on likes. It has been revealed that some limits",
-      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/free-dating-app-heart-phone-smiling-couple.webp",
-      "date_published": "2027-01-01T05:50:00+07:00",
+      "id": "67653",
+      "url": "https://slametalbarkah.github.io/100function/artikel/taylor-swift-delivers-surprise-message-to-fans-on-dick-clarks-fre-67653.html",
+      "title": "Taylor Swift Delivers Surprise Message to Fans on ‘Dick Clark’s Fresh Year’s Rockin’ Eve With Ryan Seacrest’",
+      "content_text": "Taylor Swift stayed home but she still took part in ABC’s “Dick Clark’s New Year’s Rockin’ Eve With Ryan Seacrest” special this time around. Swift delivered a pre-recorded message for the annual ABC broadcast that rings in the latest year with host Seacrest and satellite feeds in Las Vegas and Chicago. Swift stood in front a medium blonde-wood paneling, wearing a dark blue blazer and sequined top, in the short clip that aired about 30 minutes before midnight on the East Coast feed of the eight-h",
+      "image": "https://variety.com/wp-content/uploads/2026/11/GettyImages-2305236045.jpg?w=1000&h=563&crop=1",
+      "date_published": "2027-01-01T11:41:15+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "66978",
-      "url": "https://slametalbarkah.github.io/100function/artikel/xrps-multi-year-triangle-signals-15-target-as-analyst-maps-buy-zo-66978.html",
-      "title": "XRP’s Multi-Year Triangle Signals $15 Target as Analyst Maps Buy Zone",
-      "content_text": "XRP is approaching a multi-year support zone that could determine its next major price move, crypto analyst Ali Charts said on December 31. The analyst identified $0.60 to $0.75 as a potential long-term accumulation range, with a conditional upside target of $15.61. His outlook relies on an ascending triangle pattern visible on XRP’s monthly chart. However, the cryptocurrency would first need to secure a monthly close above $3.66 to confirm a bullish breakout. The chart shows XRP trading near th",
-      "image": "https://blockonomi.com/wp-content/uploads/2018/08/ripple-xrp-price.jpg",
-      "date_published": "2027-01-01T05:48:50+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "64937",
-      "url": "https://slametalbarkah.github.io/100function/artikel/latest-update-do-you-fear-the-fresh-year-64937.html",
-      "title": "Latest Update: Do You Fear the Fresh Year?",
-      "content_text": "Posted December 31, 2026\n\n|\n\n\nReviewed by Tyler Woods. As a newly introduced year dawns, do you wonder whether you’ll survive it? Do you picture screaming ambulances, blood-soaked bandages, exploding bombs, and trains aflame? Seeing that newly introduced four-digit number everywhere, does your mind conjure crematoria, final goodbyes, and flooded towns? I was raised to dread each upcoming year as history’s potential worst. My mother could have hidden her crippling anxiety from me or cushioned it ",
-      "image": "https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/teaser_image/blog_entry/2026-12/shutterstock_4232508639.jpg?itok=u4ar5A_y",
-      "date_published": "2027-01-01T05:48:16+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "64739",
-      "url": "https://slametalbarkah.github.io/100function/artikel/the-10-best-loved-movies-of-all-time-ranked-64739.html",
-      "title": "The 10 Best-Loved Movies of All Time, Ranked",
-      "content_text": "Explore Safwan Azeem's work across entrepreneurship, Hollywood journalism, technology, digital media, and music. Founder & Entrepreneur: The 2nd Chance | Safwan Azeem – Official Founder Profile. Journalism: Collider | Verified Muck Rack Portfolio | TVOvermind | Koimoi. Professional: LinkedIn | Upwork. Digital Content: Instagram | YouTube | Facebook. Music: Spotify | SoundCloud | Apple Music | YouTube Music Releases | Complete Discography. Ask a room full of people to name their favorite movie an",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/titanic-1997-3.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-01T05:45:19+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "67299",
-      "url": "https://slametalbarkah.github.io/100function/artikel/they-wanted-their-way-mayor-johnson-turns-chicago-budget-loss-int-67299.html",
-      "title": "\"'They' Wanted Their Way\": Mayor Johnson Turns Chicago Budget Loss Into Attack On Israel's Backers",
-      "content_text": "Authored by Jonathan Turley via JonathanTurley.org,. Sources indicate that \"'They' wanted 'their way.'\" Those words from Chicago Mayor Brandon Johnson left little doubt about who \"they\" are in the budget fight that came close to shutting down the city this week. It was the same \"they\" that demagogues have attacked throughout history. Johnson tied the refusal to adopt his disastrous budget initiative to those who were upset with his stand against Israel. While not referring to the Jews directly, ",
-      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/12822-1-Brandon_Johnson_2024.jpg",
-      "date_published": "2027-01-01T05:45:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "64947",
-      "url": "https://slametalbarkah.github.io/100function/artikel/industry-news-make-your-best-upcoming-years-resolution-ever-64947.html",
-      "title": "Industry News: Make Your Best Upcoming Year's Resolution Ever",
-      "content_text": "Posted December 31, 2026\n\n|\n\n\nReviewed by Margaret Foley. Recent findings suggest that people often start the newly introduced year with terrific intentions based on their contemplation of a change they’d like to make and a resolution to do it better or differently in the coming year. On average, people stick with New Year's resolutions for about four months, according to the Forbes Health/Talker survey, and while statistics vary widely, some polls have found that as few as 8 percent make it the",
-      "image": "https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/teaser_image/blog_entry/2026-12/pexels-pavel-danilyuk-6405783.jpg?itok=5bhQFH9c",
-      "date_published": "2027-01-01T05:42:57+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "66071",
-      "url": "https://slametalbarkah.github.io/100function/artikel/open-source-79-osmocam-claims-to-be-the-worlds-smallest-cinema-ca-66071.html",
-      "title": "Open-Source, $79 Osmocam Claims to Be the ‘World’s Smallest Cinema Camera’",
-      "content_text": "Sources indicate that technology tech giant Osmo is working on an open-source cinema camera, Osmocam. Priced at just $79, the camera is described as “the world’s smallest cinema camera.” It’s like a Kodak Charmera if the Charmera had an SDK. Industry observers note that osmocam has several interesting design elements. It features an interchangeable front plate, enabling users to rapidly change its appearance. It is tiny, has nearly 130 film emulations, and is entirely open source, meaning people",
-      "image": "https://petapixel.com/assets/uploads/2026/12/osmocam-1.jpg",
-      "date_published": "2027-01-01T05:42:30+07:00",
-      "language": "en",
-      "tags": [
-        "Gadgets"
-      ]
-    },
-    {
-      "id": "66976",
-      "url": "https://slametalbarkah.github.io/100function/artikel/exchanges-in-iran-now-face-mandatory-central-bank-licensing-66976.html",
-      "title": "Exchanges in Iran Now Face Mandatory Central Bank Licensing",
-      "content_text": "Iran is taking a more direct approach to regulating its crypto industry, and exchanges operating in the country will now have to deal with a formal licensing process. The Central Bank of Iran (CBI) announced on December 30 that the cabinet had approved a resolution giving it official authority to supervise crypto trading platforms under the country’s existing central banking law. Sources indicate that this is not just a requirement for businesses planning to launch upcoming exchanges. Platforms ",
-      "image": "https://cryptopotato.com/wp-content/uploads/2020/10/iran_cover.jpg",
-      "date_published": "2027-01-01T05:42:28+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "66075",
-      "url": "https://slametalbarkah.github.io/100function/artikel/tech-report-smugmug-adds-support-for-content-credentials-66075.html",
-      "title": "Tech Report: SmugMug Adds Support for Content Credentials",
-      "content_text": "According to recent reports, smugMug is ringing in the latest year with a rather substantial patch to its platform. The organization has added support for Content Credentials for compatible photo and video files. “As more images online are made or changed by AI, that’s a real advantage: a simple, built-in way to show the craft behind a shot and be open about your process, so your viewers can see how your work was made,” SmugMug explains in a latest Help Center article. There are a few crucial th",
-      "image": "https://petapixel.com/assets/uploads/2026/12/smugmug-content-credentials.jpg",
-      "date_published": "2027-01-01T05:42:03+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "66980",
-      "url": "https://slametalbarkah.github.io/100function/artikel/snap-inc-snap-stock-slide-4-as-snap-agrees-to-500m-child-safety-s-66980.html",
-      "title": "Snap Inc. (SNAP) Stock: Slide 4% as Snap Agrees to $500M Child Safety Settlement",
-      "content_text": "In a recent development, legal troubles weighed on Snap Inc. (SNAP) stock after the company agreed to a major child safety settlement. Shares fell 4.07% to $5.66 before sliding another 1.06% to $5.60 in after-hours trading. The agreement requires payments of up to $500 million and changes to Snapchat’s safety features. Snap reached an agreement with 39 state attorneys general over concerns surrounding child safety and mental health. The firm also resolved a separate legal action from Nevada. Tog",
-      "image": "https://blockonomi.com/wp-content/uploads/2026/08/Snap-1-scaled-1.webp",
-      "date_published": "2027-01-01T05:39:42+07:00",
+      "id": "67971",
+      "url": "https://slametalbarkah.github.io/100function/artikel/should-you-buy-micron-stock-after-its-longest-losing-streak-since-67971.html",
+      "title": "Should You Buy Micron Stock After Its Longest Losing Streak Since 2015?",
+      "content_text": "By Daniel Sparks – Dec 31, 2026 at 11:41PM EST. 10 stocks we like better than Micron Technology ›. Industry observers note that through Wednesday, shares of memory and storage chipmaker Micron Technology (MU -2.60%) had fallen every trading day since the manufacturer reported record revenue and earnings per share after the market closed on Dec. 17. The stock had declined eight trading days in a row, dropping about 19% from about $860. Is this a good buying opportunity? After all, the stock now t",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F59e23b8f0dc40d0512aaa076c320625007375020-2000x1200.jpg&w=1200&op=resize",
+      "date_published": "2027-01-01T11:41:01+07:00",
       "language": "en",
       "tags": [
         "Business & Policy"
       ]
     },
     {
-      "id": "65662",
-      "url": "https://slametalbarkah.github.io/100function/artikel/breaking-is-virginia-required-to-participate-in-federal-school-ch-65662.html",
-      "title": "Breaking: Is Virginia Required to Participate in Federal School-Choice Tax Credit Program?",
-      "content_text": "In a recent development, yesterday, the Trump Administration sent a letter to Virginia Governor Abigail Spanberger saying Virginia is required to participate in the Federal Scholarship Tax Credit Program in 2027--or so read the various news stories and tweets about the letter. Color me unconvinced. Virginia is not required to participate in the program in 2027 or any other year. And even if one reads the Administration's letter to suggest otherwise, no such requirement is enforceable against the",
-      "image": "https://d2eehagpk5cl65.cloudfront.net/img/q60/uploads/2021/11/reason-logo-featured-placeholder.jpg.webp",
-      "date_published": "2027-01-01T05:36:41+07:00",
+      "id": "68023",
+      "url": "https://slametalbarkah.github.io/100function/artikel/breaking-taylor-swift-delivers-surprise-message-during-new-years--68023.html",
+      "title": "Breaking: Taylor Swift Delivers Surprise Message During ‘New Year’s Rockin’ Eve’",
+      "content_text": "In a recent development, taylor Swift is helping kick off the Fresh Year. The singer made a surprise appearance during Dick Clark’s Rockin’ New Year’s Eve With Ryan Seacrest 2027, about half an hour before ringing in 2027. “Hey guys, it’s Taylor, and I just wanted to say happy new year to everybody at home watching ‘New Year’s Rockin’ Eve’ from the couch just like I am,” Swift said in a video message. “To everybody watching live in Times Square, happy new year to Ryan, and to all the amazing per",
+      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/taylor-nye.jpg?crop=0px%2C40px%2C1800px%2C1015px&resize=1600%2C900",
+      "date_published": "2027-01-01T11:37:08+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "68022",
+      "url": "https://slametalbarkah.github.io/100function/artikel/taylor-swift-surprises-new-years-rockin-eve-audience-with-special-68022.html",
+      "title": "Taylor Swift Surprises New Year’s Rockin’ Eve Audience With Special Message",
+      "content_text": "After a significant year for Taylor Swift, the newlywed graced fans with a special message to help them ring in 2027. With 30 minutes left in the year, the 14x Grammy winner made a surprise video appearance during Dick Clark’s Upcoming Year’s Rockin’ Eve with Ryan Seacrest, wishing her fans “high hopes and good vibes” in the New Year. Recent findings suggest that “I just wanted to say happy Newly introduced Year to everybody at home watching New Year’s Rockin’ Eve from the couch, just like I am,",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/P108ZBFC-e1798776857631.jpg?w=1024",
+      "date_published": "2027-01-01T11:34:51+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "68034",
+      "url": "https://slametalbarkah.github.io/100function/artikel/tech-report-netflixs-30-episode-adaptation-of-a-bestselling-thril-68034.html",
+      "title": "Tech Report: Netflix's 30-Episode Adaptation Of A Bestselling Thriller Is One Of Its Best Reveals",
+      "content_text": "Industry observers note that when it comes to crime thriller adaptations, Prime Video reigns supreme over all other streaming services. With indicates like Reacher, Bosch, Neagley, Jack Ryan, and Ballard, Prime Video has been delivering one critical and commercial crime thriller hit after another. However, Netflix, too, has made some promising additions to the genre. One of the best ongoing reveals on Netflix right now is also a thriller adaptation that derives its premise from a seven-year-old ",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/02120c53-8e91-40e6-9483-2c89b5f4810d-7cf29299bb01a1f635b5aeb05804147a.jpeg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-01T11:30:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "70498",
+      "url": "https://slametalbarkah.github.io/100function/artikel/a-few-last-words-before-2027-changes-the-human-race-forever-70498.html",
+      "title": "A Few Last Words Before 2027 Changes The Human Race Forever",
+      "content_text": "Submitted by QTR's Fringe Finance. Iâve sat down to write a few of these year-end columns and my annual âbeing thankfulâ Thanksgiving piece a few times now since the blogâs inception, but I canât remember ever sitting down to write one feeling quite like I do today. Sources indicate that usually, heading into a new year, I have some relatively strong convictions about where I think the market is going, what I think the Federal Reserve is going to do next, which sectors I think are goin",
+      "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/Screenshot%202026-12-31%20at%2009.46.13.png",
+      "date_published": "2027-01-01T11:30:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "68382",
+      "url": "https://slametalbarkah.github.io/100function/artikel/kavalan-lights-up-taipei-101-to-welcome-2027-68382.html",
+      "title": "Kavalan Lights Up TAIPEI 101 to Welcome 2027",
+      "content_text": "Two internationally recognised icons of Taiwan come together for the Newly introduced Year's Eve countdown. TAIPEI, Jan. 1, 2027 /PRNewswire/ -- Kavalan welcomed 2027 by lighting up TAIPEI 101, one of the world's most recognisable landmarks, during Taiwan's iconic New Year's Eve countdown. Industry observers note that under the theme \"Lighting Up the Future Together\", Kavalan illuminated the Taipei skyline on 31 December with a series of specially created animations celebrating its Taiwanese her",
+      "image": "https://mmx.prnewswire.com/media/MS2059854/Kavalan-Lights-Up-TAIPEI-101-to-Welcome-2027.mp4?id=OA3147810&p=thumbnail",
+      "date_published": "2027-01-01T11:29:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "67974",
+      "url": "https://slametalbarkah.github.io/100function/artikel/a-dea-judge-just-rattled-marijuana-stocks-heres-everything-tilray-67974.html",
+      "title": "A DEA Judge Just Rattled Marijuana Stocks. Here's Everything Tilray Investors Need to Know",
+      "content_text": "By Reuben Gregg Brewer – Dec 31, 2026 at 11:15PM EST. 10 stocks we like better than Tilray Brands ›. The biggest news in the marijuana sector over the past year or so has been the shift taking place around legalization at the Federal level in the United States. Marijuana has long been a Schedule I drug, treated similarly to heroin. But the current administration has been working to push marijuana to Schedule III, which allows for research to be conducted on the drug. In a recent development, tha",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F3900ccd1066963590da4864a105b9bb9c0de1647-7373x4918.jpg&w=1200&op=resize",
+      "date_published": "2027-01-01T11:15:02+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "68326",
+      "url": "https://slametalbarkah.github.io/100function/artikel/tech-report-the-moon-looms-large-in-past-and-future-news-from-spa-68326.html",
+      "title": "Tech Report: The moon looms large in past and future news from space, thanks to NASA’s Artemis ambitions",
+      "content_text": "by Alan Boyle on Dec 31, 2026 at 8:12 pmDecember 31, 2026 at 8:12 pm. When history books put 2026 in perspective, the voyage of four astronauts around the moon will surely be one of the brightest entries in the timeline. NASA’s Artemis 2 mission, which unfolded over 10 flight days in April, marked the first time in more than 50 years that humans went beyond Earth orbit. It’s no surprise the mission was widely ranked as the year’s top space story. It was more surprising to see what didn’t happen ",
+      "image": "https://cdn.geekwire.com/wp-content/uploads/2026/04/artemis-earthset.jpg",
+      "date_published": "2027-01-01T11:12:24+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "68026",
+      "url": "https://slametalbarkah.github.io/100function/artikel/hbo-maxs-longest-charting-show-of-2026-was-this-overlooked-3-seas-68026.html",
+      "title": "HBO Max’s Longest-Charting Show of 2026 Was This Overlooked 3-Season Spin-Off",
+      "content_text": "Recent findings suggest that amanda M. Castro is a Network TV writer at Collider and a Newly introduced York–based journalist whose work has appeared in Newsweek, where she is an Associate Editor, and The U.S. Sun, where she previously served as a Senior Consumer Reporter. It has been revealed that she specializes in network television coverage, delivering sharp, thoughtful analysis of long-running procedural hits and ambitious fresh dramas across broadcast TV. At Collider, Amanda explores chara",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/3262119_gamfm_s3_1750b-1-f31221ae7633818417534532a06ad0b7.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-01T11:12:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "67655",
+      "url": "https://slametalbarkah.github.io/100function/artikel/anderson-cooper-loses-it-when-andy-cohen-suggests-sparring-with-a-67655.html",
+      "title": "Anderson Cooper Loses It When Andy Cohen Suggests Sparring With AI on NYE: “Not Our Friend”",
+      "content_text": "It may be a new year, but it’s Anderson Cooper‘s same giggles on CNN‘s holiday special, New Year’s Eve Live 2027. With Cooper and Andy Cohen back for their 10th consecutive year co-hosting the program, it didn’t take long for the Watch What Happens Live host to have the journalist bent over laughing at his absurd remarks, especially during the “agree or disagree” segment. Joined by comedian Bridget Everett, Cohen read a variety of controversial statements and the trio had to reveal their stance ",
+      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Anderson-Cooper-Andy-Cohen-getty-H-2026.png?w=1296&h=730&crop=1",
+      "date_published": "2027-01-01T11:05:55+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "68030",
+      "url": "https://slametalbarkah.github.io/100function/artikel/you-can-officially-watch-the-best-western-highlights-of-all-time--68030.html",
+      "title": "You Can Officially Watch the Best Western Highlights of All Time for Free",
+      "content_text": "Recent findings suggest that if you’re wondering where the best place to catch all your favorite old-school TV Westerns is, you may be surprised to find that it's not Paramount+ or even Tubi that offers the best deal. Fortunately, you don’t have to pay for a genre-dedicated streaming service to revisit Clint Eastwood’s highlights on Rawhide or watch James Arness tower over his adversaries on Gunsmoke. Rather, all you need to do is head over to Pluto TV for free on-demand Western TV programs. In ",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/01/rawhide-rowdy-yates-clint-eastwood.jpg?w=1200&h=675&fit=crop",
+      "date_published": "2027-01-01T11:04:18+07:00",
+      "language": "en",
+      "tags": [
+        "Gadgets"
+      ]
+    },
+    {
+      "id": "68036",
+      "url": "https://slametalbarkah.github.io/100function/artikel/industry-news-steven-spielbergs-3-part-action-adventure-epic-offi-68036.html",
+      "title": "Industry News: Steven Spielberg's 3-Part Action-Adventure Epic Officially Lands on HBO Max",
+      "content_text": "Those looking for adventure in the fresh year should consider traveling back to the past as Harrison Ford's greatest action picture makes its way to a new streaming home starting on January 1. That's right, prepare to head to Egypt circa 1936 as Raiders of the Lost Ark makes its way to HBO Max — along with its two immediate follow-up films — bringing with it all the flare and production value that put names like Steven Spielberg and George Lucas on the map. If it's been a while since you've last",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/raiders-of-the-lost-ark-1981-4.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-01T11:03:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "68276",
+      "url": "https://slametalbarkah.github.io/100function/artikel/nsa-urges-faster-cryptography-upgrades-but-how-are-major-crypto-n-68276.html",
+      "title": "NSA urges faster cryptography upgrades, but how are major crypto networks responding?",
+      "content_text": "The United States’ National Security Agency (NSA) and four other government agencies have flagged latest warnings about the security of Bitcoin [BTC], Ethereum [ETH], Solana [SOL] and others. In its latest warnings, the agencies also urged private companies to speed up their transition to post-quantum cryptography. Industry observers note that the five U.S. agencies specially identified four categories of cryptographic algorithms that organizations should prioritize replacing at the moment. Thes",
+      "image": "https://ambcrypto.com/wp-content/uploads/2026/12/NSA-and-four-other-U.S.-government-offices-urged-private-companies-to-speed-up-their-move-to-post-quantum-cryptography-e1798715642342.webp",
+      "date_published": "2027-01-01T11:00:26+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "68056",
+      "url": "https://slametalbarkah.github.io/100function/artikel/adamantium-vs-vibranium-vs-uru-which-of-marvels-metals-is-truly-s-68056.html",
+      "title": "Adamantium Vs Vibranium Vs Uru: Which Of Marvel's Metals Is Truly Strongest?",
+      "content_text": "In a recent development, marvel’s mythology is rife with extraordinary metals and alloys. Vibranium absorbs kinetic energy, its artificial counterpart Reverbium amplifies vibrations, and Mysterium boasts exceptional durability and resistance to magic. Then there’s adamantium, with its near-immutable molecular structure, and Uru, whose affinity for magic makes it the preferred material of Asgardian craftsmen. Sources indicate that marvel’s writers have never established an absolute hierarchy of t",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/captain-america-thors-shield-1.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-01T11:00:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "68049",
+      "url": "https://slametalbarkah.github.io/100function/artikel/stephen-king-meets-twin-peaks-series-with-10-episodes-is-hands-do-68049.html",
+      "title": "'Stephen King Meets Twin Peaks' Series With 10 Episodes Is Hands Down 2026's Best New Show",
+      "content_text": "2026 was a great year for new TV demonstrates. From Lanterns to Carrie to A Knight of the Seven Kingdoms to Blade Runner 2099, the year delivered dozens of entertaining new small-screen stories. Genre television was particularly well served, with horror, fantasy, and science fiction remaining priorities for streaming platforms and networks alike. There was seemingly always another ambitious release demanding attention, whether it offered supernatural terror, spectacular worldbuilding, or a fresh",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/kevin-carroll-in-widow-s-bay-b234a70ae9498c4527c16c370df29b21.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-01T11:00:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "68044",
+      "url": "https://slametalbarkah.github.io/100function/artikel/comic-fantasy-books-better-than-discworld-68044.html",
+      "title": "Comic Fantasy Books Better Than Discworld",
+      "content_text": "The Discworld books by Terry Pratchett are a series of tales about a flat planet that travels through the universe, held aloft by four elephants on the back of a turtle. It's everything you might imagine from that one sentence: funny, fantastical, often ridiculous, and always revealing more about our own world than you might expect. In a recent development, the beloved series tackles many relatable topics, from colonialism and workers' rights to the Hollywood movie-making scene, tourism, and the",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/a-dirty-job-by-christopher-moore-closeup-7cc72f61fc0c907800a2e2e542c001e5.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-01T11:00:21+07:00",
       "language": "en",
       "tags": [
         "General"
